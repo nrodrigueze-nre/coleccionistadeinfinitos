@@ -29,7 +29,9 @@ def main():
         pp = os.path.join(B.ROOT, mt[0])
         r0 = B.read_list(pp) if os.path.exists(pp) else None
         loaded.append(r0 if r0 and r0[1] else None)
-    known = B.known_artists([r[0] for r0 in loaded if r0 for r in r0[1]])
+    _all = [r[0] for r0 in loaded if r0 for r in r0[1]]
+    known = B.known_artists(_all)
+    B.build_canon(_all, known)
     for fi, mt in enumerate(meta):
         p = os.path.join(B.ROOT, mt[0])
         if not os.path.exists(p): continue
@@ -43,7 +45,7 @@ def main():
             it = items.setdefault(k, [artist, title, k[2], []])
             if len(it) == 4:
                 cr = [c for c in B.credited(artist, known) if B.norm(c) and B.norm(c) not in B.NOT_ARTISTS]
-                if len(cr) > 1 or (cr and B.norm(cr[0]) != B.norm(artist)): it.append(cr)
+                if len(cr) > 1 or (cr and cr[0] != artist): it.append(cr)
             it[3].append([fi, pos])
     out = {'f': meta, 'i': sorted(items.values(), key=lambda x: (-len(x[3]), x[0].lower(), x[1].lower()))}
     path = os.path.join(B.ROOT, 'search-index.json')

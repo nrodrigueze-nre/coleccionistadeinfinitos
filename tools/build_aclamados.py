@@ -105,7 +105,7 @@ def _weak(part, known):
         return [part]
     return _ysplit(part, known)
 
-def credited(artist, known):
+def credited_raw(artist, known):
     """Lista de artistas acreditados (únicos, en orden) para un campo de artista."""
     artist = (artist or '').strip()
     if not artist: return []
@@ -125,6 +125,47 @@ def credited(artist, known):
         if k and k not in seen:
             seen.add(k); res.append(x)
     return res
+
+CANON = {}
+def _ckey(x):
+    x = re.sub(r'^(.*),\s*the$', r'the \1', x.strip(), flags=re.I)
+    x = unicodedata.normalize('NFD', x.replace('&', ' and ')).encode('ascii', 'ignore').decode().lower()
+    toks = [t for t in re.split(r'[^a-z0-9]+', x) if t and t != 'the']
+    return ''.join(toks)
+
+def build_canon(all_artist_strings, known):
+    """Unifica variantes de escritura de un mismo artista (&/and, The, espacios, errores de 1 letra en nombres largos)."""
+    import difflib
+    freq = collections.Counter()
+    for a in all_artist_strings:
+        for c in credited_raw(a, known):
+            if norm(c): freq[c] += 1
+    groups = collections.defaultdict(list)
+    for name in freq: groups[_ckey(name)].append(name)
+    keys = sorted(groups, key=len)
+    parent = {k: k for k in keys}
+    def find(k):
+        while parent[k] != k: parent[k] = parent[parent[k]]; k = parent[k]
+        return k
+    for i, a in enumerate(keys):
+        if len(a) < 16: continue
+        for b in keys[i+1:]:
+            if abs(len(a) - len(b)) > 2 or a[:5] != b[:5]: continue
+            if difflib.SequenceMatcher(None, a, b).ratio() >= 0.94: parent[find(b)] = find(a)
+    clusters = collections.defaultdict(list)
+    for k in keys: clusters[find(k)] += groups[k]
+    CANON.clear()
+    for names in clusters.values():
+        best = max(names, key=lambda n: (freq[n], n.count(' and ') + n.count('&') == 0, -len(n)))
+        for n in names: CANON[n] = best
+
+def credited(artist, known):
+    res = credited_raw(artist, known)
+    seen, out = set(), []
+    for x in res:
+        c = CANON.get(x, x); k = norm(c)
+        if k and k not in seen: seen.add(k); out.append(c)
+    return out
 
 def dedupe(rows):
     seen, out = set(), []
@@ -176,6 +217,7 @@ def main():
             skipped.append(name); continue
         loaded.append((name, res[0], res[1]))
     known = known_artists([r[0] for _n, _t, rows in loaded for r in rows])
+    build_canon([r[0] for _n, _t, rows in loaded for r in rows], known)
     for name, typ, rows in loaded:
         counted.append(name)
         for artist, title, _year in rows:
