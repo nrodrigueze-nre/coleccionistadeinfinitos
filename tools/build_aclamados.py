@@ -78,24 +78,32 @@ SEP_WEAK = re.compile(r'\s*(?:,|;|/|&|\band\b)\s*|\s+[xX]\s+', re.I)
 SEP_Y = re.compile(r'\s+y\s+')
 BANDISH = re.compile(r'^(?:the|his|her|its|su|sus|los|las|el|la)\b', re.I)
 NEVER_SPLIT = {'earthwindandfire', 'crosbystillsandnash', 'crosbystillsnashandyoung', 'hallandoates', 'simonandgarfunkel',
-               'teganandsara', 'zionandlennox', 'wisinandyandel', 'wisinyandel', 'danshay', 'mars', 'mandsprestheigirlnextdoor'}
+               'hectorytito','angelykhriz','zionylennox','rodrigoygabriela','hanselyraul','juanyjunior','ivanylucia','soniayselena','juanluisguerray440','alaskaydinarama','yahritzaysuesencia','toroymoi','johnnyyjustoypapo','teganandsara', 'zionandlennox', 'wisinandyandel', 'wisinyandel', 'danshay', 'mars', 'mandsprestheigirlnextdoor'}
 _SEP_ANY = re.compile(r'\s+(?:feat\.?|featuring|ft\.?|with|vs\.?)\s+|,|;|/|&|\band\b|\s+[xX]\s+|\s+y\s+', re.I)
 
 def known_artists(all_artist_strings):
     """Conjunto (normalizado) de nombres que aparecen como artista único (sin separadores) en alguna lista."""
     return {norm(a) for a in all_artist_strings if a and not _SEP_ANY.search(a)}
 
+def _ysplit(part, known):
+    part = part.strip()
+    part = re.sub(r'\s+y\s+m[aá]s$', '', part, flags=re.I)
+    if norm(part) in NEVER_SPLIT: return [part]
+    sub = [x.strip() for x in SEP_Y.split(part) if x.strip()]
+    if len(sub) > 1 and not any(BANDISH.match(x) for x in sub[1:]) and not any(len(norm(x)) <= 1 for x in sub) and any(norm(x) in known for x in sub):
+        return sub
+    return [part]
+
 def _weak(part, known):
     part = part.strip()
     if norm(part) in NEVER_SPLIT: return [part]
     sub = [x.strip() for x in SEP_WEAK.split(part) if x.strip()]
     if len(sub) > 1:
-        if any(len(norm(x)) <= 1 for x in sub) or any(BANDISH.match(x) for x in sub[1:]): return [part]
-        if any(norm(x) in known for x in sub): return sub
+        if any(len(norm(x)) <= 1 for x in sub) or any(BANDISH.match(x) for x in sub[1:]): return _ysplit(part, known)
+        if any(norm(x) in known for x in sub):
+            return [z for x in sub for z in _ysplit(x, known)]
         return [part]
-    sub = [x.strip() for x in SEP_Y.split(part) if x.strip()]
-    if len(sub) > 1 and all(norm(x) in known for x in sub): return sub
-    return [part]
+    return _ysplit(part, known)
 
 def credited(artist, known):
     """Lista de artistas acreditados (únicos, en orden) para un campo de artista."""
@@ -109,7 +117,8 @@ def credited(artist, known):
         if i == 0: out += _weak(part, known)
         else:
             sub = [x.strip() for x in SEP_WEAK.split(part) if x.strip()] if norm(part) not in NEVER_SPLIT else [part]
-            out += sub if len(sub) > 1 and not any(BANDISH.match(x) for x in sub[1:]) else [part]
+            sub = sub if len(sub) > 1 and not any(BANDISH.match(x) for x in sub[1:]) else [part]
+            out += [z for x in sub for z in _ysplit(x, known)]
     seen, res = set(), []
     for x in out:
         k = norm(x)
