@@ -81,6 +81,15 @@ NEVER_SPLIT = {'earthwindandfire', 'crosbystillsandnash', 'crosbystillsnashandyo
                'hectorytito','angelykhriz','zionylennox','rodrigoygabriela','hanselyraul','juanyjunior','ivanylucia','soniayselena','juanluisguerray440','alaskaydinarama','yahritzaysuesencia','toroymoi','johnnyyjustoypapo','teganandsara', 'zionandlennox', 'wisinandyandel', 'wisinyandel', 'danshay', 'mars', 'mandsprestheigirlnextdoor'}
 _SEP_ANY = re.compile(r'\s+(?:feat\.?|featuring|ft\.?|with|vs\.?)\s+|,|;|/|&|\band\b|\s+[xX]\s+|\s+y\s+', re.I)
 
+# Dúos/grupos que se acreditan como una unidad (también existen sus miembros por separado como artistas)
+DUOS = [('Zion & Lennox', r'Zion', r'Lennox'), ('Wisin & Yandel', r'Wisin', r'Yandel'), ('Héctor y Tito', r'H[eé]ctor', r'Tito'),
+        ('Angel y Khriz', r'[AÁ]ngel', r'Khriz'), ('Alexis & Fido', r'Alexis', r'Fido'), ('Chino & Nacho', r'Chino', r'Nacho'),
+        ('Dimitri Vegas & Like Mike', r'Dimitri Vegas', r'Like Mike'), ('Hansel y Raul', r'Hansel', r'Ra[uú]l'),
+        ('Rodrigo y Gabriela', r'Rodrigo', r'Gabriela'), ('Iván y Lucía', r'Iv[aá]n', r'Luc[ií]a'), ('Sonia y Selena', r'Sonia', r'Selena'),
+        ('Andy y Lucas', r'Andy', r'Lucas'), ('Cali & El Dandee', r'Cali', r'El Dandee'), ('Juan y Junior', r'Juan', r'Junior'),
+        ('Tegan and Sara', r'Tegan', r'Sara'), ('Simon & Garfunkel', r'Simon', r'Garfunkel'), ('Hall & Oates', r'Hall', r'Oates')]
+DUO_RE = [(n, re.compile(r'(?<![\w])' + a + r'\s*(?:&|\by\b|\band\b)\s*' + b + r'(?![\w])', re.I)) for n, a, b in DUOS]
+
 def known_artists(all_artist_strings):
     """Conjunto (normalizado) de nombres que aparecen como artista único (sin separadores) en alguna lista."""
     return {norm(a) for a in all_artist_strings if a and not _SEP_ANY.search(a)}
@@ -110,6 +119,15 @@ PAREN_CREDIT = re.compile(r'\s*[\(\[]\s*((?:feat\.?|featuring|ft\.?|with|vs\.?|p
 def credited_raw(artist, known):
     """Lista de artistas acreditados (únicos, en orden) para un campo de artista."""
     artist = PAREN_CREDIT.sub(lambda m: ' ' + m.group(1), (artist or '').strip()).strip()
+    holders = {}
+    for n, rx in DUO_RE:
+        if rx.search(artist):
+            tok = 'DUO%dX' % len(holders)
+            holders[tok] = n
+            artist = rx.sub(tok, artist)
+    if holders:
+        res0 = credited_raw(artist, known)
+        return [holders.get(x, x) for x in res0]
     if not artist: return []
     parts = SEP_STRONG.split(artist)
     out = []
@@ -132,7 +150,7 @@ CANON = {}
 def _ckey(x):
     x = re.sub(r'^(.*),\s*the$', r'the \1', x.strip(), flags=re.I)
     x = unicodedata.normalize('NFD', x.replace('&', ' and ')).encode('ascii', 'ignore').decode().lower()
-    toks = [t for t in re.split(r'[^a-z0-9]+', x) if t and t != 'the']
+    toks = ['and' if t == 'y' else t for t in re.split(r'[^a-z0-9]+', x) if t and t != 'the']
     return ''.join(toks)
 
 def build_canon(all_artist_strings, known):
