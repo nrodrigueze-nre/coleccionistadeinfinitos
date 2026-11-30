@@ -131,6 +131,7 @@ _RAW_OVR = [
     ('Ozuna, Casper Magico, Nio Garcia, Darell, Nicky Jam & Bad Bunny', ['Ozuna', 'Casper Mágico', 'Nio García', 'Darell', 'Nicky Jam', 'Bad Bunny']),
 ]
 _RAW_OVR += [('Solardo & Paul Woolford feat. Pamela Fernandez', ['Solardo', 'Paul Woolford', 'Pamela Fernandez']), ('Solardo & Paul Woolford', ['Solardo', 'Paul Woolford'])]
+_RAW_OVR += [('Steve Angello and Laidback Luke feat. Robin S.', ['Steve Angello', 'Laidback Luke', 'Robin S.'])]
 _RAW_OVR += [(a, ['Rosalía', 'J Balvin', 'El Guincho']) for a in ('Rosalia and J Balvin feat. El Guincho','Rosalía and J Balvin feat. El Guincho','Rosalía feat. J Balvin & El Guincho','Rosalía & J Balvin feat. El Guincho','Rosalia, J Balvin & El Guincho')]
 _RAW_OVR += [('Animals, The', ['The Animals']), ('Purple Disco Machine, Moss Kena, The Knocks', ['Purple Disco Machine', 'Moss Kena', 'The Knocks'])]
 SPLIT_OVERRIDE.update({norm(k): v for k, v in _RAW_OVR})
