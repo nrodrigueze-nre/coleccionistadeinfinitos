@@ -133,7 +133,7 @@ _RAW_OVR = [
 _RAW_OVR += [(a, ['Rosalía', 'J Balvin', 'El Guincho']) for a in ('Rosalia and J Balvin feat. El Guincho','Rosalía and J Balvin feat. El Guincho','Rosalía feat. J Balvin & El Guincho','Rosalía & J Balvin feat. El Guincho','Rosalia, J Balvin & El Guincho')]
 _RAW_OVR += [('Animals, The', ['The Animals']), ('Purple Disco Machine, Moss Kena, The Knocks', ['Purple Disco Machine', 'Moss Kena', 'The Knocks'])]
 SPLIT_OVERRIDE.update({norm(k): v for k, v in _RAW_OVR})
-ALIASES = [('Gente de Zona', ["Gente D'Zona", 'Gente De Zona', 'Gente de Zona'])]
+ALIASES = [('Gente de Zona', ["Gente D'Zona", 'Gente De Zona', 'Gente de Zona']), ('Tyler, the Creator', ['Tyler, the Creator', 'Tyler, The Creator', 'Tyler the Creator', 'Tyler The Creator'])]
 
 PAREN_CREDIT = re.compile(r'\s*[\(\[]\s*((?:feat\.?|featuring|ft\.?|with|vs\.?|pres\.?|presents?)\s+.*?)[\)\]]', re.I)
 
