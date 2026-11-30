@@ -73,7 +73,7 @@ def read_html_rows(h):
 #  · separadores ambiguos (& , / + and x) separan solo si al menos una parte aparece como artista único
 #    en alguna lista ("y" exige que todas lo sean);
 #  · nunca se parten bandas del tipo "X and the Y" / "X & His Y" ni las de NEVER_SPLIT.
-SEP_STRONG = re.compile(r'\s+(?:feat\.?|featuring|ft\.?|with|vs\.?)\s+', re.I)
+SEP_STRONG = re.compile(r'\s+(?:feat\.?|featuring|ft\.?|with|vs\.?|pres\.?|presents)\s+', re.I)
 SEP_WEAK = re.compile(r'\s*(?:,|;|/|&|\band\b)\s*|\s+[xX]\s+', re.I)
 SEP_Y = re.compile(r'\s+y\s+')
 BANDISH = re.compile(r'^(?:the|his|her|its|su|sus|los|las|el|la)\b', re.I)
@@ -105,9 +105,11 @@ def _weak(part, known):
         return [part]
     return _ysplit(part, known)
 
+PAREN_CREDIT = re.compile(r'\s*[\(\[]\s*((?:feat\.?|featuring|ft\.?|with|vs\.?|pres\.?|presents?)\s+.*?)[\)\]]', re.I)
+
 def credited_raw(artist, known):
     """Lista de artistas acreditados (únicos, en orden) para un campo de artista."""
-    artist = (artist or '').strip()
+    artist = PAREN_CREDIT.sub(lambda m: ' ' + m.group(1), (artist or '').strip()).strip()
     if not artist: return []
     parts = SEP_STRONG.split(artist)
     out = []
