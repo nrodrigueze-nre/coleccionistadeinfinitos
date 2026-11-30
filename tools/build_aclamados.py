@@ -88,7 +88,10 @@ DUOS = [('Zion & Lennox', r'Zion', r'Lennox'), ('Wisin & Yandel', r'Wisin', r'Ya
         ('Rodrigo y Gabriela', r'Rodrigo', r'Gabriela'), ('Iván y Lucía', r'Iv[aá]n', r'Luc[ií]a'), ('Sonia y Selena', r'Sonia', r'Selena'),
         ('Andy y Lucas', r'Andy', r'Lucas'), ('Cali & El Dandee', r'Cali', r'El Dandee'), ('Juan y Junior', r'Juan', r'Junior'),
         ('Tegan and Sara', r'Tegan', r'Sara'), ('Simon & Garfunkel', r'Simon', r'Garfunkel'), ('Hall & Oates', r'Hall', r'Oates'), ('Jowell & Randy', r'Jowell', r'Randy'), ('K-Ci & JoJo', r'K-Ci', r'JoJo'), ('Lisa Lisa & The Cult Jam', r'Lisa Lisa', r'(?:The\s+)?Cult Jam')]
-DUO_RE = [(n, re.compile(r'(?<![\w])' + a + r'\s*(?:&|\by\b|\band\b)\s*' + b + r'(?![\w])', re.I)) for n, a, b in DUOS]
+GROUPS = [('Love/Hate', r'Love\s*/\s*Hate'), ('AC/DC', r'AC\s*/\s*DC'), ('Earth, Wind & Fire', r'Earth,?\s*Wind\s*(?:&|and)\s*Fire'),
+          ('Crosby, Stills, Nash & Young', r'Crosby,?\s*Stills,?\s*Nash\s*(?:(?:&|and)\s*Young)?'), ('Emerson, Lake & Palmer', r'Emerson,?\s*Lake\s*(?:&|and)\s*Palmer'),
+          ('Peter, Paul and Mary', r'Peter,?\s*Paul\s*(?:&|and)\s*Mary'), ('Blood, Sweat & Tears', r'Blood,?\s*Sweat\s*(?:&|and)\s*Tears')]
+DUO_RE = [(n, re.compile(r'(?<![\w])' + g + r'(?![\w])', re.I)) for n, g in GROUPS] + [(n, re.compile(r'(?<![\w])' + a + r'\s*(?:&|\by\b|\band\b)\s*' + b + r'(?![\w])', re.I)) for n, a, b in DUOS]
 
 def known_artists(all_artist_strings):
     """Conjunto (normalizado) de nombres que aparecen como artista único (sin separadores) en alguna lista."""
