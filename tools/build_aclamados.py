@@ -133,6 +133,7 @@ _RAW_OVR = [
 _RAW_OVR += [('Solardo & Paul Woolford feat. Pamela Fernandez', ['Solardo', 'Paul Woolford', 'Pamela Fernandez']), ('Solardo & Paul Woolford', ['Solardo', 'Paul Woolford'])]
 _RAW_OVR += [('Steve Angello and Laidback Luke feat. Robin S.', ['Steve Angello', 'Laidback Luke', 'Robin S.'])]
 _RAW_OVR += [('Anuel AA feat. Farruko, Wisin, Zion, Lennox & Daddy Yankee', ['Anuel AA', 'Farruko', 'Wisin', 'Zion & Lennox', 'Daddy Yankee'])]
+_RAW_OVR += [('Milly, Jocelyn y Los Vecinos', ['Milly', 'Jocelyn', 'Los Vecinos'])]
 _RAW_OVR += [(a, ['Billy Bond', 'La Pesada del Rock and Roll']) for a in ('Billy Bond y La Pesada del Rock and Roll','Billy Bond; La Pesada','Billy Bond y La Pesada','Billy Bond & La Pesada del Rock and Roll')]
 _RAW_OVR += [(a, ['Rosalía', 'J Balvin', 'El Guincho']) for a in ('Rosalia and J Balvin feat. El Guincho','Rosalía and J Balvin feat. El Guincho','Rosalía feat. J Balvin & El Guincho','Rosalía & J Balvin feat. El Guincho','Rosalia, J Balvin & El Guincho')]
 _RAW_OVR += [('Animals, The', ['The Animals']), ('Purple Disco Machine, Moss Kena, The Knocks', ['Purple Disco Machine', 'Moss Kena', 'The Knocks'])]
