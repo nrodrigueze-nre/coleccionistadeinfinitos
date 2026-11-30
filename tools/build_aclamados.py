@@ -137,7 +137,7 @@ _RAW_OVR += [(a, ['Billy Bond', 'La Pesada del Rock and Roll']) for a in ('Billy
 _RAW_OVR += [(a, ['Rosalía', 'J Balvin', 'El Guincho']) for a in ('Rosalia and J Balvin feat. El Guincho','Rosalía and J Balvin feat. El Guincho','Rosalía feat. J Balvin & El Guincho','Rosalía & J Balvin feat. El Guincho','Rosalia, J Balvin & El Guincho')]
 _RAW_OVR += [('Animals, The', ['The Animals']), ('Purple Disco Machine, Moss Kena, The Knocks', ['Purple Disco Machine', 'Moss Kena', 'The Knocks'])]
 SPLIT_OVERRIDE.update({norm(k): v for k, v in _RAW_OVR})
-ALIASES = [('Gente de Zona', ["Gente D'Zona", 'Gente De Zona', 'Gente de Zona']), ('Tyler, the Creator', ['Tyler, the Creator', 'Tyler, The Creator', 'Tyler the Creator', 'Tyler The Creator'])]
+ALIASES = [('Charles Wright & The Watts 103rd Street Rhythm Band', ['Charles Wright & The 103rd Street Watts Rhythm Band','Charles Wright & The Watts 103rd St Rhythm Band','Charles Wright & The Watts 103rd Street Rhythm Band','Charles Wright and The Watts 103rd Street Rhythm Band']), ('Gente de Zona', ["Gente D'Zona", 'Gente De Zona', 'Gente de Zona']), ('Tyler, the Creator', ['Tyler, the Creator', 'Tyler, The Creator', 'Tyler the Creator', 'Tyler The Creator'])]
 
 PAREN_CREDIT = re.compile(r'\s*[\(\[]\s*((?:feat\.?|featuring|ft\.?|with|vs\.?|pres\.?|presents?)\s+.*?)[\)\]]', re.I)
 
