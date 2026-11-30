@@ -111,7 +111,7 @@ def _weak(part, known):
     if norm(part) in NEVER_SPLIT: return [part]
     sub = [x.strip() for x in SEP_WEAK.split(part) if x.strip()]
     if len(sub) > 1:
-        if any(len(norm(x)) <= 1 for x in sub) or any(BANDISH.match(x) for x in sub[1:]): return _ysplit(part, known)
+        if any(len(norm(x)) <= 1 for x in sub) or (',' not in part and ';' not in part and any(BANDISH.match(x) for x in sub[1:])): return _ysplit(part, known)
         if any(norm(x) in known for x in sub):
             return [z for x in sub for z in _ysplit(x, known)]
         return [part]
@@ -123,6 +123,15 @@ SPLIT_OVERRIDE = {
     'yotuelromerodescemerbuenomaykelosorboelfunkyandgentedezona': ['Yotuel Romero', 'Descemer Bueno', 'Maykel Osorbo', 'El Funky', 'Gente de Zona'],
     'enriqueiglesiasfeatdescemerbuenoygentedezona': ['Enrique Iglesias', 'Descemer Bueno', 'Gente de Zona'],
 }
+_RAW_OVR = [
+    ('Moliy and Silent Addy', ['Moliy', 'Silent Addy']),
+    ('Moliy and Silent Addy feat. Shenseea and Skillibeng', ['Moliy', 'Silent Addy', 'Shenseea', 'Skillibeng']),
+    ('Casper Magico, Nio Garcia, Darell feat. Nicky Jam, Bad Bunny & Ozuna', ['Casper Mágico', 'Nio García', 'Darell', 'Nicky Jam', 'Bad Bunny', 'Ozuna']),
+    ('Casper Mágico, Nio García, Darell, Nicky Jam, Bad Bunny & Ozuna', ['Casper Mágico', 'Nio García', 'Darell', 'Nicky Jam', 'Bad Bunny', 'Ozuna']),
+    ('Ozuna, Casper Magico, Nio Garcia, Darell, Nicky Jam & Bad Bunny', ['Ozuna', 'Casper Mágico', 'Nio García', 'Darell', 'Nicky Jam', 'Bad Bunny']),
+]
+_RAW_OVR += [('Animals, The', ['The Animals']), ('Purple Disco Machine, Moss Kena, The Knocks', ['Purple Disco Machine', 'Moss Kena', 'The Knocks'])]
+SPLIT_OVERRIDE.update({norm(k): v for k, v in _RAW_OVR})
 ALIASES = [('Gente de Zona', ["Gente D'Zona", 'Gente De Zona', 'Gente de Zona'])]
 
 PAREN_CREDIT = re.compile(r'\s*[\(\[]\s*((?:feat\.?|featuring|ft\.?|with|vs\.?|pres\.?|presents?)\s+.*?)[\)\]]', re.I)
@@ -150,7 +159,7 @@ def credited_raw(artist, known):
         if i == 0: out += _weak(part, known)
         else:
             sub = [x.strip() for x in SEP_WEAK.split(part) if x.strip()] if norm(part) not in NEVER_SPLIT else [part]
-            sub = sub if len(sub) > 1 and not any(BANDISH.match(x) for x in sub[1:]) else [part]
+            sub = sub if len(sub) > 1 and (',' in part or ';' in part or not any(BANDISH.match(x) for x in sub[1:])) else [part]
             out += [z for x in sub for z in _ysplit(x, known)]
     seen, res = set(), []
     for x in out:
