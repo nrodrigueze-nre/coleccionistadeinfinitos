@@ -114,11 +114,21 @@ def _weak(part, known):
         return [part]
     return _ysplit(part, known)
 
+# Cortes manuales (clave = texto original normalizado) y alias manuales de nombres
+SPLIT_OVERRIDE = {
+    'gentedezonadescemerbuenomaykelosorboandelfunkyyotuelromero': ['Gente de Zona', 'Descemer Bueno', 'Maykel Osorbo', 'El Funky', 'Yotuel Romero'],
+    'yotuelromerodescemerbuenomaykelosorboelfunkyandgentedezona': ['Yotuel Romero', 'Descemer Bueno', 'Maykel Osorbo', 'El Funky', 'Gente de Zona'],
+    'enriqueiglesiasfeatdescemerbuenoygentedezona': ['Enrique Iglesias', 'Descemer Bueno', 'Gente de Zona'],
+}
+ALIASES = [('Gente de Zona', ["Gente D'Zona", 'Gente De Zona', 'Gente de Zona'])]
+
 PAREN_CREDIT = re.compile(r'\s*[\(\[]\s*((?:feat\.?|featuring|ft\.?|with|vs\.?|pres\.?|presents?)\s+.*?)[\)\]]', re.I)
 
 def credited_raw(artist, known):
     """Lista de artistas acreditados (únicos, en orden) para un campo de artista."""
     artist = PAREN_CREDIT.sub(lambda m: ' ' + m.group(1), (artist or '').strip()).strip()
+    ov = SPLIT_OVERRIDE.get(norm(artist))
+    if ov: return list(ov)
     holders = {}
     for n, rx in DUO_RE:
         if rx.search(artist):
@@ -178,6 +188,8 @@ def build_canon(all_artist_strings, known):
     for names in clusters.values():
         best = max(names, key=lambda n: (freq[n], n.count(' and ') + n.count('&') == 0, -len(n)))
         for n in names: CANON[n] = best
+    for canon, variants in ALIASES:
+        for v in variants: CANON[v] = canon
 
 def credited(artist, known):
     res = credited_raw(artist, known)
