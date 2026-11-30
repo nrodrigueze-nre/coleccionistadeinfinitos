@@ -87,7 +87,7 @@ DUOS = [('Zion & Lennox', r'Zion', r'Lennox'), ('Wisin & Yandel', r'Wisin', r'Ya
         ('Dimitri Vegas & Like Mike', r'Dimitri Vegas', r'Like Mike'), ('Hansel y Raul', r'Hansel', r'Ra[uú]l'),
         ('Rodrigo y Gabriela', r'Rodrigo', r'Gabriela'), ('Iván y Lucía', r'Iv[aá]n', r'Luc[ií]a'), ('Sonia y Selena', r'Sonia', r'Selena'),
         ('Andy y Lucas', r'Andy', r'Lucas'), ('Cali & El Dandee', r'Cali', r'El Dandee'), ('Juan y Junior', r'Juan', r'Junior'),
-        ('Tegan and Sara', r'Tegan', r'Sara'), ('Simon & Garfunkel', r'Simon', r'Garfunkel'), ('Hall & Oates', r'Hall', r'Oates')]
+        ('Tegan and Sara', r'Tegan', r'Sara'), ('Simon & Garfunkel', r'Simon', r'Garfunkel'), ('Hall & Oates', r'Hall', r'Oates'), ('Jowell & Randy', r'Jowell', r'Randy')]
 DUO_RE = [(n, re.compile(r'(?<![\w])' + a + r'\s*(?:&|\by\b|\band\b)\s*' + b + r'(?![\w])', re.I)) for n, a, b in DUOS]
 
 def known_artists(all_artist_strings):
