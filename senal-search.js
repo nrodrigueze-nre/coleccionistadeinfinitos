@@ -125,11 +125,18 @@
     var esc_ = document.getElementById('sp-esc'); if (esc_) esc_.addEventListener('click', close);
   }
 
-  function open() {
+  var EXPAND = false;
+  function expandFirst() {
+    if (!EXPAND) return;
+    var x = document.querySelector('#sp-res .sp-exp'); if (x) x.classList.add('open');
+  }
+  function open(q) {
     ensureOverlay();
     var ov = document.getElementById('sp'); ov.classList.add('open');
-    var inp = document.getElementById('sp-inp'); setTimeout(function () { inp.focus(); inp.select(); }, 40);
-    render(inp.value); load().then(function () { render(inp.value); });
+    var inp = document.getElementById('sp-inp');
+    if (typeof q === 'string') { inp.value = q; EXPAND = true; } else EXPAND = false;
+    if (!EXPAND) setTimeout(function () { inp.focus(); inp.select(); }, 40);
+    render(inp.value); expandFirst(); load().then(function () { render(inp.value); expandFirst(); });
   }
   function close() {
     var ov = document.getElementById('sp'); if (ov) ov.classList.remove('open');
@@ -162,5 +169,45 @@
       mb.parentNode.appendChild(b);
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  // Clic en un artista, álbum o canción de cualquier página -> abre la ficha del buscador
+  var CLK_ART = '.track-artist,.feat-artist,.hero-artist';
+  var CLK_TTL = '.track-name,.feat-title';
+  var SEPS = /\s+(?:feat\.?|featuring|ft\.?|with|vs\.?|pres\.?|con)\s+|\s*[;,\/&]\s*|\s+(?:and|y|x)\s+|[()\[\]]/ig;
+  function segAt(text, off) {
+    var last = 0, m, segs = [];
+    SEPS.lastIndex = 0;
+    while ((m = SEPS.exec(text))) { segs.push([last, m.index]); last = m.index + m[0].length; if (m[0].length === 0) SEPS.lastIndex++; }
+    segs.push([last, text.length]);
+    var best = null;
+    segs.forEach(function (g) { if (g[1] > g[0] && off >= g[0] && off <= g[1]) best = g; });
+    if (!best) { var c = segs.filter(function (g) { return g[1] > g[0]; }); best = c[0] || [0, text.length]; }
+    return text.slice(best[0], best[1]).trim();
+  }
+  function caretOffset(el, x, y) {
+    var node, off = 0;
+    if (document.caretPositionFromPoint) { var p = document.caretPositionFromPoint(x, y); if (p) { node = p.offsetNode; off = p.offset; } }
+    else if (document.caretRangeFromPoint) { var r = document.caretRangeFromPoint(x, y); if (r) { node = r.startContainer; off = r.startOffset; } }
+    if (!node || !el.contains(node)) return 0;
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n, acc = 0;
+    while ((n = w.nextNode())) { if (n === node) return acc + off; acc += n.nodeValue.length; }
+    return 0;
+  }
+  function wireClicks() {
+    var st = document.createElement('style');
+    st.textContent = CLK_ART.split(',').concat(CLK_TTL.split(','),['.acl-name']).map(function (c) { return c + ':hover'; }).join(',') + '{text-decoration:underline;text-decoration-style:dotted;cursor:pointer}' +
+      CLK_ART.split(',').concat(CLK_TTL.split(','),['.acl-name']).join(',') + '{cursor:pointer}';
+    document.head.appendChild(st);
+    document.addEventListener('click', function (e) {
+      if (e.target.closest('a,button,input,#sp')) return;
+      var el = e.target.closest(CLK_ART + ',' + CLK_TTL + ',.acl-name');
+      if (!el) return;
+      var text = (el.textContent || '').trim(); if (!text) return;
+      var isArt = el.matches(CLK_ART);
+      var q = isArt ? segAt(text, caretOffset(el, e.clientX, e.clientY)) : text;
+      if (!q) return;
+      e.preventDefault(); open(q);
+    });
+  }
+  function initAll() { init(); wireClicks(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll); else initAll();
 })();
