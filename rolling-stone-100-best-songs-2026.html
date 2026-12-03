@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="color-scheme" content="light only">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Las 100 Mejores Canciones de 2026 — Rolling Stone</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+
+
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light only}
+body{font-family:'DM Sans',sans-serif;background:#fff;color:#0d1117;min-height:100vh}
+a{color:inherit;text-decoration:none}
+
+/* PAGE HEADER — azul marino fullwidth */
+.page-header{background:#1a2f5a;padding:1.5rem 2.5rem 1.4rem}
+.source-row{display:flex;align-items:center;gap:8px;margin-bottom:.6rem}
+.badge{font-size:10px;font-weight:600;letter-spacing:2px;color:#7ab0ff;border:1px solid #2a4a7a;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.08)}
+.badge-year{font-size:10px;letter-spacing:1.5px;color:#6a90b8;border:1px solid #2a4a7a;padding:3px 10px;border-radius:99px}
+.page-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(20px,3vw,42px);font-weight:400;letter-spacing:3px;color:#fff;line-height:1;display:block;margin-bottom:.4rem}
+.page-sub{font-size:13px;color:#8aaad8;font-weight:300;letter-spacing:.3px}
+.back-link{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#7ab0ff;margin-bottom:.8rem;text-decoration:none;transition:color .15s}
+.back-link:hover{color:#fff}
+.back-link svg{width:12px;height:12px}
+
+/* HERO */
+.hero{padding:1.75rem 2.5rem;display:flex;gap:2rem;align-items:flex-start;border-bottom:1px solid #e8ecf4;background:#fff}
+.cover-wrap{flex-shrink:0}
+.cover-img{width:160px;height:160px;object-fit:cover;border-radius:6px;border:1px solid #e0e4ee;display:block;background:#f0f2f8}
+.cover-cap{font-size:10px;color:#ffffff;letter-spacing:1.5px;text-align:center;margin-top:6px}
+.hero-text{flex:1}
+.sec-label{font-size:10px;font-weight:600;letter-spacing:2px;color:#7ab0ff;text-transform:uppercase;margin-bottom:.8rem;display:flex;align-items:center;gap:10px}
+.sec-label::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.15)}
+.rtext{font-size:14px;color:#4a5568;line-height:1.85;font-weight:300}
+.rtext+.rtext{margin-top:.8rem}
+
+/* ABOUT */
+.about-sec{padding:1.5rem 2.5rem;border-bottom:1px solid #e8ecf4;background:#fff}
+
+/* FEAT SECTION */
+.feat-section{padding:1.5rem 2.5rem;border-bottom:1px solid #1a3a6a;background:#2a4a7a}
+.feat-item{display:flex;gap:1.25rem;align-items:flex-start;padding:1.1rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.feat-item:last-child{border-bottom:none}
+.feat-pos{font-family:'Bebas Neue',sans-serif;font-size:28px;color:rgba(255,255,255,.25);letter-spacing:1px;line-height:1;width:34px;text-align:right;flex-shrink:0;padding-top:4px}
+.feat-cover{width:64px;height:64px;object-fit:cover;border-radius:5px;border:1px solid rgba(255,255,255,.15);flex-shrink:0;background:rgba(255,255,255,.05)}
+.feat-info{flex:1;min-width:0}
+.feat-meta{display:flex;gap:6px;margin-bottom:6px;flex-wrap:wrap}
+.feat-pill{display:inline-block;font-size:10px;color:#0d1933;border:1px solid #8aaad8;padding:1px 8px;border-radius:99px;background:#e0eaff;font-weight:600}
+.feat-year{font-size:10px;color:#7ab0ff;font-weight:700;letter-spacing:1.5px;margin-bottom:3px}
+.feat-decade{font-size:10px;color:#7ab0ff;font-weight:500;letter-spacing:1px;margin-bottom:7px}
+.feat-vocalist{font-size:11px;color:#8aaad8;font-weight:400;margin-bottom:7px}
+.feat-title{font-size:14px;font-weight:500;color:#ffffff;margin-bottom:1px}
+.feat-artist{font-size:12px;color:#8aaad8;font-weight:300;margin-bottom:7px}
+.feat-rev{font-size:14px;color:#c8d8f0;line-height:1.8;font-weight:300}
+
+/* TRACK SECTION — con franja lateral */
+.track-section{padding:0 2.5rem 2.5rem;background:#fff}
+.section-stripe{height:4px}
+.track-header{display:grid;grid-template-columns:46px 54px 1fr 52px 100px 80px 80px 80px;gap:1rem;align-items:center;padding:.8rem 0 .65rem;border-bottom:1px solid #e8ecf4;position:sticky;top:0;background:#fff;z-index:10}
+.track-header span{font-size:10px;font-weight:600;letter-spacing:1.5px;color:#9aa3b2;text-transform:uppercase}
+.track-row{display:grid;grid-template-columns:46px 54px 1fr 52px 100px 80px 80px 80px;gap:1rem;align-items:center;padding:.45rem 0 .45rem 0;border-bottom:1px solid #f0f2f8;transition:background .1s;border-left:3px solid transparent;padding-left:6px}
+.track-row:hover{background:#f8f9fc;border-left-color:var(--stripe,#1a2f5a)}
+.track-num{font-family:'Bebas Neue',sans-serif;font-size:18px;color:#1a2f5a;text-align:right;letter-spacing:1px;line-height:1}
+.track-cover{width:46px;height:46px;object-fit:cover;border-radius:4px;border:1px solid #e0e4ee;background:#f0f2f8;display:block}
+.track-name{font-size:13px;font-weight:400;color:#0d1117;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-artist{font-size:11px;color:#9aa3b2;font-weight:300}
+.track-year{font-size:11px;color:#1a2f5a;font-weight:600;text-align:right}
+.track-decade{font-size:11px;color:#16604a;font-weight:500;text-align:center}
+.track-genre{font-size:10px;color:#9aa3b2;font-weight:400;text-align:right;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-country{font-size:10px;color:#9aa3b2;font-weight:400;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-sales{font-size:11px;color:#4a5568;font-weight:400;text-align:right;white-space:nowrap}
+.track-vocalist{font-size:11px;color:#16604a;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-bassist{font-size:11px;color:#16604a;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-drummer{font-size:11px;color:#16604a;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-scrobbles{font-size:11px;color:#1a2f5a;font-weight:600;text-align:right;white-space:nowrap}
+.track-scrobbles.loading,.loading{color:#c0c8d8;font-weight:300}
+.track-scrobbles.zero,.zero{color:#dde2ee}
+
+/* FOOTER */
+.page-footer{border-top:1px solid #e8ecf4;padding:1.2rem 2.5rem;display:flex;justify-content:space-between;background:#f8f9fc}
+.foot-left{font-size:11px;color:#9aa3b2;letter-spacing:1px}
+.foot-note{font-size:10px;color:#b0b8c8;letter-spacing:.3px}
+.foot-link{font-size:11px;color:#1a2f5a}
+.foot-link:hover{color:#0d1117}
+
+@media(max-width:640px){
+  .page-header,.hero,.feat-section,.about-sec,.track-section,.page-footer{padding-left:1rem;padding-right:1rem}
+  .hero{flex-direction:column}
+  .cover-img{width:130px;height:130px}
+  .track-header,.track-row{grid-template-columns:34px 42px 1fr 52px}
+}
+.feat-section .sec-label{color:#7ab0ff}
+.feat-section .sec-label::after{background:rgba(255,255,255,.15)}
+.track-playcount{font-size:11px;color:#7a1a6a;font-weight:600;text-align:right;white-space:nowrap}
+.track-playcount.loading{color:#c0c8d8;font-weight:300}
+.track-listeners{font-size:11px;color:#16604a;font-weight:600;text-align:right;white-space:nowrap}
+.track-listeners.loading{color:#c0c8d8;font-weight:300}
+.track-album{font-size:10px;color:#9aa3b2;font-weight:300;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+@media(max-width:640px){.track-listeners,.track-genre,.track-playcount{display:none}}
+
+
+.track-listeners{font-size:11px;color:#16604a;font-weight:600;text-align:right;white-space:nowrap}
+.track-listeners.loading{color:#c0c8d8;font-weight:300}
+.track-playcount{font-size:11px;color:#7a1a6a;font-weight:600;text-align:right;white-space:nowrap}
+.track-playcount.loading{color:#c0c8d8;font-weight:300}
+.track-album{font-size:10px;color:#9aa3b2;font-weight:300;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+@media(max-width:640px){.track-listeners,.track-genre,.track-playcount{display:none}}</style>
+<style>:root{color-scheme:light only}
+html,body{background:#fff!important;color:#0d1117!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="senal-list-theme.css">
+</head>
+<body>
+<div class="si-topbar">
+  <div class="genreStrip">
+    <div class="bgtrack"><img src="menu-bg-strip.jpg" alt=""><img src="menu-bg-strip.jpg" alt=""></div>
+  </div>
+  <div class="si-topbar-row">
+    <a class="si-brand" href="index.html"><div class="si-mark"></div><span class="si-name">Coleccionista de Infinitos</span></a>
+    <div class="si-navRight">
+      <nav class="si-quickNav">
+        <a href="index.html#aclamados">Más aclamados</a>
+        <a href="index.html#top12">Mi Top 12</a>
+        <a href="index.html#cronologia">Cronología</a>
+        <a href="index.html#todas">Todas las listas</a>
+        <a href="music-quotes-page.html">Music Quotes</a>
+      </nav>
+      <button class="si-menuBtn" id="siMenuBtn">Categorías <span class="si-chev"></span></button>
+    </div>
+  </div>
+  <div class="si-dropdown" id="siDropdown">
+    <div class="si-dropdown-in">
+      <div class="si-catgroup"><b>Superlistas</b>
+        <a href="index.html#super">Superlistas <span class="si-count">· 22</span></a>
+        <a href="index.html#albumes-globales">Álbumes Globales <span class="si-count">· 4</span></a>
+        <a href="index.html#canciones-globales">Canciones Globales <span class="si-count">· 9</span></a></div>
+      <div class="si-catgroup"><b>Música latina</b>
+        <a href="index.html#albumes-latinos">Álbumes Latinos <span class="si-count">· 19</span></a>
+        <a href="index.html#canciones-latinas">Canciones Latinas <span class="si-count">· 17</span></a></div>
+      <div class="si-catgroup"><b>Por época</b>
+        <a href="index.html#anuales">Listas Anuales <span class="si-count">· 51</span></a>
+        <a href="index.html#decadas">Por Décadas <span class="si-count">· 24</span></a>
+        <a href="index.html#cronologia">Cronología <span class="si-count">· 8</span></a></div>
+      <div class="si-catgroup"><b>Por tema / género</b>
+        <a href="index.html#tematicas">Temáticas <span class="si-count">· 23</span></a>
+        <a href="index.html#generos">Por Géneros <span class="si-count">· 44</span></a>
+        <a href="music-quotes-page.html">Music Quotes <span class="si-count">nuevo</span></a></div>
+    </div>
+  </div>
+</div>
+<a class="si-back" href="index.html">&larr; Volver al Coleccionista de Infinitos</a>
+
+
+<header class="page-header">
+  <div class="source-row">
+    <span class="badge">ROLLING STONE</span>
+    <span class="badge-year">2026</span>
+  </div>
+  <a href="https://www.rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/" target="_blank" class="page-title">LAS 100 MEJORES CANCIONES DE 2026</a>
+  <p class="page-sub">De Tinashe, Karol G y Ella Langley a Phoebe Bridgers, Drake y Springsteen · Pop, hip hop, country y música latina · 100 canciones</p>
+</header>
+
+<section class="hero">
+  <div class="cover-wrap">
+    <img id="hero-cover" class="cover-img" src="" alt="Melatonin – Tinashe">
+    <p class="cover-cap">ROLLING STONE · 2026</p>
+  </div>
+  <div class="hero-text">
+    <div class="sec-label">Reseña de la lista</div>
+    <p class="rtext">Rolling Stone eligió «Melatonin», de Tinashe, como la mejor canción de 2026, seguida de «BbY WOW», de Karol G con Judeline y Rusowsky, y de «Choosin' Texas», de Ella Langley. Completan el top 10 Phoebe Bridgers, Drake, Bruce Springsteen, Shakira con Burna Boy, Harry Styles, Olivia Rodrigo y Yung Miami.</p>
+    <p class="rtext">La lista mezcla grandes éxitos de las listas de ventas con canciones de pop alternativo, country, rap, electrónica, punk y música latina. Entre los títulos están «Janice STFU», «Aperture», «Danceteria», «Streets of Minneapolis» y «Dai Dai», la canción oficial del Mundial 2026. «Choosin' Texas» y el remix de «Stateside» figuran con año 2025 porque salieron ese año. Esta página no reproduce el texto de Rolling Stone; las reseñas del top 10 son resúmenes propios de datos verificables de cada canción.</p>
+    <p class="rtext">La columna de scrobbles muestra tus reproducciones de Last.fm por canción (vía track.getInfo).</p>
+  </div>
+</section>
+
+<!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Drake</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">American Cars — Noah Kahan</span><span class="s3-c">2 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">Top 10 &mdash; Reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Melatonin">
+    <div class="feat-info">
+      <div class="feat-title">Melatonin</div>
+      <div class="feat-artist">Tinashe</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">Lanzada el 13 de agosto de 2026 como tercer sencillo de «Popstar», el álbum de Tinashe. La produjeron Nightfeelings, Zack Sekoff y Ricky Reed, y un interludio usa un TikTok viral. El video, dirigido por 91 Rules, mezcla bailarines de ballet, hip hop y salón.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="BbY WOW">
+    <div class="feat-info">
+      <div class="feat-title">BbY WOW</div>
+      <div class="feat-artist">Karol G feat. Judeline and Rusowsky</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">«BbY WOW» subió del puesto 5 al 1 de Hot Latin Songs (lista del 29 de agosto de 2026), sacando del primer lugar a «Ahí», de la propia Karol G con Drake, y fue su undécimo número uno. Llegó al 38 del Hot 100, al 37 del Global 200 y al primer lugar de Hot Latin Rhythm Songs. Viene de «No Me Arrepiento de Sentir Tanto».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Choosin' Texas">
+    <div class="feat-info">
+      <div class="feat-title">Choosin' Texas</div>
+      <div class="feat-artist">Ella Langley</div>
+      <div class="feat-meta"><span class="feat-pill">2025</span></div>
+      <p class="feat-rev">Salió en octubre de 2025 y en 2026 se convirtió en la canción con más semanas en el número uno del Hot 100: 23 semanas, por encima de las 22 de «All I Want for Christmas Is You». Tiene cuatro coautores, entre ellos Langley y Miranda Lambert. Está en la lista como 2025 por su año de lanzamiento.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="I Can't Wait">
+    <div class="feat-info">
+      <div class="feat-title">I Can't Wait</div>
+      <div class="feat-artist">Phoebe Bridgers</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">Canción de «Lost Weekend», el tercer álbum de Phoebe Bridgers, publicado el 14 de agosto de 2026 por Dead Oceans. Tuvo video propio, estrenado cuando salió el disco.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Janice STFU">
+    <div class="feat-info">
+      <div class="feat-title">Janice STFU</div>
+      <div class="feat-artist">Drake</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">Cuarta canción de «Iceman», el álbum de Drake del 15 de mayo de 2026. Producida por FnZ, B4U y Rogét Chahayed, debutó en el número uno del Billboard Hot 100, del Hot 100 de Canadá y del Global 200. Habla de los chismes sobre su carrera tras la disputa con Kendrick Lamar de 2024.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">6</div>
+    <img class="feat-cover" id="fc-6" src="" alt="Streets of Minneapolis">
+    <div class="feat-info">
+      <div class="feat-title">Streets of Minneapolis</div>
+      <div class="feat-artist">Bruce Springsteen</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">Springsteen la publicó el 28 de enero de 2026, escrita y grabada en pocos días. La canción llora a Renée Good y Alex Pretti, muertos a manos de agentes federales en Minneapolis, y honra las protestas que siguieron.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">7</div>
+    <img class="feat-cover" id="fc-7" src="" alt="Dai Dai">
+    <div class="feat-info">
+      <div class="feat-title">Dai Dai</div>
+      <div class="feat-artist">Shakira and Burna Boy</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">Canción oficial del Mundial de la FIFA 2026, lanzada alrededor del 15 de mayo de 2026. Es un tema multilingüe que une afrobeats con ritmos latinos. Shakira vuelve así a cantar la canción del torneo, esta vez junto a Burna Boy.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">8</div>
+    <img class="feat-cover" id="fc-8" src="" alt="Aperture">
+    <div class="feat-info">
+      <div class="feat-title">Aperture</div>
+      <div class="feat-artist">Harry Styles</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">Primer sencillo de «Kiss All the Time. Disco, Occasionally.», el álbum de Harry Styles del 6 de marzo de 2026, con producción de Kid Harpoon y Tyler Johnson. Llegó al número uno del Billboard Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">9</div>
+    <img class="feat-cover" id="fc-9" src="" alt="u + me = &lt; 3">
+    <div class="feat-info">
+      <div class="feat-title">u + me = &lt; 3</div>
+      <div class="feat-artist">Olivia Rodrigo</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">Tema de «You Seem Pretty Sad for a Girl So in Love», el tercer álbum de Olivia Rodrigo, publicado el 12 de junio de 2026 por Geffen y producido por Dan Nigro. El disco debutó en el número uno en más de 20 países.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">10</div>
+    <img class="feat-cover" id="fc-10" src="" alt="Spend Dat">
+    <div class="feat-info">
+      <div class="feat-title">Spend Dat</div>
+      <div class="feat-artist">Yung Miami</div>
+      <div class="feat-meta"><span class="feat-pill">2026</span></div>
+      <p class="feat-rev">«Spend Dat» tuvo remixes con Kodak Black y Lil Baby y una versión internacional con Davido, Shenseea y Vybz Kartel. Varios medios la señalaron como una de las canciones del verano de 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="track-section">
+  <div class="sec-label" style="padding-top:1.5rem">Las 100 canciones</div>
+  <div class="track-header">
+    <span style="text-align:right">#</span>
+    <span></span>
+    <span>Canción / Artista</span>
+    <span style="text-align:right">Año</span>
+    <span style="text-align:right">Género</span>
+    <span style="text-align:right">Oyentes</span>
+    <span style="text-align:right">Plays</span>
+    <span style="text-align:right">Mis plays</span>
+  </div>
+  <div id="tracklist"></div>
+</section>
+
+<footer class="page-footer">
+  <span class="foot-left">ROLLING STONE · 100 CANCIONES · 2026</span>
+  <a href="https://www.rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/" target="_blank" class="foot-link">Ver lista original ↗</a>
+</footer>
+
+<script>var BAKED_DATA={"Tinashe|||Melatonin":{"y":"2026","g":""},"Karol G feat. Judeline and Rusowsky|||BbY WOW":{"y":"2026","g":""},"Ella Langley|||Choosin' Texas":{"y":"2025","g":""},"Phoebe Bridgers|||I Can't Wait":{"y":"2026","g":""},"Drake|||Janice STFU":{"y":"2026","g":""},"Bruce Springsteen|||Streets of Minneapolis":{"y":"2026","g":""},"Shakira and Burna Boy|||Dai Dai":{"y":"2026","g":""},"Harry Styles|||Aperture":{"y":"2026","g":""},"Olivia Rodrigo|||u + me = < 3":{"y":"2026","g":""},"Yung Miami|||Spend Dat":{"y":"2026","g":""},"Kelela feat. PinkPantheress|||The Bridge":{"y":"2026","g":""},"Charli XCX|||SS26":{"y":"2026","g":""},"Belly Gang Kushington feat. 21 Savage|||WTF GOIN":{"y":"2026","g":""},"Slayyyter|||Brand New Chanel$":{"y":"2026","g":""},"Beyoncé feat. Maluma|||Cuerpo (Tumbao)":{"y":"2026","g":""},"Swapmeet|||I Know!":{"y":"2026","g":""},"Madonna|||Danceteria":{"y":"2026","g":""},"Underscores|||Lovefield":{"y":"2026","g":""},"BTS|||Hooligan":{"y":"2026","g":""},"PinkPantheress and Zara Larsson|||Stateside (Remix)":{"y":"2025","g":""},"Adéla|||Ain't in LA":{"y":"2026","g":""},"Don Toliver|||E85":{"y":"2026","g":""},"Tame Impala feat. Jennie|||Dracula (Jennie Remix)":{"y":"2026","g":""},"Young Miko|||BIAF<3":{"y":"2026","g":""},"Baby Keem feat. Kendrick Lamar and Momo Boyd|||Good Flirts":{"y":"2026","g":""},"Robyn|||Sexistential":{"y":"2026","g":""},"Drake|||Quebec":{"y":"2026","g":""},"Noah Kahan|||American Cars":{"y":"2026","g":""},"Tyla|||That Girl":{"y":"2026","g":""},"D'Angelo and Slingbaum|||Kamikazi":{"y":"2026","g":""},"J Balvin, DJ Snake, and Ryan Castro|||Tonto":{"y":"2026","g":""},"Man/Woman/Chainsaw|||Nosedive":{"y":"2026","g":""},"Cameron Winter|||It All Fell in the River":{"y":"2026","g":""},"J Cole|||Safety":{"y":"2026","g":""},"Becky G and Santana|||Mi Gran Amor":{"y":"2026","g":""},"Lisa|||SaWaDiKa":{"y":"2026","g":""},"Julia Cumming|||My Life":{"y":"2026","g":""},"A$AP Rocky|||Punk Rocky":{"y":"2026","g":""},"U2|||The Greatest Show on Earth":{"y":"2026","g":""},"Lana Del Rey|||White Feather Hawk Tail Deer Hunter":{"y":"2026","g":""},"Star Moles|||Real Magic":{"y":"2026","g":""},"Ashley Monroe|||I Hate Nashville":{"y":"2026","g":""},"The Strokes|||Dine N'Dash":{"y":"2026","g":""},"Kacey Musgraves|||Mexico Honey":{"y":"2026","g":""},"Beabadoobee feat. the Marías|||All I Did Was Dream of You":{"y":"2026","g":""},"Fall Out Boy|||Aces":{"y":"2026","g":""},"Bella Kay|||i deserve better.":{"y":"2026","g":""},"Max B and French Montana|||Ever Since U Left Me (I Went Deaf)":{"y":"2026","g":""},"This Is Lorelei|||Kid With the Crown":{"y":"2026","g":""},"Taylor Swift|||I Knew It, I Knew You":{"y":"2026","g":""},"Halsey|||Afraid of the Dark":{"y":"2026","g":""},"fakemink|||Blow the Speaker .":{"y":"2026","g":""},"Sombr|||Homewrecker":{"y":"2026","g":""},"GENA|||Who's Got a Problem With GENA":{"y":"2026","g":""},"FLO|||Leak It":{"y":"2026","g":""},"Lucinda Williams|||Low Life":{"y":"2026","g":""},"BabyChiefDoIt|||Ghetto Love Story":{"y":"2026","g":""},"Julia Wolf|||Deep End":{"y":"2026","g":""},"Nia Archives|||Danger":{"y":"2026","g":""},"Lip Critic|||Jackpot":{"y":"2026","g":""},"Rapsody|||Apple Juice":{"y":"2026","g":""},"Alabama Shakes|||I Feel Hope Coming":{"y":"2026","g":""},"Fcukers|||L.U.C.K.Y":{"y":"2026","g":""},"Social Distortion|||Born to Kill":{"y":"2026","g":""},"iKeda|||Tiger Tiger":{"y":"2026","g":""},"Grace Ives|||Stupid Bitches":{"y":"2026","g":""},"John Mayer|||Tom and Jerry":{"y":"2026","g":""},"Daine|||PQC":{"y":"2026","g":""},"Jim Legxacy|||idk idk":{"y":"2026","g":""},"2charm|||You Will Never Be Alone in Barcelona":{"y":"2026","g":""},"Luke Combs|||Alcohol of Fame":{"y":"2026","g":""},"T.I.|||Let 'Em Know":{"y":"2026","g":""},"Niall Horan|||End of an Era":{"y":"2026","g":""},"Jae Stephens|||Sugar Trap":{"y":"2026","g":""},"Remi Wolf|||Twiggy":{"y":"2026","g":""},"Ty Segall|||Black Paint":{"y":"2026","g":""},"Say Now|||Hot & Talking":{"y":"2026","g":""},"The Kid Laroi|||Thank God":{"y":"2026","g":""},"MNEK|||Reverse!!":{"y":"2026","g":""},"Prairie Princess|||Jack Harlow Meal":{"y":"2026","g":""},"Carly Pearce|||Church Girl":{"y":"2026","g":""},"Laundry Day|||I Wanna Love You Babe":{"y":"2026","g":""},"Lily Konigsberg|||Free Byrd":{"y":"2026","g":""},"Temper City|||Self Aware":{"y":"2026","g":""},"Team Dresch|||Growing Underground":{"y":"2026","g":""},"Ringo Starr|||Long Long Road":{"y":"2026","g":""},"Gelli Haha|||Klouds Will Carry Me to Sleep":{"y":"2026","g":""},"Juvenile feat. Megan Thee Stallion|||B.B.B.":{"y":"2026","g":""},"Lala Lala|||Heaven 2":{"y":"2026","g":""},"Lex Walton|||Hipster Runoff":{"y":"2026","g":""},"Fine|||Everything in the Shade":{"y":"2026","g":""},"Eddie 9V|||Whole Lot Coming for You":{"y":"2026","g":""},"Paulie Swan|||Me vs. Mothra":{"y":"2026","g":""},"Liim|||R.I.P Peace":{"y":"2026","g":""},"Jay Buchanan|||True Black":{"y":"2026","g":""},"Zach Bryan feat. Lana Del Rey|||Lies":{"y":"2026","g":""},"Holly Humberstone|||To Love Somebody":{"y":"2026","g":""},"Mike D|||Thank You":{"y":"2026","g":""},"Memphis LK|||Out My Body":{"y":"2026","g":""},"Stella Lefty|||Boston":{"y":"2026","g":""}};
+
+function fetchTO(url, ms){
+  ms = ms || 8000;
+  return Promise.race([
+    fetch(url),
+    new Promise(function(_, reject){ setTimeout(function(){ reject(new Error('timeout')); }, ms); })
+  ]);
+}
+
+
+var SONGS = [[1, "Melatonin", "Tinashe", 2026], [2, "BbY WOW", "Karol G feat. Judeline and Rusowsky", 2026], [3, "Choosin' Texas", "Ella Langley", 2025], [4, "I Can't Wait", "Phoebe Bridgers", 2026], [5, "Janice STFU", "Drake", 2026], [6, "Streets of Minneapolis", "Bruce Springsteen", 2026], [7, "Dai Dai", "Shakira and Burna Boy", 2026], [8, "Aperture", "Harry Styles", 2026], [9, "u + me = < 3", "Olivia Rodrigo", 2026], [10, "Spend Dat", "Yung Miami", 2026], [11, "The Bridge", "Kelela feat. PinkPantheress", 2026], [12, "SS26", "Charli XCX", 2026], [13, "WTF GOIN", "Belly Gang Kushington feat. 21 Savage", 2026], [14, "Brand New Chanel$", "Slayyyter", 2026], [15, "Cuerpo (Tumbao)", "Beyoncé feat. Maluma", 2026], [16, "I Know!", "Swapmeet", 2026], [17, "Danceteria", "Madonna", 2026], [18, "Lovefield", "Underscores", 2026], [19, "Hooligan", "BTS", 2026], [20, "Stateside (Remix)", "PinkPantheress and Zara Larsson", 2025], [21, "Ain't in LA", "Adéla", 2026], [22, "E85", "Don Toliver", 2026], [23, "Dracula (Jennie Remix)", "Tame Impala feat. Jennie", 2026], [24, "BIAF<3", "Young Miko", 2026], [25, "Good Flirts", "Baby Keem feat. Kendrick Lamar and Momo Boyd", 2026], [26, "Sexistential", "Robyn", 2026], [27, "Quebec", "Drake", 2026], [28, "American Cars", "Noah Kahan", 2026], [29, "That Girl", "Tyla", 2026], [30, "Kamikazi", "D'Angelo and Slingbaum", 2026], [31, "Tonto", "J Balvin, DJ Snake, and Ryan Castro", 2026], [32, "Nosedive", "Man/Woman/Chainsaw", 2026], [33, "It All Fell in the River", "Cameron Winter", 2026], [34, "Safety", "J Cole", 2026], [35, "Mi Gran Amor", "Becky G and Santana", 2026], [36, "SaWaDiKa", "Lisa", 2026], [37, "My Life", "Julia Cumming", 2026], [38, "Punk Rocky", "A$AP Rocky", 2026], [39, "The Greatest Show on Earth", "U2", 2026], [40, "White Feather Hawk Tail Deer Hunter", "Lana Del Rey", 2026], [41, "Real Magic", "Star Moles", 2026], [42, "I Hate Nashville", "Ashley Monroe", 2026], [43, "Dine N'Dash", "The Strokes", 2026], [44, "Mexico Honey", "Kacey Musgraves", 2026], [45, "All I Did Was Dream of You", "Beabadoobee feat. the Marías", 2026], [46, "Aces", "Fall Out Boy", 2026], [47, "i deserve better.", "Bella Kay", 2026], [48, "Ever Since U Left Me (I Went Deaf)", "Max B and French Montana", 2026], [49, "Kid With the Crown", "This Is Lorelei", 2026], [50, "I Knew It, I Knew You", "Taylor Swift", 2026], [51, "Afraid of the Dark", "Halsey", 2026], [52, "Blow the Speaker .", "fakemink", 2026], [53, "Homewrecker", "Sombr", 2026], [54, "Who's Got a Problem With GENA", "GENA", 2026], [55, "Leak It", "FLO", 2026], [56, "Low Life", "Lucinda Williams", 2026], [57, "Ghetto Love Story", "BabyChiefDoIt", 2026], [58, "Deep End", "Julia Wolf", 2026], [59, "Danger", "Nia Archives", 2026], [60, "Jackpot", "Lip Critic", 2026], [61, "Apple Juice", "Rapsody", 2026], [62, "I Feel Hope Coming", "Alabama Shakes", 2026], [63, "L.U.C.K.Y", "Fcukers", 2026], [64, "Born to Kill", "Social Distortion", 2026], [65, "Tiger Tiger", "iKeda", 2026], [66, "Stupid Bitches", "Grace Ives", 2026], [67, "Tom and Jerry", "John Mayer", 2026], [68, "PQC", "Daine", 2026], [69, "idk idk", "Jim Legxacy", 2026], [70, "You Will Never Be Alone in Barcelona", "2charm", 2026], [71, "Alcohol of Fame", "Luke Combs", 2026], [72, "Let 'Em Know", "T.I.", 2026], [73, "End of an Era", "Niall Horan", 2026], [74, "Sugar Trap", "Jae Stephens", 2026], [75, "Twiggy", "Remi Wolf", 2026], [76, "Black Paint", "Ty Segall", 2026], [77, "Hot & Talking", "Say Now", 2026], [78, "Thank God", "The Kid Laroi", 2026], [79, "Reverse!!", "MNEK", 2026], [80, "Jack Harlow Meal", "Prairie Princess", 2026], [81, "Church Girl", "Carly Pearce", 2026], [82, "I Wanna Love You Babe", "Laundry Day", 2026], [83, "Free Byrd", "Lily Konigsberg", 2026], [84, "Self Aware", "Temper City", 2026], [85, "Growing Underground", "Team Dresch", 2026], [86, "Long Long Road", "Ringo Starr", 2026], [87, "Klouds Will Carry Me to Sleep", "Gelli Haha", 2026], [88, "B.B.B.", "Juvenile feat. Megan Thee Stallion", 2026], [89, "Heaven 2", "Lala Lala", 2026], [90, "Hipster Runoff", "Lex Walton", 2026], [91, "Everything in the Shade", "Fine", 2026], [92, "Whole Lot Coming for You", "Eddie 9V", 2026], [93, "Me vs. Mothra", "Paulie Swan", 2026], [94, "R.I.P Peace", "Liim", 2026], [95, "True Black", "Jay Buchanan", 2026], [96, "Lies", "Zach Bryan feat. Lana Del Rey", 2026], [97, "To Love Somebody", "Holly Humberstone", 2026], [98, "Thank You", "Mike D", 2026], [99, "Out My Body", "Memphis LK", 2026], [100, "Boston", "Stella Lefty", 2026]];
+
+var FEAT = [["fc-1", "Tinashe", "Melatonin"], ["fc-2", "Karol G feat. Judeline and Rusowsky", "BbY WOW"], ["fc-3", "Ella Langley", "Choosin' Texas"], ["fc-4", "Phoebe Bridgers", "I Can't Wait"], ["fc-5", "Drake", "Janice STFU"], ["fc-6", "Bruce Springsteen", "Streets of Minneapolis"], ["fc-7", "Shakira and Burna Boy", "Dai Dai"], ["fc-8", "Harry Styles", "Aperture"], ["fc-9", "Olivia Rodrigo", "u + me = < 3"], ["fc-10", "Yung Miami", "Spend Dat"]];
+
+var LIST_TYPE="canciones";
+var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";
+var LFM_USER = "lartzrodriguez";
+
+function setImg(el, url) {
+  el.src = url; el.style.opacity = "1";
+  el.onerror = function() { el.style.opacity = "0.07"; el.onerror = null; };
+}
+function loadArt(el, artist, track) {
+  fetchTO("https://itunes.apple.com/search?term=" + encodeURIComponent(track + " " + artist) + "&media=music&entity=song&limit=5&country=us")
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      var results = d.results || [];
+      var a = artist.toLowerCase().replace(/[^a-z0-9]/g," ").trim().split(" ")[0];
+      var match = null;
+      for (var i = 0; i < results.length; i++) {
+        if (results[i].artistName && results[i].artistName.toLowerCase().indexOf(a) >= 0) { match = results[i]; break; }
+      }
+      if (!match && results.length) match = results[0];
+      if (match && match.artworkUrl100) setImg(el, match.artworkUrl100.replace("100x100bb","600x600bb"));
+      if(match){
+        var rowG=el.closest?el.closest(".track-row"):null;
+        if(rowG&&match.primaryGenreName){
+          var genElG=rowG.querySelector(".track-genre");
+          if(genElG&&genElG.classList.contains("loading")){
+            genElG.textContent=match.primaryGenreName;
+            genElG.classList.remove("loading");
+          }
+        }
+      }
+      else throw new Error("no artwork");
+    })
+    .catch(function() {
+      fetchTO("https://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=" + LFM_KEY + "&artist=" + encodeURIComponent(artist) + "&track=" + encodeURIComponent(track) + "&autocorrect=1&format=json")
+        .then(function(r) { return r.json(); })
+        .then(function(d) {
+          var imgs = (d && d.track && d.track.album && d.track.album.image) ? d.track.album.image : [];
+          var best = null;
+          for (var i = 0; i < imgs.length; i++) { if (imgs[i].size === "extralarge") { best = imgs[i]; break; } }
+          if (!best) for (var j = 0; j < imgs.length; j++) { if (imgs[j].size === "large") { best = imgs[j]; break; } }
+          var u = best ? best["#text"] : "";
+          if (u && u.length > 10 && u.indexOf("2a96cbd8b46e442fc41c2b86b821562f") < 0) setImg(el, u);
+        }).catch(function() {});
+    });
+}
+loadArt(document.getElementById("hero-cover"), "Tinashe", "Melatonin");
+FEAT.forEach(function(fc, i) {
+  setTimeout(function() { var el = document.getElementById(fc[0]); if (el) loadArt(el, fc[1], fc[2]); }, i * 300);
+});
+var container = document.getElementById("tracklist");
+var frag = document.createDocumentFragment();
+SONGS.forEach(function(item) {
+  var num = item[0], title = item[1], artist = item[2], year = item[3];
+  var row = document.createElement("div");
+  row.className = "track-row";
+  row.innerHTML =
+    "<div class=\"track-num\">" + num + "</div>" +
+    "<img class=\"track-cover\" data-artist=\"" + encodeURIComponent(artist) + "\" data-album=\"" + encodeURIComponent(title) + "\" src=\"\" style=\"opacity:0\" alt=\"" + title.replace(/"/g,"&quot;") + "\">" +
+    "<div style=\"min-width:0\"><div class=\"track-name\">" + title + "</div><div class=\"track-artist\">" + artist + "</div></div>" +
+    "<div class=\"track-year\">" + year + "</div>" +
+    "<div class=\"track-genre loading track-extra-trigger\" data-lfm-artist=\"" + encodeURIComponent(artist) + "\" data-lfm-title=\"" + encodeURIComponent(title) + "\">&#8212;</div>" + 
+    "<div class=\"track-listeners loading\">&#8212;</div>" + 
+    "<div class=\"track-playcount loading\">&#8212;</div>" + 
+    "<div class=\"track-scrobbles loading\" data-lfm-artist=\"" + encodeURIComponent(artist) + "\" data-lfm-album=\"" + encodeURIComponent(title) + "\">—</div>";
+  frag.appendChild(row);
+});
+container.appendChild(frag);
+  if(typeof extraObs!=="undefined"&&typeof observeExtras==="function") observeExtras();
+var artQ = [], artTimer = null;
+function flushArt() {
+  var batch = artQ.splice(0, 8);
+  for (var i = 0; i < batch.length; i++) { loadArt(batch[i], decodeURIComponent(batch[i].dataset.artist), decodeURIComponent(batch[i].dataset.album)); }
+  if (artQ.length > 0) artTimer = setTimeout(flushArt, 500);
+}
+var artObs = new IntersectionObserver(function(entries) {
+  for (var i = 0; i < entries.length; i++) { if (!entries[i].isIntersecting) continue; artObs.unobserve(entries[i].target); artQ.push(entries[i].target); }
+  clearTimeout(artTimer); artTimer = setTimeout(flushArt, 80);
+}, { rootMargin: "800px" });
+var covers = document.querySelectorAll(".track-cover");
+for (var i = 0; i < covers.length; i++) artObs.observe(covers[i]);
+var lfmCache = {}, lfmQ = [], lfmBusy = false;
+function processLfmQ() {
+  if (lfmBusy || lfmQ.length === 0) return;
+  lfmBusy = true;
+  var el = lfmQ.shift();
+  var artist = decodeURIComponent(el.dataset.lfmArtist || "");
+  var track  = decodeURIComponent(el.dataset.lfmAlbum  || "");
+  var key = artist + "|||" + track;
+  if (lfmCache[key] !== undefined) { renderScrobble(el, lfmCache[key]); lfmBusy = false; setTimeout(processLfmQ, 30); return; }
+  fetchTO("https://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=" + LFM_KEY + "&artist=" + encodeURIComponent(artist) + "&track=" + encodeURIComponent(track) + "&username=" + LFM_USER + "&autocorrect=1&format=json")
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      var count = parseInt((d && d.track && d.track.userplaycount) || 0, 10);
+      lfmCache[key] = count; renderScrobble(el, count);
+    })
+    .catch(function() { el.textContent = "—"; el.classList.remove("loading"); })
+    .finally(function() { lfmBusy = false; setTimeout(processLfmQ, 200); });
+}
+function renderScrobble(el, count) {
+  el.classList.remove("loading");
+  el.textContent = count > 0 ? count.toLocaleString() : "0";
+  if (!count) el.classList.add("zero");
+}
+var lfmObs = new IntersectionObserver(function(entries) {
+  for (var i = 0; i < entries.length; i++) { if (!entries[i].isIntersecting) continue; lfmObs.unobserve(entries[i].target); lfmQ.push(entries[i].target); processLfmQ(); }
+}, { rootMargin: "400px" });
+var scrobbles = document.querySelectorAll(".track-scrobbles");
+for (var i = 0; i < scrobbles.length; i++) lfmObs.observe(scrobbles[i]);
+
+
+// ── Last.fm: genre, listeners, playcount, album ───────────────────────────
+var extraQ=[], extraBusy=false;
+function processExtra(){
+  if(extraBusy||!extraQ.length) return;
+  extraBusy=true;
+  var el=extraQ.shift();
+  var artist=decodeURIComponent(el.dataset.lfmArtist||'');
+  var title=decodeURIComponent(el.dataset.lfmTitle||'');
+  var isAlb=(typeof LIST_TYPE!=='undefined')&&LIST_TYPE==='albumes';
+  var method=isAlb?'album.getinfo':'track.getinfo';
+  var param=isAlb?'&album=':'&track=';
+  fetchTO('https://ws.audioscrobbler.com/2.0/?method='+method+
+        '&api_key='+LFM_KEY+
+        '&artist='+encodeURIComponent(artist)+
+        param+encodeURIComponent(title)+'&autocorrect=1&format=json')
+    .then(function(r){return r.json()})
+    .then(function(d){
+      var obj=d.track||d.album; if(!obj) return;
+      var row=el.closest('.track-row'); if(!row) return;
+      /* año automático deshabilitado: wiki.published es fecha del artículo, no del álbum */
+
+      // Listeners
+      var lsEl=row.querySelector('.track-listeners');
+      if(lsEl&&obj.listeners){
+        var ls=parseInt(obj.listeners);
+        lsEl.textContent=ls>=1000000?(ls/1000000).toFixed(1)+'M':ls>=1000?(ls/1000).toFixed(0)+'K':ls;
+        lsEl.classList.remove('loading');
+      }
+      // Playcount
+      var pcEl=row.querySelector('.track-playcount');
+      if(pcEl&&obj.playcount){
+        var pc=parseInt(obj.playcount);
+        pcEl.textContent=pc>=1000000?(pc/1000000).toFixed(1)+'M':pc>=1000?(pc/1000).toFixed(0)+'K':pc;
+        pcEl.classList.remove('loading');
+      }
+      // Album title (canciones)
+      if(!isAlb&&obj.album&&obj.album.title){
+        var albEl=row.querySelector('.track-album');
+        if(albEl) albEl.textContent=obj.album.title;
+      }
+      // Año real — MusicBrainz release-group first-release-date (fecha original, no reedición)
+      var yrEl=row.querySelector('.track-year');
+      if(yrEl && (!yrEl.textContent || yrEl.textContent==='\u2014' || yrEl.textContent==='' || /^\d0s$/i.test(yrEl.textContent))){
+        mbYearQueue.push({el:yrEl, artist:artist, title:title});
+        processMbYear();
+      }
+
+      // Genre — mirar primero datos horneados, luego getTopTags si falta
+      var genEl=row.querySelector('.track-genre');
+      if(genEl&&genEl.classList.contains('loading')){
+        var bakedKey=artist+'|||'+title;
+        var baked=(typeof BAKED_DATA!=='undefined')?BAKED_DATA[bakedKey]:null;
+        if(baked&&baked.g){
+          genEl.textContent=baked.g;
+          genEl.classList.remove('loading');
+        } else {
+        var topMethod=isAlb?'album.gettoptags':'track.gettoptags';
+        fetchTO('https://ws.audioscrobbler.com/2.0/?method='+topMethod+
+              '&api_key='+LFM_KEY+
+              '&artist='+encodeURIComponent(artist)+
+              param+encodeURIComponent(title)+'&autocorrect=1&format=json')
+          .then(function(r2){return r2.json();})
+          .then(function(td){
+            var tt=td&&td.toptags&&td.toptags.tag;
+            if(!tt) return;
+            if(!Array.isArray(tt)) tt=[tt];
+            var skipT=['seen live','favorites','favourite','love','awesome','great','good','music'];
+            var validT=tt.filter(function(t){return t.name&&skipT.indexOf(t.name.toLowerCase())<0&&!/^(19|20)\d{2}$/.test(t.name)&&!/^\d0s$/i.test(t.name)&&t.name.length<=25&&t.name.trim().split(/\s+/).length<=3;});
+            if(validT.length&&genEl.classList.contains('loading')){
+              genEl.textContent=validT[0].name.charAt(0).toUpperCase()+validT[0].name.slice(1);
+              genEl.classList.remove('loading');
+            }
+          })
+          .catch(function(){});
+        }
+      }
+    })
+    .catch(function(){})
+    .finally(function(){extraBusy=false;setTimeout(processExtra,280);});
+}
+
+// ── MusicBrainz: año real de lanzamiento (first-release-date) ─────────────
+var mbYearQueue=[], mbYearBusy=false, mbYearLastCall=0;
+function processMbYear(){
+  if(mbYearBusy||!mbYearQueue.length) return;
+  var now=Date.now();
+  var since=now-mbYearLastCall;
+  var wait=since<1100?1100-since:0;
+  mbYearBusy=true;
+  setTimeout(function(){
+    mbYearLastCall=Date.now();
+    var item=mbYearQueue.shift();
+    var q='artist:"'+item.artist.replace(/"/g,'')+'" AND release:"'+item.title.replace(/"/g,'')+'"';
+    fetchTO('https://musicbrainz.org/ws/2/release-group/?query='+encodeURIComponent(q)+'&fmt=json&limit=1', 9000)
+      .then(function(r){return r.json();})
+      .then(function(d){
+        var rg=d&&d['release-groups']&&d['release-groups'][0];
+        if(rg&&rg['first-release-date']){
+          var yr=rg['first-release-date'].substring(0,4);
+          if(/^(19|20)\d{2}$/.test(yr)&&item.el.classList.contains('loading')||( /^(19|20)\d{2}$/.test(yr)&&(!item.el.textContent||item.el.textContent==='\u2014'||item.el.textContent===''||/^\d0s$/i.test(item.el.textContent)))){
+            item.el.textContent=yr;
+            item.el.classList.remove('loading');
+          }
+        }
+      })
+      .catch(function(){})
+      .finally(function(){mbYearBusy=false;processMbYear();});
+  }, wait);
+}
+
+var extraObs=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(!e.isIntersecting) return;
+    extraObs.unobserve(e.target);
+    extraQ.push(e.target);
+    processExtra();
+  });
+},{rootMargin:'600px'});
+function observeExtras(){
+  document.querySelectorAll('.track-extra-trigger').forEach(function(g){
+    if(!g.dataset.obs){g.dataset.obs='1';extraObs.observe(g);}
+  });
+}
+setTimeout(observeExtras, 200);
+
+// feat pills: género desde Last.fm para items sin genre
+function loadFeatTags(){
+  document.querySelectorAll('.feat-item').forEach(function(item,idx){
+    var titleEl=item.querySelector('.feat-title');
+    var artistEl=item.querySelector('.feat-artist');
+    var metaEl=item.querySelector('.feat-meta');
+    if(!titleEl||!artistEl||!metaEl) return;
+    var pills=metaEl.querySelectorAll('.feat-pill');
+    if(pills.length>1) return;
+    var artist=artistEl.textContent.trim();
+    var title=titleEl.textContent.trim();
+    var isAlb=(typeof LIST_TYPE!=='undefined')&&LIST_TYPE==='albumes';
+    var method=isAlb?'album.getinfo':'track.getinfo';
+    var param=isAlb?'&album=':'&track=';
+    (function(m,a,ti){
+      setTimeout(function(){
+        fetchTO('https://ws.audioscrobbler.com/2.0/?method='+method+'&api_key='+LFM_KEY+'&artist='+encodeURIComponent(a)+param+encodeURIComponent(ti)+'&autocorrect=1&format=json')
+          .then(function(r){return r.json()}).then(function(d){
+          var rowC=el.closest?el.closest(".track-row"):null;
+          if(rowC&&d.track&&d.track.toptags&&d.track.toptags.tag){
+            var genElC=rowC.querySelector(".track-genre");
+            if(genElC&&genElC.classList.contains("loading")){
+              var tagsC=d.track.toptags.tag;
+              if(!Array.isArray(tagsC)) tagsC=[tagsC];
+              var skipC=['seen live','favorites','favourite','love','awesome','great','good','music'];
+              var validC=tagsC.filter(function(t){return t.name&&skipC.indexOf(t.name.toLowerCase())<0&&!/^(19|20)\d{2}$/.test(t.name)&&!/^\d0s$/i.test(t.name)&&t.name.length<=25&&t.name.trim().split(/\s+/).length<=3;});
+              if(validC.length){genElC.textContent=validC[0].name.charAt(0).toUpperCase()+validC[0].name.slice(1);genElC.classList.remove("loading");}
+            }
+          }
+            var obj=d.track||d.album; if(!obj) return;
+            var skip=['seen live','favorites','favourite','love','awesome','great','good','music'];
+            if(obj.toptags&&obj.toptags.tag){
+              var tags=obj.toptags.tag;
+              if(!Array.isArray(tags)) tags=[tags];
+              var valid=tags.filter(function(t){return t.name&&skip.indexOf(t.name.toLowerCase())<0;});
+              valid.slice(0,2).forEach(function(t){
+                var pill=document.createElement('span');
+                pill.className='feat-pill';
+                pill.textContent=t.name.charAt(0).toUpperCase()+t.name.slice(1);
+                m.appendChild(pill);
+              });
+            }
+          }).catch(function(){});
+      },idx*300);
+    })(metaEl,artist,title);
+  });
+}
+setTimeout(loadFeatTags,800);
+
+</script>
+<script src="senal-topbar.js"></script>
+<script src="senal-search.js?v=7"></script>
+</body>
+</html>
