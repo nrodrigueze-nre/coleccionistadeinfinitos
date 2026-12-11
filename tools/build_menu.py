@@ -19,19 +19,21 @@ COUNTS = {
  'albumes-latinos': n(lambda s,t: s in ('latin','latinas','albums-latin') and t=='albumes'),
  'canciones-latinas': n(lambda s,t: s in ('latin','latinas','songs-latin') and t=='canciones'),
  'tematicas': n(lambda s,t: s in ('tematica','thematic')),
+ 'colecciones': n(lambda s,t: s=='coleccion'),
  'anuales': n(lambda s,t: s=='annual'),
  'decadas': n(lambda s,t: s=='decades'),
  'generos': n(lambda s,t: s=='genres'),
  'cronologia': n(lambda s,t: t=='cronologia'),
 }
 LBL = {'super':'Superlistas','albumes-globales':'Álbumes Globales','canciones-globales':'Canciones Globales',
- 'albumes-latinos':'Álbumes Latinos','canciones-latinas':'Canciones Latinas','tematicas':'Temáticas',
+ 'albumes-latinos':'Álbumes Latinos','canciones-latinas':'Canciones Latinas','tematicas':'Temáticas','colecciones':'Colecciones',
  'anuales':'Listas Anuales','decadas':'Por Décadas','generos':'Por Géneros','cronologia':'Cronología'}
 def a(k): return '        <a href="index.html#%s">%s <span class="si-count">· %d</span></a>' % (k, LBL[k], COUNTS[k])
 GROUPS = [('Superlistas',['super','albumes-globales','canciones-globales'],''),
  ('Música latina',['albumes-latinos','canciones-latinas'],''),
  ('Por época',['anuales','decadas','cronologia'],''),
- ('Por tema / género',['tematicas','generos'],'\n        <a href="music-quotes-page.html">Music Quotes <span class="si-count">nuevo</span></a>')]
+ ('Por tema / género',['tematicas','generos'],'\n        <a href="music-quotes-page.html">Music Quotes <span class="si-count">nuevo</span></a>'),
+ ('Colecciones',['colecciones'],'')]
 BLOCK = ('<div class="si-dropdown" id="siDropdown">\n    <div class="si-dropdown-in">\n' +
  '\n'.join('      <div class="si-catgroup"><b>%s</b>\n%s%s</div>' % (t, '\n'.join(a(k) for k in ks), extra) for t, ks, extra in GROUPS) +
  '\n    </div>\n  </div>')

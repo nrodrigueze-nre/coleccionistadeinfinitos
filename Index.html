@@ -485,6 +485,7 @@ a{color:inherit;}
       <div class="si-catgroup" id="catg-2"><b>Música latina</b></div>
       <div class="si-catgroup" id="catg-3"><b>Por época</b></div>
       <div class="si-catgroup" id="catg-4"><b>Por tema / género</b></div>
+      <div class="si-catgroup" id="catg-5"><b>Colecciones</b></div>
     </div>
   </div>
   <div class="bc" id="bc"><span class="crumb">Inicio</span></div>
@@ -3570,7 +3571,7 @@ const SECTIONS = {
   "rolling-stone-20-grandes-discos-salsa.html": "albums-latin",
   "libro-rock-colombiano-100-discos.html": "albums-latin",
   "rolling-stone-20-grandes-canciones-rap-colombiano.html": "songs-latin",
-  "putumayo-world-music-coleccion.html": "super",
+  "putumayo-world-music-coleccion.html": "coleccion",
   "rolling-stone-15-canciones-futbol-espanol.html": "thematic",
   "digitaldreamdoor-30-greatest-us-latin-rap-songs.html": "songs-latin",
   "digitaldreamdoor-60-greatest-latin-urban-songs.html": "songs-latin",
@@ -3770,7 +3771,7 @@ function homeHTML(){
 var LBLS={home:'Inicio',aclamados:'Más aclamados',super:'Superlistas',
   'albumes-globales':'Álbumes Globales','canciones-globales':'Canciones Globales',
   'albumes-latinos':'Álbumes Latinos','canciones-latinas':'Canciones Latinas',
-  tematicas:'Temáticas',anuales:'Listas Anuales',decadas:'Por Décadas',generos:'Por Géneros',cronologia:'Cronología',top12:'Mi Top 12',todas:'Todas las listas'};
+  tematicas:'Temáticas',colecciones:'Colecciones',anuales:'Listas Anuales',decadas:'Por Décadas',generos:'Por Géneros',cronologia:'Cronología',top12:'Mi Top 12',todas:'Todas las listas'};
 
 var SEC_FILTERS={
   super:              function(l){return SECTIONS[l.file]==='super';},
@@ -3779,6 +3780,7 @@ var SEC_FILTERS={
   'albumes-latinos':  function(l){var s=SECTIONS[l.file];return (s==='latin'||s==='latinas'||s==='albums-latin')&&l.type==='albumes';},
   'canciones-latinas':function(l){var s=SECTIONS[l.file];return (s==='latin'||s==='latinas'||s==='songs-latin')&&l.type==='canciones';},
   tematicas:          function(l){var s=SECTIONS[l.file];return s==='tematica'||s==='thematic';},
+  colecciones:        function(l){return SECTIONS[l.file]==='coleccion';},
   anuales:            function(l){return SECTIONS[l.file]==='annual';},
   decadas:            function(l){return SECTIONS[l.file]==='decades';},
   generos:            function(l){return SECTIONS[l.file]==='genres';},
@@ -3946,6 +3948,7 @@ var SNAMES={super:'Superlistas',global:'Globales','albums-global':'Globales','so
   tematica:'Temáticas',thematic:'Temáticas'};
 function mapSecToNav(s){
   if(s==='super') return 'super';
+  if(s==='coleccion') return 'colecciones';
   if(s==='tematica'||s==='thematic') return 'tematicas';
   if(s==='albums-latin'||s==='latinas') return 'albumes-latinos';
   if(s==='songs-latin') return 'canciones-latinas';
@@ -4080,6 +4083,7 @@ var CAT_ICONS = {
   'canciones-globales':'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
   'albumes-latinos':'<ellipse cx="12" cy="12" rx="10" ry="3"/><path d="M2 12c0 4.418 4.477 8 10 8s10-3.582 10-8"/><path d="M2 5c0 4.418 4.477 8 10 8s10-3.582 10-8"/>',
   'canciones-latinas':'<path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/>',
+  colecciones:'<path d="M4 4h4v16H4z"/><path d="M10 4h4v16h-4z"/><path d="M16.5 5.5l3.8-1 3.2 14.6-3.8 1z"/>',
   tematicas:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>',
   anuales:'<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>',
   decadas:'<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
@@ -4087,7 +4091,7 @@ var CAT_ICONS = {
   cronologia:'<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>'
 };
 var CAT_ORDER = ['super','albumes-globales','canciones-globales','albumes-latinos',
-                  'canciones-latinas','tematicas','anuales','decadas','generos'];
+                  'canciones-latinas','tematicas','colecciones','anuales','decadas','generos'];
 
 function catLink(key){
   var fn = SEC_FILTERS[key];
@@ -4100,7 +4104,8 @@ function renderDropdownCategories(){
     'catg-1': ['super','albumes-globales','canciones-globales'],
     'catg-2': ['albumes-latinos','canciones-latinas'],
     'catg-3': ['anuales','decadas','cronologia'],
-    'catg-4': ['tematicas','generos']
+    'catg-4': ['tematicas','generos'],
+    'catg-5': ['colecciones']
   };
   Object.keys(map).forEach(function(gid){
     var el = document.getElementById(gid);
