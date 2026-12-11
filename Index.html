@@ -379,6 +379,8 @@ a{color:inherit;}
 .card{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:0!important;position:relative;overflow:hidden!important;transition:border-color .2s,transform .2s;}
 .card::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,var(--p),var(--c));z-index:2;}
 .card:hover{transform:translateY(-3px);border-color:var(--p)!important;box-shadow:none!important;}
+.card.card-latest{border-color:var(--c)!important;box-shadow:0 0 0 1px var(--c) inset;}
+.bdg.nuevo{background:var(--c);color:#06101f;font-weight:600;}
 .card-stripe{display:none!important;}
 .card-top{padding:20px 20px 10px 24px!important;}
 .card-cover{width:40px!important;height:40px!important;border-radius:8px!important;background:var(--bg2)!important;border:1px solid var(--line)!important;}
@@ -3779,8 +3781,17 @@ function sectionHTML(sec){
   var lbl=LBLS[sec]||sec;
   var fn=SEC_FILTERS[sec];
   var items=fn?LISTS.filter(fn):[];
-  var h='<div class="sec-head"><h1>'+lbl+'</h1><p>'+items.length+' listas · más recientes primero</p></div>';
-  return h+(items.length?'<div class="grid">'+items.map(card).join('')+'</div>':'<p style="color:var(--text3);font-size:14px;margin-top:16px">No hay listas en esta sección.</p>');
+  items=items.slice().sort(function(x,y){return x.title.localeCompare(y.title,'es',{sensitivity:'base',numeric:true});});
+  var latest=null,best=1e9;
+  items.forEach(function(l){var i=LAST5.indexOf(l.file);if(i>=0&&i<best){best=i;latest=l;}});
+  if(latest){items=[latest].concat(items.filter(function(l){return l!==latest;}));}
+  var cardS=function(l){
+    var c=card(l);
+    if(l!==latest) return c;
+    return c.replace('<div class="card"','<div class="card card-latest"').replace('<div class="card-badges">','<div class="card-badges"><span class="bdg nuevo">última subida</span>');
+  };
+  var h='<div class="sec-head"><h1>'+lbl+'</h1><p>'+items.length+' listas · orden alfabético'+(latest?' · la última subida va primero':'')+'</p></div>';
+  return h+(items.length?'<div class="grid">'+items.map(cardS).join('')+'</div>':'<p style="color:var(--text3);font-size:14px;margin-top:16px">No hay listas en esta sección.</p>');
 }
 
 
