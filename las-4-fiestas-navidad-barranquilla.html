@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="color-scheme" content="light only">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Las 4 Fiestas · Navidad y Año Nuevo en Barranquilla</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+
+
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light only}
+body{font-family:'DM Sans',sans-serif;background:#fff;color:#0d1117;min-height:100vh}
+a{color:inherit;text-decoration:none}
+
+/* PAGE HEADER — azul marino fullwidth */
+.page-header{background:#1a2f5a;padding:1.5rem 2.5rem 1.4rem}
+.source-row{display:flex;align-items:center;gap:8px;margin-bottom:.6rem}
+.badge{font-size:10px;font-weight:600;letter-spacing:2px;color:#7ab0ff;border:1px solid #2a4a7a;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.08)}
+.badge-year{font-size:10px;letter-spacing:1.5px;color:#6a90b8;border:1px solid #2a4a7a;padding:3px 10px;border-radius:99px}
+.page-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(20px,3vw,42px);font-weight:400;letter-spacing:3px;color:#fff;line-height:1;display:block;margin-bottom:.4rem}
+.page-sub{font-size:13px;color:#8aaad8;font-weight:300;letter-spacing:.3px}
+.back-link{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#7ab0ff;margin-bottom:.8rem;text-decoration:none;transition:color .15s}
+.back-link:hover{color:#fff}
+.back-link svg{width:12px;height:12px}
+
+/* HERO */
+.hero{padding:1.75rem 2.5rem;display:flex;gap:2rem;align-items:flex-start;border-bottom:1px solid #e8ecf4;background:#fff}
+.cover-wrap{flex-shrink:0}
+.cover-img{width:160px;height:160px;object-fit:cover;border-radius:6px;border:1px solid #e0e4ee;display:block;background:#f0f2f8}
+.cover-cap{font-size:10px;color:#ffffff;letter-spacing:1.5px;text-align:center;margin-top:6px}
+.hero-text{flex:1}
+.sec-label{font-size:10px;font-weight:600;letter-spacing:2px;color:#7ab0ff;text-transform:uppercase;margin-bottom:.8rem;display:flex;align-items:center;gap:10px}
+.sec-label::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.15)}
+.rtext{font-size:14px;color:#4a5568;line-height:1.85;font-weight:300}
+.rtext+.rtext{margin-top:.8rem}
+
+/* ABOUT */
+.about-sec{padding:1.5rem 2.5rem;border-bottom:1px solid #e8ecf4;background:#fff}
+
+/* FEAT SECTION */
+.feat-section{padding:1.5rem 2.5rem;border-bottom:1px solid #1a3a6a;background:#2a4a7a}
+.feat-item{display:flex;gap:1.25rem;align-items:flex-start;padding:1.1rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.feat-item:last-child{border-bottom:none}
+.feat-pos{font-family:'Bebas Neue',sans-serif;font-size:28px;color:rgba(255,255,255,.25);letter-spacing:1px;line-height:1;width:34px;text-align:right;flex-shrink:0;padding-top:4px}
+.feat-cover{width:64px;height:64px;object-fit:cover;border-radius:5px;border:1px solid rgba(255,255,255,.15);flex-shrink:0;background:rgba(255,255,255,.05)}
+.feat-info{flex:1;min-width:0}
+.feat-meta{display:flex;gap:6px;margin-bottom:6px;flex-wrap:wrap}
+.feat-pill{display:inline-block;font-size:10px;color:#0d1933;border:1px solid #8aaad8;padding:1px 8px;border-radius:99px;background:#e0eaff;font-weight:600}
+.feat-year{font-size:10px;color:#7ab0ff;font-weight:700;letter-spacing:1.5px;margin-bottom:3px}
+.feat-decade{font-size:10px;color:#7ab0ff;font-weight:500;letter-spacing:1px;margin-bottom:7px}
+.feat-vocalist{font-size:11px;color:#8aaad8;font-weight:400;margin-bottom:7px}
+.feat-title{font-size:14px;font-weight:500;color:#ffffff;margin-bottom:1px}
+.feat-artist{font-size:12px;color:#8aaad8;font-weight:300;margin-bottom:7px}
+.feat-rev{font-size:14px;color:#c8d8f0;line-height:1.8;font-weight:300}
+
+/* TRACK SECTION — con franja lateral */
+.track-section{padding:0 2.5rem 2.5rem;background:#fff}
+.section-stripe{height:4px}
+.track-header{display:grid;grid-template-columns:46px 54px 1fr 52px 100px 80px 80px 80px;gap:1rem;align-items:center;padding:.8rem 0 .65rem;border-bottom:1px solid #e8ecf4;position:sticky;top:0;background:#fff;z-index:10}
+.track-header span{font-size:10px;font-weight:600;letter-spacing:1.5px;color:#9aa3b2;text-transform:uppercase}
+.track-row{display:grid;grid-template-columns:46px 54px 1fr 52px 100px 80px 80px 80px;gap:1rem;align-items:center;padding:.45rem 0 .45rem 0;border-bottom:1px solid #f0f2f8;transition:background .1s;border-left:3px solid transparent;padding-left:6px}
+.track-row:hover{background:#f8f9fc;border-left-color:var(--stripe,#1a2f5a)}
+.track-num{font-family:'Bebas Neue',sans-serif;font-size:18px;color:#1a2f5a;text-align:right;letter-spacing:1px;line-height:1}
+.track-cover{width:46px;height:46px;object-fit:cover;border-radius:4px;border:1px solid #e0e4ee;background:#f0f2f8;display:block}
+.track-name{font-size:13px;font-weight:400;color:#0d1117;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-artist{font-size:11px;color:#9aa3b2;font-weight:300}
+.track-year{font-size:11px;color:#1a2f5a;font-weight:600;text-align:right}
+.track-decade{font-size:11px;color:#16604a;font-weight:500;text-align:center}
+.track-genre{font-size:10px;color:#9aa3b2;font-weight:400;text-align:right;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-country{font-size:10px;color:#9aa3b2;font-weight:400;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-sales{font-size:11px;color:#4a5568;font-weight:400;text-align:right;white-space:nowrap}
+.track-vocalist{font-size:11px;color:#16604a;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-bassist{font-size:11px;color:#16604a;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-drummer{font-size:11px;color:#16604a;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-scrobbles{font-size:11px;color:#1a2f5a;font-weight:600;text-align:right;white-space:nowrap}
+.track-scrobbles.loading,.loading{color:#c0c8d8;font-weight:300}
+.track-scrobbles.zero,.zero{color:#dde2ee}
+
+/* FOOTER */
+.page-footer{border-top:1px solid #e8ecf4;padding:1.2rem 2.5rem;display:flex;justify-content:space-between;background:#f8f9fc}
+.foot-left{font-size:11px;color:#9aa3b2;letter-spacing:1px}
+.foot-note{font-size:10px;color:#b0b8c8;letter-spacing:.3px}
+.foot-link{font-size:11px;color:#1a2f5a}
+.foot-link:hover{color:#0d1117}
+
+@media(max-width:640px){
+  .page-header,.hero,.feat-section,.about-sec,.track-section,.page-footer{padding-left:1rem;padding-right:1rem}
+  .hero{flex-direction:column}
+  .cover-img{width:130px;height:130px}
+  .track-header,.track-row{grid-template-columns:34px 42px 1fr 52px}
+}
+.feat-section .sec-label{color:#7ab0ff}
+.feat-section .sec-label::after{background:rgba(255,255,255,.15)}
+.track-playcount{font-size:11px;color:#7a1a6a;font-weight:600;text-align:right;white-space:nowrap}
+.track-playcount.loading{color:#c0c8d8;font-weight:300}
+.track-listeners{font-size:11px;color:#16604a;font-weight:600;text-align:right;white-space:nowrap}
+.track-listeners.loading{color:#c0c8d8;font-weight:300}
+.track-album{font-size:10px;color:#9aa3b2;font-weight:300;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+@media(max-width:640px){.track-listeners,.track-genre,.track-playcount{display:none}}
+
+
+.track-listeners{font-size:11px;color:#16604a;font-weight:600;text-align:right;white-space:nowrap}
+.track-listeners.loading{color:#c0c8d8;font-weight:300}
+.track-playcount{font-size:11px;color:#7a1a6a;font-weight:600;text-align:right;white-space:nowrap}
+.track-playcount.loading{color:#c0c8d8;font-weight:300}
+.track-album{font-size:10px;color:#9aa3b2;font-weight:300;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+@media(max-width:640px){.track-listeners,.track-genre,.track-playcount{display:none}}</style>
+<style>:root{color-scheme:light only}
+html,body{background:#fff!important;color:#0d1117!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="senal-list-theme.css?v=2">
+</head>
+<body>
+<div class="si-topbar">
+  <div class="genreStrip">
+    <div class="bgtrack"><img src="menu-bg-strip.jpg" alt=""><img src="menu-bg-strip.jpg" alt=""></div>
+  </div>
+  <div class="si-topbar-row">
+    <a class="si-brand" href="index.html"><div class="si-mark"></div><span class="si-name">Coleccionista de Infinitos</span></a>
+    <div class="si-navRight">
+      <nav class="si-quickNav">
+        <a href="index.html#aclamados">Más aclamados</a>
+        <a href="index.html#top12">Mi Top 12</a>
+        <a href="index.html#cronologia">Cronología</a>
+        <a href="index.html#todas">Todas las listas</a>
+        <a href="music-quotes-page.html">Music Quotes</a>
+      </nav>
+      <button class="si-menuBtn" id="siMenuBtn">Categorías <span class="si-chev"></span></button>
+    </div>
+  </div>
+  <div class="si-dropdown" id="siDropdown">
+    <div class="si-dropdown-in">
+      <div class="si-catgroup"><b>Superlistas</b>
+        <a href="index.html#super">Superlistas <span class="si-count">· 21</span></a>
+        <a href="index.html#albumes-globales">Álbumes Globales <span class="si-count">· 4</span></a>
+        <a href="index.html#canciones-globales">Canciones Globales <span class="si-count">· 9</span></a></div>
+      <div class="si-catgroup"><b>Música latina</b>
+        <a href="index.html#albumes-latinos">Álbumes Latinos <span class="si-count">· 19</span></a>
+        <a href="index.html#canciones-latinas">Canciones Latinas <span class="si-count">· 17</span></a></div>
+      <div class="si-catgroup"><b>Por época</b>
+        <a href="index.html#anuales">Listas Anuales <span class="si-count">· 54</span></a>
+        <a href="index.html#decadas">Por Décadas <span class="si-count">· 24</span></a>
+        <a href="index.html#cronologia">Cronología <span class="si-count">· 8</span></a></div>
+      <div class="si-catgroup"><b>Por tema / género</b>
+        <a href="index.html#tematicas">Temáticas <span class="si-count">· 24</span></a>
+        <a href="index.html#generos">Por Géneros <span class="si-count">· 44</span></a>
+        <a href="music-quotes-page.html">Music Quotes <span class="si-count">nuevo</span></a></div>
+      <div class="si-catgroup"><b>Colecciones</b>
+        <a href="index.html#colecciones">Colecciones <span class="si-count">· 1</span></a></div>
+    </div>
+  </div>
+</div>
+<a class="si-back" href="index.html">&larr; Volver al Coleccionista de Infinitos</a>
+
+
+<header class="page-header">
+  <div class="source-row">
+    <span class="badge">LAS4FIESTAS.COM</span>
+    <span class="badge-year">1943–2017</span>
+  </div>
+  <a href="https://las4fiestas.com" target="_blank" class="page-title">LAS 4 FIESTAS · NAVIDAD Y AÑO NUEVO EN BARRANQUILLA</a>
+  <p class="page-sub">Estercita Forero, Joe Arroyo, Billo's Caracas Boys, Jorge Oñate y El Gran Combo · Tres noches de diciembre, de Estercita al Joe · 200 canciones · 13 h 38 min</p>
+</header>
+
+<section class="hero">
+  <div class="cover-wrap">
+    <img id="hero-cover" class="cover-img" src="" alt="En Barranquilla me quedo – Joe Arroyo">
+    <p class="cover-cap">LAS 4 FIESTAS</p>
+  </div>
+  <div class="hero-text">
+    <div class="sec-label">Reseña de la lista</div>
+    
+    <p class="rtext">Las 4 Fiestas es una página que ordena la música de diciembre en Barranquilla en tres noches de escucha, de la brisa del 7 de diciembre al primero de enero. Abre con «Barranquilla me llama», de Estercita Forero, y le siguen «Brisa de diciembre», de Rufo Garrido, «Volvió Juanita», de Milly Quezada, «Pa' Barranquilla me voy», de Billo's Caracas Boys, y «Bendito diciembre», de Los Betos. Cierra con «En Barranquilla me quedo», de Joe Arroyo y La Verdad, en el #200.</p>
+    <p class="rtext">Son 200 canciones en seis capítulos: «La brisa de diciembre» (1–26), «Del picó a las velitas» (27–65), «El 24 en casa» (66–89), «Se corrió la mesa» (90–125), «El último estreno» (126–150) y «Después de pitos» (151–200). Van de 1943, con «Compae Heliodoro» de Guillermo Buitrago, a 2017, con «Mil navidades» de Martín Elías y el Morre Romero. La página no publica el año de cada canción: el que aparece aquí es el original verificado en fuentes discográficas, y queda en blanco cuando no se pudo verificar.</p>
+    <p class="rtext">El orden es el de la página, de la primera a la última canción de la noche, no un ranking. Esta página no reproduce los textos de las4fiestas.com; las reseñas de las diez primeras son resúmenes propios de datos verificables.</p>
+  </div>
+</section>
+
+<!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Joe Arroyo y La Verdad</span><span class="s3-c">10</span></li><li><span class="s3-n">El Gran Combo de Puerto Rico</span><span class="s3-c">8</span></li><li><span class="s3-n">Aníbal Velásquez</span><span class="s3-c">6</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">La gota fría — Carlos Vives</span><span class="s3-c">6 listas</span></li><li><span class="s3-n">El tiburón — Proyecto Uno</span><span class="s3-c">5 listas</span></li><li><span class="s3-n">La vida es un carnaval — Celia Cruz</span><span class="s3-c">5 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">Top 10 &mdash; Reseñas destacadas</div>
+
+    <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Barranquilla me llama">
+    <div class="feat-info">
+      <div class="feat-title">Barranquilla me llama</div>
+      <div class="feat-artist">Estercita Forero</div>
+      <div class="feat-meta"></div>
+      <p class="feat-rev">Abre el cancionero de la página, y la escribe y canta Esther Forero (Barranquilla, 1919–2011), conocida como «La Novia de Barranquilla». Forero compuso también «La luna de Barranquilla», «Mi vieja Barranquilla» y «La Guacherna». Dura 3:34.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Brisa de diciembre">
+    <div class="feat-info">
+      <div class="feat-title">Brisa de diciembre</div>
+      <div class="feat-artist">Rufo Garrido y su Orquesta</div>
+      <div class="feat-meta"><span class="feat-pill">1965</span></div>
+      <p class="feat-rev">Rufo Garrido (Cartagena, 1896–1980), saxofonista al que se le conocía como «el músico más alegre de Colombia». Las2orillas lo cita entre los autores de los temas de la despedida del año. Aquí suena con su orquesta, y el año de la lista es 1965.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Volvió Juanita">
+    <div class="feat-info">
+      <div class="feat-title">Volvió Juanita</div>
+      <div class="feat-artist">Milly Quezada y Los Vecinos</div>
+      <div class="feat-meta"><span class="feat-pill">1984</span></div>
+      <p class="feat-rev">Merengue de Milly Quezada y Los Vecinos, lanzado en la Navidad de 1984 y convertido en clásico de las fiestas de fin de año en República Dominicana. Es una versión de la canción colombiana de Esther Forero, quien la compuso.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Pa' Barranquilla me voy">
+    <div class="feat-info">
+      <div class="feat-title">Pa' Barranquilla me voy</div>
+      <div class="feat-artist">Billo's Caracas Boys</div>
+      <div class="feat-meta"><span class="feat-pill">1974</span></div>
+      <p class="feat-rev">Billo's Caracas Boys es la orquesta que fundó en 1940 el dominicano Luis María Frómeta, «Billo». El Heraldo incluye «Pa' Barranquilla me voy» entre las canciones que se le han dedicado a la ciudad. Dura 2:11. El año de la lista es 1974.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Bendito diciembre">
+    <div class="feat-info">
+      <div class="feat-title">Bendito diciembre</div>
+      <div class="feat-artist">Los Betos</div>
+      <div class="feat-meta"><span class="feat-pill">1984</span></div>
+      <p class="feat-rev">Vallenato de Rafa Manjarrez, que El Universal describe como una de las canciones más sentidas de la época: evoca a quienes regresan al pueblo natal y a los que ya no están. Los Betos, dúo vallenato fundado en 1978, la hicieron clásico de diciembre.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">6</div>
+    <img class="feat-cover" id="fc-6" src="" alt="Lindo diciembre">
+    <div class="feat-info">
+      <div class="feat-title">Lindo diciembre</div>
+      <div class="feat-artist">Jorge Oñate y Álvaro López</div>
+      <div class="feat-meta"><span class="feat-pill">1988</span></div>
+      <p class="feat-rev">Vallenato de Miguel Herrera que Jorge Oñate canta con el acordeón de Álvaro López, y en el que recuerda con nostalgia el año que se va. Oñate, nacido en La Paz (Cesar), empezó su carrera con Los Hermanos López, el conjunto vallenato de Miguel y Álvaro López.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">7</div>
+    <img class="feat-cover" id="fc-7" src="" alt="Diciembre alegre">
+    <div class="feat-info">
+      <div class="feat-title">Diciembre alegre</div>
+      <div class="feat-artist">Jorge Oñate</div>
+      <div class="feat-meta"><span class="feat-pill">1970</span></div>
+      <p class="feat-rev">Composición de Emiro Zuleta que Jorge Oñate grabó con Los Hermanos López. El autor de «Mensaje de Navidad» cuenta en El Heraldo que la cantaba todo el tiempo en Villanueva y que lo influyó para escribir su canción, que Diomedes Díaz hizo clásica (#199 de la lista).</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">8</div>
+    <img class="feat-cover" id="fc-8" src="" alt="La cumbia de diciembre">
+    <div class="feat-info">
+      <div class="feat-title">La cumbia de diciembre</div>
+      <div class="feat-artist">Rodolfo Aicardi y su Típica RA7</div>
+      <div class="feat-meta"><span class="feat-pill">1980</span></div>
+      <p class="feat-rev">Rodolfo Aicardi (Marco Tulio Aicardi Rivera, Galeras, Sucre – Medellín, 2007) es «El Rey de los Diciembres». Con su Típica RA7 llegó en 1980 a «La Colegiala», que lo hizo el primer colombiano en entrar en la lista Billboard. El año de la lista para «La cumbia de diciembre» es 1980.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">9</div>
+    <img class="feat-cover" id="fc-9" src="" alt="Diciembre azul">
+    <div class="feat-info">
+      <div class="feat-title">Diciembre azul</div>
+      <div class="feat-artist">Edmundo Arias y su Orquesta</div>
+      <div class="feat-meta"></div>
+      <p class="feat-rev">Cumbia instrumental del compositor tulueño Edmundo Arias, que Radio Nacional dice que su orquesta popularizó en 1965. No habla de Navidad, y aun así su nombre bastaba para ligarla a diciembre. Arias es, con Lucho Bermúdez y Pacho Galán, una de las tres grandes batutas de la música tropical colombiana.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">10</div>
+    <img class="feat-cover" id="fc-10" src="" alt="Campanitas curramberas">
+    <div class="feat-info">
+      <div class="feat-title">Campanitas curramberas</div>
+      <div class="feat-artist">Estercita Forero</div>
+      <div class="feat-meta"></div>
+      <p class="feat-rev">Segunda canción de Esther Forero en el arranque de la lista, tras «Barranquilla me llama». Dura 2:21. Forero vuelve a aparecer al final de la lista con «La luna de Barranquilla», en el #197.</p>
+    </div>
+  </div>
+
+</section>
+
+<section class="track-section">
+  <div class="sec-label" style="padding-top:1.5rem">Las 200 canciones</div>
+  <div class="track-header">
+    <span style="text-align:right">#</span>
+    <span></span>
+    <span>Canción / Artista</span>
+    <span style="text-align:right">Año</span>
+    <span style="text-align:right">Género</span>
+    <span style="text-align:right">Oyentes</span>
+    <span style="text-align:right">Plays</span>
+    <span style="text-align:right">Mis plays</span>
+  </div>
+  <div id="tracklist"></div>
+</section>
+
+<footer class="page-footer">
+  <span class="foot-left">LAS 4 FIESTAS · 200 CANCIONES · 1943–2017</span>
+  <a href="https://las4fiestas.com" target="_blank" class="foot-link">Ver lista original ↗</a>
+</footer>
+
+<script>var BAKED_DATA={"Estercita Forero|||Barranquilla me llama": {"y": "", "g": ""}, "Rufo Garrido y su Orquesta|||Brisa de diciembre": {"y": "1965", "g": ""}, "Milly Quezada y Los Vecinos|||Volvió Juanita": {"y": "1984", "g": ""}, "Billo's Caracas Boys|||Pa' Barranquilla me voy": {"y": "1974", "g": ""}, "Los Betos|||Bendito diciembre": {"y": "1984", "g": ""}, "Jorge Oñate y Álvaro López|||Lindo diciembre": {"y": "1988", "g": ""}, "Jorge Oñate|||Diciembre alegre": {"y": "1970", "g": ""}, "Rodolfo Aicardi y su Típica RA7|||La cumbia de diciembre": {"y": "1980", "g": ""}, "Edmundo Arias y su Orquesta|||Diciembre azul": {"y": "", "g": ""}, "Estercita Forero|||Campanitas curramberas": {"y": "", "g": ""}, "El Combo de las Estrellas|||Bienvenida Navidad": {"y": "2007", "g": ""}, "Willie Colón y Héctor Lavoe|||Aires de Navidad": {"y": "1970", "g": ""}, "Fruko y sus Tesos con Joe Arroyo|||Alma navideña": {"y": "1973", "g": ""}, "Ricardo Ray y Bobby Cruz|||El seis chorreao": {"y": "1967", "g": ""}, "La Sonora Matancera|||Llegaron las Navidades": {"y": "1958", "g": ""}, "Nelson y sus Estrellas|||Pascua de Navidad": {"y": "1971", "g": ""}, "El Gran Combo de Puerto Rico|||El arbolito": {"y": "1985", "g": ""}, "Gilberto Santa Rosa|||Me gustan las Navidades": {"y": "2008", "g": ""}, "Grupo Niche|||La pandereta": {"y": "1999", "g": ""}, "Guayacán Orquesta|||Navidad": {"y": "1993", "g": ""}, "El Gran Combo de Puerto Rico|||La fiesta de Pilito": {"y": "1985", "g": ""}, "Willie Colón y Héctor Lavoe|||La murga": {"y": "1970", "g": ""}, "Fruko y sus Tesos con Joe Arroyo|||Tania": {"y": "1974", "g": ""}, "El Gran Combo de Puerto Rico|||Me liberé": {"y": "2001", "g": ""}, "Frankie Ruiz|||La cura": {"y": "1985", "g": ""}, "Joe Arroyo y La Verdad|||El centurión de la noche": {"y": "1989", "g": ""}, "Richie Ray y Bobby Cruz|||Sonido bestial": {"y": "1971", "g": ""}, "Héctor Lavoe|||Mi gente": {"y": "1975", "g": ""}, "Joe Arroyo y La Verdad|||Rebelión": {"y": "1986", "g": ""}, "Joe Arroyo y La Verdad|||Amerindio": {"y": "1982", "g": ""}, "Joe Arroyo y La Verdad|||Yamulemau": {"y": "1987", "g": ""}, "Joe Arroyo y La Verdad|||La noche": {"y": "1988", "g": ""}, "Bopol Mansiamina|||Salud Salud (Pitié, je veux la réconciliation)": {"y": "1980", "g": ""}, "Coupé Cloué|||El Noel (Noël sans lune)": {"y": "1985", "g": ""}, "Singing Francine|||Hurray Hurrah": {"y": "1979", "g": ""}, "Wganda Kenya|||El evangelio": {"y": "1976", "g": ""}, "Philo Kola|||Merengue Ye (Fatou Camara)": {"y": "1984", "g": ""}, "Pépé Kallé y Nyboma|||El Enano (Zouke-Zouke)": {"y": "1986", "g": ""}, "Syran M'Benza|||El Sebastián (Icha) (versión de TheKingDeejay)": {"y": "", "g": ""}, "Lokassa Ya M'Bongo|||El Satanás (Tantina)": {"y": "1988", "g": ""}, "Golden Sounds|||El Militar (Zangalewa)": {"y": "1986", "g": ""}, "Papa Wemba|||El Capataz (La vie est belle)": {"y": "1987", "g": ""}, "Prince Nico Mbarga y Rocafil Jazz|||Aki Special": {"y": "1976", "g": ""}, "Dally Kimoko y Soukous Stars con Lokassa Ya M'Bongo|||Kin Night": {"y": "1991", "g": ""}, "Lokassa Ya M'Bongo|||Marie-José": {"y": "1985", "g": ""}, "Sarabanda|||Barranquillero arrebatao": {"y": "1987", "g": ""}, "Álvaro Cárdenas y su Conjunto|||Fiesta en Barranquilla": {"y": "1962", "g": ""}, "Aníbal Velásquez|||Guaracha en España": {"y": "1958", "g": ""}, "Aníbal Velásquez|||Alicia la flaca": {"y": "1959", "g": ""}, "Aníbal Velásquez|||Sal y agua": {"y": "1977", "g": ""}, "Alejo Durán|||El mochilón": {"y": "1969", "g": ""}, "Gabriel Romero|||La subienda": {"y": "1980", "g": ""}, "Luis Enrique Martínez|||Cumbia cienaguera": {"y": "1951", "g": ""}, "Lucho Bermúdez y Matilde Díaz|||Gaita de las flores": {"y": "1961", "g": ""}, "Aniceto Molina|||Cumbia sampuesana": {"y": "", "g": ""}, "Los Corraleros de Majagual|||Festival en Guararé": {"y": "1963", "g": ""}, "Miguel Herrera|||Velitas prendidas": {"y": "1984", "g": ""}, "Gloria Estefan|||Farolito": {"y": "1995", "g": ""}, "Lucho Bermúdez y su Orquesta|||Prende la vela": {"y": "", "g": ""}, "Adolfo Echeverría|||La Inmaculada": {"y": "", "g": ""}, "Adolfo Echeverría y Nury Borrás|||Las cuatro fiestas": {"y": "", "g": ""}, "Cumbiamba Ritmo Baranoero|||El gallo giro": {"y": "", "g": ""}, "Los Corraleros de Majagual|||Culebra cascabel": {"y": "1978", "g": ""}, "Adolfo Echeverría|||Amaneciendo": {"y": "1976", "g": ""}, "El Gran Combo de Puerto Rico|||Reluciente sol": {"y": "1973", "g": ""}, "Lisandro Meza|||Domingo 24": {"y": "1967", "g": ""}, "Los 50 de Joselito|||Arbolito de Navidad": {"y": "1999", "g": ""}, "Los Niños Cantores de Navidad|||Tutaina": {"y": "1988", "g": ""}, "Los Niños Cantores de Navidad|||Vamos, vamos pastorcitos": {"y": "1988", "g": ""}, "La Rondallita|||El burrito sabanero": {"y": "1975", "g": ""}, "Raquel Castaños|||¿Dónde están los juguetes?": {"y": "1962", "g": ""}, "La Hermandad|||Ven a cantar": {"y": "1986", "g": ""}, "Gloria Estefan|||Más allá": {"y": "1995", "g": ""}, "Joe Arroyo y La Verdad|||El Niño Dios": {"y": "1990", "g": ""}, "Celia Cruz y la Sonora Matancera|||Campanas de Navidad": {"y": "1958", "g": ""}, "Billo's Caracas Boys con Cheo García|||Cantares de Navidad": {"y": "1964", "g": ""}, "Rodolfo Aicardi|||Feliz Nochebuena": {"y": "1970", "g": ""}, "Diomedes Díaz y el Cocha Molina|||25 de diciembre": {"y": "1986", "g": ""}, "Binomio de Oro con Rafael Orozco|||Navidad": {"y": "1982", "g": ""}, "Los Hermanos Zuleta|||Serenata decembrina": {"y": "1977", "g": ""}, "Los Diablitos|||Vientos de Navidad": {"y": "1998", "g": ""}, "Diomedes Díaz y Elberto López|||El aguinaldo": {"y": "1977", "g": ""}, "Los Betos|||Navidad contigo": {"y": "1988", "g": ""}, "Celio González y la Sonora Matancera|||En la Nochebuena": {"y": "1958", "g": ""}, "Matilde Díaz y la Orquesta de Lucho Bermúdez|||Navidad negra": {"y": "", "g": ""}, "Aníbal Velásquez|||Navidad": {"y": "", "g": ""}, "Los Falcons|||Aquellos diciembres": {"y": "1964", "g": ""}, "Los Bukis|||Navidad sin ti": {"y": "1986", "g": ""}, "Pastor López|||El hijo ausente": {"y": "1983", "g": ""}, "Héctor Lavoe|||Canto a Barranquilla (versión de Jhonny Gee y Marlon García)": {"y": "2016", "g": ""}, "Fruko y sus Tesos con Joe Arroyo|||El ausente": {"y": "1973", "g": ""}, "Willie Colón y Héctor Lavoe|||Esta Navidad": {"y": "1970", "g": ""}, "Ricardo Ray y Bobby Cruz|||Bella es la Navidad": {"y": "1967", "g": ""}, "Willie Colón, Héctor Lavoe y Yomo Toro|||Cantemos": {"y": "1973", "g": ""}, "Willie Colón, Héctor Lavoe y Yomo Toro|||La banda": {"y": "1973", "g": ""}, "El Gran Combo de Puerto Rico|||No hay cama pa' tanta gente": {"y": "1985", "g": ""}, "Celio González y la Sonora Matancera|||Rumba en Navidad": {"y": "1958", "g": ""}, "Tania|||Parranda de Navidad": {"y": "1975", "g": ""}, "Celia Cruz y la Sonora Matancera|||Aguinaldo antillano": {"y": "1958", "g": ""}, "Carlos Pizarro|||Fiesta navideña": {"y": "", "g": ""}, "Ricardo Ray y Bobby Cruz|||Bomba en Navidad": {"y": "1971", "g": ""}, "El Gran Combo de Puerto Rico|||El jíbaro listo": {"y": "1985", "g": ""}, "Willie Colón, Héctor Lavoe y Yomo Toro|||Pa' los pueblos": {"y": "1973", "g": ""}, "Ismael Rivera|||Bomba de Navidad": {"y": "1975", "g": ""}, "El Gran Combo de Puerto Rico|||Si no me dan de beber lloro": {"y": "1973", "g": ""}, "El Gran Combo de Puerto Rico|||El jolgorio (Wepa)": {"y": "1975", "g": ""}, "Matecaña Orquesta|||Matecaña de aguinaldo": {"y": "2002", "g": ""}, "Johnny Ventura|||Salsa pa' tu lechón": {"y": "1972", "g": ""}, "Los Hermanos Rosario|||Fin de semana (versión navideña)": {"y": "1997", "g": ""}, "Wilfrido Vargas|||La medicina": {"y": "1985", "g": ""}, "Wilfrido Vargas|||El africano": {"y": "1983", "g": ""}, "Los Hermanos Rosario|||La dueña del swing": {"y": "1995", "g": ""}, "Sergio Vargas|||La ventanita": {"y": "1992", "g": ""}, "DLG|||La quiero a morir": {"y": "1997", "g": ""}, "Grupo Niche|||Una aventura": {"y": "1990", "g": ""}, "Nelson y sus Estrellas|||Aprieta el tumbao": {"y": "", "g": ""}, "Nelson y sus Estrellas|||Payaso": {"y": "", "g": ""}, "Carlos Argentino y la Sonora Matancera|||Vámonos pa'l campo": {"y": "1958", "g": ""}, "Billo's Caracas Boys|||La casa de Fernando": {"y": "1976", "g": ""}, "Rodolfo Aicardi y Los Hispanos|||Fiesta en diciembre": {"y": "", "g": ""}, "Rodolfo Aicardi con Los Hispanos|||Boquita de caramelo": {"y": "", "g": ""}, "Pastor López|||Traicionera": {"y": "1978", "g": ""}, "Pastor López y su Combo|||Golpe con golpe": {"y": "1982", "g": ""}, "Pastor López y su Combo|||Sorbito de champagne": {"y": "1983", "g": ""}, "Gloria Estefan|||Abriendo puertas": {"y": "1995", "g": ""}, "Diomedes Díaz|||Regalo a Barranquilla": {"y": "1984", "g": ""}, "Martín Elías y el Morre Romero|||Mil navidades": {"y": "2017", "g": ""}, "Los Betos|||Así he quedado yo": {"y": "1985", "g": ""}, "Diomedes Díaz e Iván Zuleta|||Después de Pascua": {"y": "2007", "g": ""}, "Binomio de Oro con Rafael Orozco|||La candelosa": {"y": "1986", "g": ""}, "Binomio de Oro de América|||Me ilusioné": {"y": "2000", "g": ""}, "Carlos Vives|||Matilde Lina": {"y": "1993", "g": ""}, "Carlos Vives|||La gota fría": {"y": "1993", "g": ""}, "Los Diablitos|||Los caminos de la vida": {"y": "1993", "g": ""}, "Diomedes Díaz y Juancho Rois|||Parranda, ron y mujé": {"y": "1991", "g": ""}, "Diomedes Díaz|||La plata": {"y": "1994", "g": ""}, "Binomio de Oro con Rafael Orozco|||El parrandón": {"y": "1984", "g": ""}, "Guillermo Buitrago y sus Muchachos|||Ron de Vinola": {"y": "", "g": ""}, "Guillermo Buitrago y sus Muchachos|||Compae Heliodoro": {"y": "1943", "g": ""}, "Los Corraleros de Majagual con Calixto Ochoa|||Los sabanales": {"y": "1966", "g": ""}, "Los Corraleros de Majagual|||Sombrerito panameño": {"y": "1983", "g": ""}, "Lisandro Meza|||Las tapas": {"y": "", "g": ""}, "Lisandro Meza|||Baracunatana": {"y": "1981", "g": ""}, "Los Embajadores Vallenatos|||El santo cachón": {"y": "1994", "g": ""}, "Diomedes Díaz y Joe Arroyo|||Ron pa' todo el mundo": {"y": "1997", "g": ""}, "Aníbal Velásquez|||La ronchita": {"y": "", "g": ""}, "Guillermo Buitrago y los Trovadores de Barú|||Grito vagabundo": {"y": "", "g": ""}, "Los Corraleros de Majagual|||La medallita": {"y": "1982", "g": ""}, "Los Hermanos Rosario|||Borrón y cuenta nueva": {"y": "1987", "g": ""}, "Cheo Feliciano|||Felicidades": {"y": "1973", "g": ""}, "Maracaibo 15|||El cañonazo": {"y": "1983", "g": ""}, "Guillermo Buitrago y los Trovadores de Barú|||Víspera de Año Nuevo": {"y": "", "g": ""}, "Maracaibo 15|||Viejo año": {"y": "1982", "g": ""}, "Tony Camargo|||El año viejo": {"y": "", "g": ""}, "Aníbal Velásquez|||Cinco pa' las doce": {"y": "", "g": ""}, "Billo's Caracas Boys con Cheo García|||Año nuevo (Año nuevo, vida nueva)": {"y": "1965", "g": ""}, "Sonora Curro con Alberto Fernández|||Te olvidé": {"y": "1954", "g": ""}, "Milly Quezada y Los Vecinos|||La Guacherna": {"y": "1982", "g": ""}, "Joe Arroyo y La Verdad|||El torito": {"y": "", "g": ""}, "Checo Acosta|||La canción del Carnaval (en vivo)": {"y": "2008", "g": ""}, "Checo Acosta|||Checumbia": {"y": "", "g": ""}, "Banda 20 de Julio de Repelón|||La butaca": {"y": "", "g": ""}, "Niña Emilia|||Coroncoro": {"y": "", "g": ""}, "Niña Emilia|||Pájaro picón": {"y": "", "g": ""}, "Irene Martínez|||Se va, se va": {"y": "", "g": ""}, "Pedro Ramayá Beltrán|||La estera": {"y": "1979", "g": ""}, "Cumbia Soledeña|||El garabato": {"y": "1964", "g": ""}, "Banda 20 de Julio de Repelón|||Carnavales de mi tierra": {"y": "", "g": ""}, "Ángel Vásquez y su Conjunto|||Pica pica en Carnaval": {"y": "", "g": ""}, "Juan Piña|||Pilón currambero": {"y": "1984", "g": ""}, "Pedro Laza y sus Pelayeros|||El cebú": {"y": "", "g": ""}, "La Sonora Cordobesa|||Pura paja": {"y": "", "g": ""}, "Los Corraleros de Majagual|||El pasmao": {"y": "1965", "g": ""}, "Rufo Garrido y su Orquesta|||Vuélvelo a poné": {"y": "", "g": ""}, "Los Corraleros de Majagual con Eliseo Herrera|||La burrita": {"y": "1966", "g": ""}, "Juan Piña|||La tumba catre": {"y": "1990", "g": ""}, "Checo Acosta|||Chemapalé": {"y": "1998", "g": ""}, "Cuco Valoy|||Los frutos del Carnaval": {"y": "1980", "g": ""}, "Wilfrido Vargas|||El comején": {"y": "1982", "g": ""}, "Wilfrido Vargas|||Abusadora": {"y": "1981", "g": ""}, "Juan Luis Guerra 4.40|||La bilirrubina (en vivo)": {"y": "1990", "g": ""}, "Proyecto Uno|||El tiburón": {"y": "1993", "g": ""}, "Fulanito|||Guallando": {"y": "1997", "g": ""}, "Grupo Saboreo|||La vamo a tumbá": {"y": "2000", "g": ""}, "Celia Cruz|||La vida es un carnaval": {"y": "1998", "g": ""}, "Joe Arroyo y La Verdad|||Pa'l bailador": {"y": "1989", "g": ""}, "Los Corraleros de Majagual con Calixto Ochoa|||La puya rayá": {"y": "", "g": ""}, "Noel Petro|||El ñato (El ñato mama ron)": {"y": "2002", "g": ""}, "Dolcey Gutiérrez|||Cantinero sirva trago": {"y": "1963", "g": ""}, "Pacho Galán y su Orquesta|||Atlántico": {"y": "1958", "g": ""}, "Pacho Galán con Emilia Valencia|||Ay cosita linda": {"y": "1955", "g": ""}, "Gabriel Romero|||La piragua": {"y": "1969", "g": ""}, "Henry Fiol|||La juma de ayer": {"y": "1980", "g": ""}, "Binomio de Oro con Rafael Orozco|||La creciente": {"y": "1976", "g": ""}, "Wilfrido Vargas|||Volveré": {"y": "1985", "g": ""}, "Joe Arroyo y La Verdad|||A mi Dios todo le debo": {"y": "1988", "g": ""}, "Estercita Forero|||La luna de Barranquilla": {"y": "", "g": ""}, "Nelson Henríquez|||Mi vieja Barranquilla": {"y": "1975", "g": ""}, "Diomedes Díaz y Colacho Mendoza|||Mensaje de Navidad": {"y": "1980", "g": ""}, "Joe Arroyo y La Verdad|||En Barranquilla me quedo": {"y": "1988", "g": ""}};
+function fetchTO(url, ms){
+  ms = ms || 8000;
+  return Promise.race([
+    fetch(url),
+    new Promise(function(_, reject){ setTimeout(function(){ reject(new Error('timeout')); }, ms); })
+  ]);
+}
+
+
+var SONGS = [[1, "Barranquilla me llama", "Estercita Forero", ""], [2, "Brisa de diciembre", "Rufo Garrido y su Orquesta", "1965"], [3, "Volvió Juanita", "Milly Quezada y Los Vecinos", "1984"], [4, "Pa' Barranquilla me voy", "Billo's Caracas Boys", "1974"], [5, "Bendito diciembre", "Los Betos", "1984"], [6, "Lindo diciembre", "Jorge Oñate y Álvaro López", "1988"], [7, "Diciembre alegre", "Jorge Oñate", "1970"], [8, "La cumbia de diciembre", "Rodolfo Aicardi y su Típica RA7", "1980"], [9, "Diciembre azul", "Edmundo Arias y su Orquesta", ""], [10, "Campanitas curramberas", "Estercita Forero", ""], [11, "Bienvenida Navidad", "El Combo de las Estrellas", "2007"], [12, "Aires de Navidad", "Willie Colón y Héctor Lavoe", "1970"], [13, "Alma navideña", "Fruko y sus Tesos con Joe Arroyo", "1973"], [14, "El seis chorreao", "Ricardo Ray y Bobby Cruz", "1967"], [15, "Llegaron las Navidades", "La Sonora Matancera", "1958"], [16, "Pascua de Navidad", "Nelson y sus Estrellas", "1971"], [17, "El arbolito", "El Gran Combo de Puerto Rico", "1985"], [18, "Me gustan las Navidades", "Gilberto Santa Rosa", "2008"], [19, "La pandereta", "Grupo Niche", "1999"], [20, "Navidad", "Guayacán Orquesta", "1993"], [21, "La fiesta de Pilito", "El Gran Combo de Puerto Rico", "1985"], [22, "La murga", "Willie Colón y Héctor Lavoe", "1970"], [23, "Tania", "Fruko y sus Tesos con Joe Arroyo", "1974"], [24, "Me liberé", "El Gran Combo de Puerto Rico", "2001"], [25, "La cura", "Frankie Ruiz", "1985"], [26, "El centurión de la noche", "Joe Arroyo y La Verdad", "1989"], [27, "Sonido bestial", "Richie Ray y Bobby Cruz", "1971"], [28, "Mi gente", "Héctor Lavoe", "1975"], [29, "Rebelión", "Joe Arroyo y La Verdad", "1986"], [30, "Amerindio", "Joe Arroyo y La Verdad", "1982"], [31, "Yamulemau", "Joe Arroyo y La Verdad", "1987"], [32, "La noche", "Joe Arroyo y La Verdad", "1988"], [33, "Salud Salud (Pitié, je veux la réconciliation)", "Bopol Mansiamina", "1980"], [34, "El Noel (Noël sans lune)", "Coupé Cloué", "1985"], [35, "Hurray Hurrah", "Singing Francine", "1979"], [36, "El evangelio", "Wganda Kenya", "1976"], [37, "Merengue Ye (Fatou Camara)", "Philo Kola", "1984"], [38, "El Enano (Zouke-Zouke)", "Pépé Kallé y Nyboma", "1986"], [39, "El Sebastián (Icha) (versión de TheKingDeejay)", "Syran M'Benza", ""], [40, "El Satanás (Tantina)", "Lokassa Ya M'Bongo", "1988"], [41, "El Militar (Zangalewa)", "Golden Sounds", "1986"], [42, "El Capataz (La vie est belle)", "Papa Wemba", "1987"], [43, "Aki Special", "Prince Nico Mbarga y Rocafil Jazz", "1976"], [44, "Kin Night", "Dally Kimoko y Soukous Stars con Lokassa Ya M'Bongo", "1991"], [45, "Marie-José", "Lokassa Ya M'Bongo", "1985"], [46, "Barranquillero arrebatao", "Sarabanda", "1987"], [47, "Fiesta en Barranquilla", "Álvaro Cárdenas y su Conjunto", "1962"], [48, "Guaracha en España", "Aníbal Velásquez", "1958"], [49, "Alicia la flaca", "Aníbal Velásquez", "1959"], [50, "Sal y agua", "Aníbal Velásquez", "1977"], [51, "El mochilón", "Alejo Durán", "1969"], [52, "La subienda", "Gabriel Romero", "1980"], [53, "Cumbia cienaguera", "Luis Enrique Martínez", "1951"], [54, "Gaita de las flores", "Lucho Bermúdez y Matilde Díaz", "1961"], [55, "Cumbia sampuesana", "Aniceto Molina", ""], [56, "Festival en Guararé", "Los Corraleros de Majagual", "1963"], [57, "Velitas prendidas", "Miguel Herrera", "1984"], [58, "Farolito", "Gloria Estefan", "1995"], [59, "Prende la vela", "Lucho Bermúdez y su Orquesta", ""], [60, "La Inmaculada", "Adolfo Echeverría", ""], [61, "Las cuatro fiestas", "Adolfo Echeverría y Nury Borrás", ""], [62, "El gallo giro", "Cumbiamba Ritmo Baranoero", ""], [63, "Culebra cascabel", "Los Corraleros de Majagual", "1978"], [64, "Amaneciendo", "Adolfo Echeverría", "1976"], [65, "Reluciente sol", "El Gran Combo de Puerto Rico", "1973"], [66, "Domingo 24", "Lisandro Meza", "1967"], [67, "Arbolito de Navidad", "Los 50 de Joselito", "1999"], [68, "Tutaina", "Los Niños Cantores de Navidad", "1988"], [69, "Vamos, vamos pastorcitos", "Los Niños Cantores de Navidad", "1988"], [70, "El burrito sabanero", "La Rondallita", "1975"], [71, "¿Dónde están los juguetes?", "Raquel Castaños", "1962"], [72, "Ven a cantar", "La Hermandad", "1986"], [73, "Más allá", "Gloria Estefan", "1995"], [74, "El Niño Dios", "Joe Arroyo y La Verdad", "1990"], [75, "Campanas de Navidad", "Celia Cruz y la Sonora Matancera", "1958"], [76, "Cantares de Navidad", "Billo's Caracas Boys con Cheo García", "1964"], [77, "Feliz Nochebuena", "Rodolfo Aicardi", "1970"], [78, "25 de diciembre", "Diomedes Díaz y el Cocha Molina", "1986"], [79, "Navidad", "Binomio de Oro con Rafael Orozco", "1982"], [80, "Serenata decembrina", "Los Hermanos Zuleta", "1977"], [81, "Vientos de Navidad", "Los Diablitos", "1998"], [82, "El aguinaldo", "Diomedes Díaz y Elberto López", "1977"], [83, "Navidad contigo", "Los Betos", "1988"], [84, "En la Nochebuena", "Celio González y la Sonora Matancera", "1958"], [85, "Navidad negra", "Matilde Díaz y la Orquesta de Lucho Bermúdez", ""], [86, "Navidad", "Aníbal Velásquez", ""], [87, "Aquellos diciembres", "Los Falcons", "1964"], [88, "Navidad sin ti", "Los Bukis", "1986"], [89, "El hijo ausente", "Pastor López", "1983"], [90, "Canto a Barranquilla (versión de Jhonny Gee y Marlon García)", "Héctor Lavoe", "2016"], [91, "El ausente", "Fruko y sus Tesos con Joe Arroyo", "1973"], [92, "Esta Navidad", "Willie Colón y Héctor Lavoe", "1970"], [93, "Bella es la Navidad", "Ricardo Ray y Bobby Cruz", "1967"], [94, "Cantemos", "Willie Colón, Héctor Lavoe y Yomo Toro", "1973"], [95, "La banda", "Willie Colón, Héctor Lavoe y Yomo Toro", "1973"], [96, "No hay cama pa' tanta gente", "El Gran Combo de Puerto Rico", "1985"], [97, "Rumba en Navidad", "Celio González y la Sonora Matancera", "1958"], [98, "Parranda de Navidad", "Tania", "1975"], [99, "Aguinaldo antillano", "Celia Cruz y la Sonora Matancera", "1958"], [100, "Fiesta navideña", "Carlos Pizarro", ""], [101, "Bomba en Navidad", "Ricardo Ray y Bobby Cruz", "1971"], [102, "El jíbaro listo", "El Gran Combo de Puerto Rico", "1985"], [103, "Pa' los pueblos", "Willie Colón, Héctor Lavoe y Yomo Toro", "1973"], [104, "Bomba de Navidad", "Ismael Rivera", "1975"], [105, "Si no me dan de beber lloro", "El Gran Combo de Puerto Rico", "1973"], [106, "El jolgorio (Wepa)", "El Gran Combo de Puerto Rico", "1975"], [107, "Matecaña de aguinaldo", "Matecaña Orquesta", "2002"], [108, "Salsa pa' tu lechón", "Johnny Ventura", "1972"], [109, "Fin de semana (versión navideña)", "Los Hermanos Rosario", "1997"], [110, "La medicina", "Wilfrido Vargas", "1985"], [111, "El africano", "Wilfrido Vargas", "1983"], [112, "La dueña del swing", "Los Hermanos Rosario", "1995"], [113, "La ventanita", "Sergio Vargas", "1992"], [114, "La quiero a morir", "DLG", "1997"], [115, "Una aventura", "Grupo Niche", "1990"], [116, "Aprieta el tumbao", "Nelson y sus Estrellas", ""], [117, "Payaso", "Nelson y sus Estrellas", ""], [118, "Vámonos pa'l campo", "Carlos Argentino y la Sonora Matancera", "1958"], [119, "La casa de Fernando", "Billo's Caracas Boys", "1976"], [120, "Fiesta en diciembre", "Rodolfo Aicardi y Los Hispanos", ""], [121, "Boquita de caramelo", "Rodolfo Aicardi con Los Hispanos", ""], [122, "Traicionera", "Pastor López", "1978"], [123, "Golpe con golpe", "Pastor López y su Combo", "1982"], [124, "Sorbito de champagne", "Pastor López y su Combo", "1983"], [125, "Abriendo puertas", "Gloria Estefan", "1995"], [126, "Regalo a Barranquilla", "Diomedes Díaz", "1984"], [127, "Mil navidades", "Martín Elías y el Morre Romero", "2017"], [128, "Así he quedado yo", "Los Betos", "1985"], [129, "Después de Pascua", "Diomedes Díaz e Iván Zuleta", "2007"], [130, "La candelosa", "Binomio de Oro con Rafael Orozco", "1986"], [131, "Me ilusioné", "Binomio de Oro de América", "2000"], [132, "Matilde Lina", "Carlos Vives", "1993"], [133, "La gota fría", "Carlos Vives", "1993"], [134, "Los caminos de la vida", "Los Diablitos", "1993"], [135, "Parranda, ron y mujé", "Diomedes Díaz y Juancho Rois", "1991"], [136, "La plata", "Diomedes Díaz", "1994"], [137, "El parrandón", "Binomio de Oro con Rafael Orozco", "1984"], [138, "Ron de Vinola", "Guillermo Buitrago y sus Muchachos", ""], [139, "Compae Heliodoro", "Guillermo Buitrago y sus Muchachos", "1943"], [140, "Los sabanales", "Los Corraleros de Majagual con Calixto Ochoa", "1966"], [141, "Sombrerito panameño", "Los Corraleros de Majagual", "1983"], [142, "Las tapas", "Lisandro Meza", ""], [143, "Baracunatana", "Lisandro Meza", "1981"], [144, "El santo cachón", "Los Embajadores Vallenatos", "1994"], [145, "Ron pa' todo el mundo", "Diomedes Díaz y Joe Arroyo", "1997"], [146, "La ronchita", "Aníbal Velásquez", ""], [147, "Grito vagabundo", "Guillermo Buitrago y los Trovadores de Barú", ""], [148, "La medallita", "Los Corraleros de Majagual", "1982"], [149, "Borrón y cuenta nueva", "Los Hermanos Rosario", "1987"], [150, "Felicidades", "Cheo Feliciano", "1973"], [151, "El cañonazo", "Maracaibo 15", "1983"], [152, "Víspera de Año Nuevo", "Guillermo Buitrago y los Trovadores de Barú", ""], [153, "Viejo año", "Maracaibo 15", "1982"], [154, "El año viejo", "Tony Camargo", ""], [155, "Cinco pa' las doce", "Aníbal Velásquez", ""], [156, "Año nuevo (Año nuevo, vida nueva)", "Billo's Caracas Boys con Cheo García", "1965"], [157, "Te olvidé", "Sonora Curro con Alberto Fernández", "1954"], [158, "La Guacherna", "Milly Quezada y Los Vecinos", "1982"], [159, "El torito", "Joe Arroyo y La Verdad", ""], [160, "La canción del Carnaval (en vivo)", "Checo Acosta", "2008"], [161, "Checumbia", "Checo Acosta", ""], [162, "La butaca", "Banda 20 de Julio de Repelón", ""], [163, "Coroncoro", "Niña Emilia", ""], [164, "Pájaro picón", "Niña Emilia", ""], [165, "Se va, se va", "Irene Martínez", ""], [166, "La estera", "Pedro Ramayá Beltrán", "1979"], [167, "El garabato", "Cumbia Soledeña", "1964"], [168, "Carnavales de mi tierra", "Banda 20 de Julio de Repelón", ""], [169, "Pica pica en Carnaval", "Ángel Vásquez y su Conjunto", ""], [170, "Pilón currambero", "Juan Piña", "1984"], [171, "El cebú", "Pedro Laza y sus Pelayeros", ""], [172, "Pura paja", "La Sonora Cordobesa", ""], [173, "El pasmao", "Los Corraleros de Majagual", "1965"], [174, "Vuélvelo a poné", "Rufo Garrido y su Orquesta", ""], [175, "La burrita", "Los Corraleros de Majagual con Eliseo Herrera", "1966"], [176, "La tumba catre", "Juan Piña", "1990"], [177, "Chemapalé", "Checo Acosta", "1998"], [178, "Los frutos del Carnaval", "Cuco Valoy", "1980"], [179, "El comején", "Wilfrido Vargas", "1982"], [180, "Abusadora", "Wilfrido Vargas", "1981"], [181, "La bilirrubina (en vivo)", "Juan Luis Guerra 4.40", "1990"], [182, "El tiburón", "Proyecto Uno", "1993"], [183, "Guallando", "Fulanito", "1997"], [184, "La vamo a tumbá", "Grupo Saboreo", "2000"], [185, "La vida es un carnaval", "Celia Cruz", "1998"], [186, "Pa'l bailador", "Joe Arroyo y La Verdad", "1989"], [187, "La puya rayá", "Los Corraleros de Majagual con Calixto Ochoa", ""], [188, "El ñato (El ñato mama ron)", "Noel Petro", "2002"], [189, "Cantinero sirva trago", "Dolcey Gutiérrez", "1963"], [190, "Atlántico", "Pacho Galán y su Orquesta", "1958"], [191, "Ay cosita linda", "Pacho Galán con Emilia Valencia", "1955"], [192, "La piragua", "Gabriel Romero", "1969"], [193, "La juma de ayer", "Henry Fiol", "1980"], [194, "La creciente", "Binomio de Oro con Rafael Orozco", "1976"], [195, "Volveré", "Wilfrido Vargas", "1985"], [196, "A mi Dios todo le debo", "Joe Arroyo y La Verdad", "1988"], [197, "La luna de Barranquilla", "Estercita Forero", ""], [198, "Mi vieja Barranquilla", "Nelson Henríquez", "1975"], [199, "Mensaje de Navidad", "Diomedes Díaz y Colacho Mendoza", "1980"], [200, "En Barranquilla me quedo", "Joe Arroyo y La Verdad", "1988"]];
+
+var FEAT = [["fc-1", "Estercita Forero", "Barranquilla me llama"], ["fc-2", "Rufo Garrido y su Orquesta", "Brisa de diciembre"], ["fc-3", "Milly Quezada y Los Vecinos", "Volvió Juanita"], ["fc-4", "Billo's Caracas Boys", "Pa' Barranquilla me voy"], ["fc-5", "Los Betos", "Bendito diciembre"], ["fc-6", "Jorge Oñate y Álvaro López", "Lindo diciembre"], ["fc-7", "Jorge Oñate", "Diciembre alegre"], ["fc-8", "Rodolfo Aicardi y su Típica RA7", "La cumbia de diciembre"], ["fc-9", "Edmundo Arias y su Orquesta", "Diciembre azul"], ["fc-10", "Estercita Forero", "Campanitas curramberas"]];
+
+var LIST_TYPE="canciones";
+var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";
+var LFM_USER = "lartzrodriguez";
+
+function setImg(el, url) {
+  el.src = url; el.style.opacity = "1";
+  el.onerror = function() { el.style.opacity = "0.07"; el.onerror = null; };
+}
+function loadArt(el, artist, track) {
+  fetchTO("https://itunes.apple.com/search?term=" + encodeURIComponent(track + " " + artist) + "&media=music&entity=song&limit=5&country=us")
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      var results = d.results || [];
+      var a = artist.toLowerCase().replace(/[^a-z0-9]/g," ").trim().split(" ")[0];
+      var match = null;
+      for (var i = 0; i < results.length; i++) {
+        if (results[i].artistName && results[i].artistName.toLowerCase().indexOf(a) >= 0) { match = results[i]; break; }
+      }
+      if (!match && results.length) match = results[0];
+      if (match && match.artworkUrl100) setImg(el, match.artworkUrl100.replace("100x100bb","600x600bb"));
+      if(match){
+        var rowG=el.closest?el.closest(".track-row"):null;
+        if(rowG&&match.primaryGenreName){
+          var genElG=rowG.querySelector(".track-genre");
+          if(genElG&&genElG.classList.contains("loading")){
+            genElG.textContent=match.primaryGenreName;
+            genElG.classList.remove("loading");
+          }
+        }
+      }
+      else throw new Error("no artwork");
+    })
+    .catch(function() {
+      fetchTO("https://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=" + LFM_KEY + "&artist=" + encodeURIComponent(artist) + "&track=" + encodeURIComponent(track) + "&autocorrect=1&format=json")
+        .then(function(r) { return r.json(); })
+        .then(function(d) {
+          var imgs = (d && d.track && d.track.album && d.track.album.image) ? d.track.album.image : [];
+          var best = null;
+          for (var i = 0; i < imgs.length; i++) { if (imgs[i].size === "extralarge") { best = imgs[i]; break; } }
+          if (!best) for (var j = 0; j < imgs.length; j++) { if (imgs[j].size === "large") { best = imgs[j]; break; } }
+          var u = best ? best["#text"] : "";
+          if (u && u.length > 10 && u.indexOf("2a96cbd8b46e442fc41c2b86b821562f") < 0) setImg(el, u);
+        }).catch(function() {});
+    });
+}
+loadArt(document.getElementById("hero-cover"), "Joe Arroyo", "En Barranquilla Me Quedo");
+FEAT.forEach(function(fc, i) {
+  setTimeout(function() { var el = document.getElementById(fc[0]); if (el) loadArt(el, fc[1], fc[2]); }, i * 300);
+});
+var container = document.getElementById("tracklist");
+var frag = document.createDocumentFragment();
+SONGS.forEach(function(item) {
+  var num = item[0], title = item[1], artist = item[2], year = item[3];
+  var row = document.createElement("div");
+  row.className = "track-row";
+  row.innerHTML =
+    "<div class=\"track-num\">" + num + "</div>" +
+    "<img class=\"track-cover\" data-artist=\"" + encodeURIComponent(artist) + "\" data-album=\"" + encodeURIComponent(title) + "\" src=\"\" style=\"opacity:0\" alt=\"" + title.replace(/"/g,"&quot;") + "\">" +
+    "<div style=\"min-width:0\"><div class=\"track-name\">" + title + "</div><div class=\"track-artist\">" + artist + "</div></div>" +
+    "<div class=\"track-year\">" + year + "</div>" +
+    "<div class=\"track-genre loading track-extra-trigger\" data-lfm-artist=\"" + encodeURIComponent(artist) + "\" data-lfm-title=\"" + encodeURIComponent(title) + "\">&#8212;</div>" + 
+    "<div class=\"track-listeners loading\">&#8212;</div>" + 
+    "<div class=\"track-playcount loading\">&#8212;</div>" + 
+    "<div class=\"track-scrobbles loading\" data-lfm-artist=\"" + encodeURIComponent(artist) + "\" data-lfm-album=\"" + encodeURIComponent(title) + "\">—</div>";
+  frag.appendChild(row);
+});
+container.appendChild(frag);
+  if(typeof extraObs!=="undefined"&&typeof observeExtras==="function") observeExtras();
+var artQ = [], artTimer = null;
+function flushArt() {
+  var batch = artQ.splice(0, 8);
+  for (var i = 0; i < batch.length; i++) { loadArt(batch[i], decodeURIComponent(batch[i].dataset.artist), decodeURIComponent(batch[i].dataset.album)); }
+  if (artQ.length > 0) artTimer = setTimeout(flushArt, 500);
+}
+var artObs = new IntersectionObserver(function(entries) {
+  for (var i = 0; i < entries.length; i++) { if (!entries[i].isIntersecting) continue; artObs.unobserve(entries[i].target); artQ.push(entries[i].target); }
+  clearTimeout(artTimer); artTimer = setTimeout(flushArt, 80);
+}, { rootMargin: "800px" });
+var covers = document.querySelectorAll(".track-cover");
+for (var i = 0; i < covers.length; i++) artObs.observe(covers[i]);
+var lfmCache = {}, lfmQ = [], lfmBusy = false;
+function processLfmQ() {
+  if (lfmBusy || lfmQ.length === 0) return;
+  lfmBusy = true;
+  var el = lfmQ.shift();
+  var artist = decodeURIComponent(el.dataset.lfmArtist || "");
+  var track  = decodeURIComponent(el.dataset.lfmAlbum  || "");
+  var key = artist + "|||" + track;
+  if (lfmCache[key] !== undefined) { renderScrobble(el, lfmCache[key]); lfmBusy = false; setTimeout(processLfmQ, 30); return; }
+  fetchTO("https://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=" + LFM_KEY + "&artist=" + encodeURIComponent(artist) + "&track=" + encodeURIComponent(track) + "&username=" + LFM_USER + "&autocorrect=1&format=json")
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      var count = parseInt((d && d.track && d.track.userplaycount) || 0, 10);
+      lfmCache[key] = count; renderScrobble(el, count);
+    })
+    .catch(function() { el.textContent = "—"; el.classList.remove("loading"); })
+    .finally(function() { lfmBusy = false; setTimeout(processLfmQ, 200); });
+}
+function renderScrobble(el, count) {
+  el.classList.remove("loading");
+  el.textContent = count > 0 ? count.toLocaleString() : "0";
+  if (!count) el.classList.add("zero");
+}
+var lfmObs = new IntersectionObserver(function(entries) {
+  for (var i = 0; i < entries.length; i++) { if (!entries[i].isIntersecting) continue; lfmObs.unobserve(entries[i].target); lfmQ.push(entries[i].target); processLfmQ(); }
+}, { rootMargin: "400px" });
+var scrobbles = document.querySelectorAll(".track-scrobbles");
+for (var i = 0; i < scrobbles.length; i++) lfmObs.observe(scrobbles[i]);
+
+
+// ── Last.fm: genre, listeners, playcount, album ───────────────────────────
+var extraQ=[], extraBusy=false;
+function processExtra(){
+  if(extraBusy||!extraQ.length) return;
+  extraBusy=true;
+  var el=extraQ.shift();
+  var artist=decodeURIComponent(el.dataset.lfmArtist||'');
+  var title=decodeURIComponent(el.dataset.lfmTitle||'');
+  var isAlb=(typeof LIST_TYPE!=='undefined')&&LIST_TYPE==='albumes';
+  var method=isAlb?'album.getinfo':'track.getinfo';
+  var param=isAlb?'&album=':'&track=';
+  fetchTO('https://ws.audioscrobbler.com/2.0/?method='+method+
+        '&api_key='+LFM_KEY+
+        '&artist='+encodeURIComponent(artist)+
+        param+encodeURIComponent(title)+'&autocorrect=1&format=json')
+    .then(function(r){return r.json()})
+    .then(function(d){
+      var obj=d.track||d.album; if(!obj) return;
+      var row=el.closest('.track-row'); if(!row) return;
+      /* año automático deshabilitado: wiki.published es fecha del artículo, no del álbum */
+
+      // Listeners
+      var lsEl=row.querySelector('.track-listeners');
+      if(lsEl&&obj.listeners){
+        var ls=parseInt(obj.listeners);
+        lsEl.textContent=ls>=1000000?(ls/1000000).toFixed(1)+'M':ls>=1000?(ls/1000).toFixed(0)+'K':ls;
+        lsEl.classList.remove('loading');
+      }
+      // Playcount
+      var pcEl=row.querySelector('.track-playcount');
+      if(pcEl&&obj.playcount){
+        var pc=parseInt(obj.playcount);
+        pcEl.textContent=pc>=1000000?(pc/1000000).toFixed(1)+'M':pc>=1000?(pc/1000).toFixed(0)+'K':pc;
+        pcEl.classList.remove('loading');
+      }
+      // Album title (canciones)
+      if(!isAlb&&obj.album&&obj.album.title){
+        var albEl=row.querySelector('.track-album');
+        if(albEl) albEl.textContent=obj.album.title;
+      }
+      // Año real — MusicBrainz release-group first-release-date (fecha original, no reedición)
+      var yrEl=row.querySelector('.track-year');
+      if(yrEl && (!yrEl.textContent || yrEl.textContent==='\u2014' || yrEl.textContent==='' || /^\d0s$/i.test(yrEl.textContent))){
+        mbYearQueue.push({el:yrEl, artist:artist, title:title});
+        processMbYear();
+      }
+
+      // Genre — mirar primero datos horneados, luego getTopTags si falta
+      var genEl=row.querySelector('.track-genre');
+      if(genEl&&genEl.classList.contains('loading')){
+        var bakedKey=artist+'|||'+title;
+        var baked=(typeof BAKED_DATA!=='undefined')?BAKED_DATA[bakedKey]:null;
+        if(baked&&baked.g){
+          genEl.textContent=baked.g;
+          genEl.classList.remove('loading');
+        } else {
+        var topMethod=isAlb?'album.gettoptags':'track.gettoptags';
+        fetchTO('https://ws.audioscrobbler.com/2.0/?method='+topMethod+
+              '&api_key='+LFM_KEY+
+              '&artist='+encodeURIComponent(artist)+
+              param+encodeURIComponent(title)+'&autocorrect=1&format=json')
+          .then(function(r2){return r2.json();})
+          .then(function(td){
+            var tt=td&&td.toptags&&td.toptags.tag;
+            if(!tt) return;
+            if(!Array.isArray(tt)) tt=[tt];
+            var skipT=['seen live','favorites','favourite','love','awesome','great','good','music'];
+            var validT=tt.filter(function(t){return t.name&&skipT.indexOf(t.name.toLowerCase())<0&&!/^(19|20)\d{2}$/.test(t.name)&&!/^\d0s$/i.test(t.name)&&t.name.length<=25&&t.name.trim().split(/\s+/).length<=3;});
+            if(validT.length&&genEl.classList.contains('loading')){
+              genEl.textContent=validT[0].name.charAt(0).toUpperCase()+validT[0].name.slice(1);
+              genEl.classList.remove('loading');
+            }
+          })
+          .catch(function(){});
+        }
+      }
+    })
+    .catch(function(){})
+    .finally(function(){extraBusy=false;setTimeout(processExtra,280);});
+}
+
+// ── MusicBrainz: año real de lanzamiento (first-release-date) ─────────────
+var mbYearQueue=[], mbYearBusy=false, mbYearLastCall=0;
+function processMbYear(){
+  if(mbYearBusy||!mbYearQueue.length) return;
+  var now=Date.now();
+  var since=now-mbYearLastCall;
+  var wait=since<1100?1100-since:0;
+  mbYearBusy=true;
+  setTimeout(function(){
+    mbYearLastCall=Date.now();
+    var item=mbYearQueue.shift();
+    var q='artist:"'+item.artist.replace(/"/g,'')+'" AND release:"'+item.title.replace(/"/g,'')+'"';
+    fetchTO('https://musicbrainz.org/ws/2/release-group/?query='+encodeURIComponent(q)+'&fmt=json&limit=1', 9000)
+      .then(function(r){return r.json();})
+      .then(function(d){
+        var rg=d&&d['release-groups']&&d['release-groups'][0];
+        if(rg&&rg['first-release-date']){
+          var yr=rg['first-release-date'].substring(0,4);
+          if(/^(19|20)\d{2}$/.test(yr)&&item.el.classList.contains('loading')||( /^(19|20)\d{2}$/.test(yr)&&(!item.el.textContent||item.el.textContent==='\u2014'||item.el.textContent===''||/^\d0s$/i.test(item.el.textContent)))){
+            item.el.textContent=yr;
+            item.el.classList.remove('loading');
+          }
+        }
+      })
+      .catch(function(){})
+      .finally(function(){mbYearBusy=false;processMbYear();});
+  }, wait);
+}
+
+var extraObs=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(!e.isIntersecting) return;
+    extraObs.unobserve(e.target);
+    extraQ.push(e.target);
+    processExtra();
+  });
+},{rootMargin:'600px'});
+function observeExtras(){
+  document.querySelectorAll('.track-extra-trigger').forEach(function(g){
+    if(!g.dataset.obs){g.dataset.obs='1';extraObs.observe(g);}
+  });
+}
+setTimeout(observeExtras, 200);
+
+// feat pills: género desde Last.fm para items sin genre
+function loadFeatTags(){
+  document.querySelectorAll('.feat-item').forEach(function(item,idx){
+    var titleEl=item.querySelector('.feat-title');
+    var artistEl=item.querySelector('.feat-artist');
+    var metaEl=item.querySelector('.feat-meta');
+    if(!titleEl||!artistEl||!metaEl) return;
+    var pills=metaEl.querySelectorAll('.feat-pill');
+    if(pills.length>1) return;
+    var artist=artistEl.textContent.trim();
+    var title=titleEl.textContent.trim();
+    var isAlb=(typeof LIST_TYPE!=='undefined')&&LIST_TYPE==='albumes';
+    var method=isAlb?'album.getinfo':'track.getinfo';
+    var param=isAlb?'&album=':'&track=';
+    (function(m,a,ti){
+      setTimeout(function(){
+        fetchTO('https://ws.audioscrobbler.com/2.0/?method='+method+'&api_key='+LFM_KEY+'&artist='+encodeURIComponent(a)+param+encodeURIComponent(ti)+'&autocorrect=1&format=json')
+          .then(function(r){return r.json()}).then(function(d){
+          var rowC=el.closest?el.closest(".track-row"):null;
+          if(rowC&&d.track&&d.track.toptags&&d.track.toptags.tag){
+            var genElC=rowC.querySelector(".track-genre");
+            if(genElC&&genElC.classList.contains("loading")){
+              var tagsC=d.track.toptags.tag;
+              if(!Array.isArray(tagsC)) tagsC=[tagsC];
+              var skipC=['seen live','favorites','favourite','love','awesome','great','good','music'];
+              var validC=tagsC.filter(function(t){return t.name&&skipC.indexOf(t.name.toLowerCase())<0&&!/^(19|20)\d{2}$/.test(t.name)&&!/^\d0s$/i.test(t.name)&&t.name.length<=25&&t.name.trim().split(/\s+/).length<=3;});
+              if(validC.length){genElC.textContent=validC[0].name.charAt(0).toUpperCase()+validC[0].name.slice(1);genElC.classList.remove("loading");}
+            }
+          }
+            var obj=d.track||d.album; if(!obj) return;
+            var skip=['seen live','favorites','favourite','love','awesome','great','good','music'];
+            if(obj.toptags&&obj.toptags.tag){
+              var tags=obj.toptags.tag;
+              if(!Array.isArray(tags)) tags=[tags];
+              var valid=tags.filter(function(t){return t.name&&skip.indexOf(t.name.toLowerCase())<0;});
+              valid.slice(0,2).forEach(function(t){
+                var pill=document.createElement('span');
+                pill.className='feat-pill';
+                pill.textContent=t.name.charAt(0).toUpperCase()+t.name.slice(1);
+                m.appendChild(pill);
+              });
+            }
+          }).catch(function(){});
+      },idx*300);
+    })(metaEl,artist,title);
+  });
+}
+setTimeout(loadFeatTags,800);
+
+</script>
+<script src="senal-topbar.js"></script>
+<script src="senal-search.js?v=7"></script>
+</body>
+</html>
