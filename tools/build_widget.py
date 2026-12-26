@@ -56,23 +56,42 @@ def short(t):
     c = re.sub(r'^(VH1 · )?(Las |Los |The )?\d+ (?=\w)', '', t)   # el disco ya dice cuántas son
     return c if len(c) >= 20 else t
 
+# Autor o fuente de la lista, como se lee en el widget
+FUENTE = {'las4fiestas.com · Andrés Rodríguez': 'Andrés Rodríguez', 'Herencia Latina / Nelson Rodríguez': 'Herencia Latina',
+  'Pablito Wilson · Ediciones B': 'Pablito Wilson', 'VivaMusicColombia': 'Viva Music Colombia', 'DigitalDreamDoor': 'Digital Dream Door',
+  'Colección Nelson Rodríguez': 'Nelson Rodríguez', 'Coleccion Personal': 'Colección Personal', 'Rolling Stone Argentina + MTV': 'Rolling Stone y MTV'}
+
+def fuente(s):
+    s = FUENTE.get(clean(s), clean(s)).replace('Espanol', 'Español').replace('Espana', 'España')
+    return re.sub(r'^Libro · (?!Edición)', '', s)
+
+def breve(t):
+    return re.sub(r'^(Greatest|Best|Mejores|Grandes) (?!of)', '', t) if len(t) > 28 else t
+
+def corta(o):
+    return re.sub(r'^(Rolling Stone|Shock) .*', r'\1', o).replace('Rock and Roll Hall', 'Rock Hall')
+
 def main():
     meta, lists = S.lists_meta(), []
-    for f, title, _src, kind, _count, _d in meta:
+    for f, title, src, kind, _count, _d in meta:
         p = os.path.join(B.ROOT, f)
         if kind == 'cronologia' or not os.path.exists(p): continue
         res = B.read_list(p)
         if not res or not res[1]: print('sin datos:', f); continue
         t, n = clean(title), int(re.sub(r'\D', '', str(_count)) or len(res[1]))
-        lists.append({'f': f, 't': t, 's': CORTO.get(f) or short(t), 'y': 'a' if res[0] == 'albumes' else 'c', 'n': n,
+        lists.append({'f': f, 't': t, 's': CORTO.get(f) or short(t), 'o': fuente(src), 'y': 'a' if res[0] == 'albumes' else 'c', 'n': n,
                       'top': [[solo(r[1]), solo(r[0])] for r in res[1][:5]]})
+    for x in lists: x['b'], x['h'] = breve(x['s']), corta(x['o'])   # versión del tamaño pequeño
     lists.sort(key=lambda x: hashlib.md5(x['f'].encode()).hexdigest())   # orden mezclado pero estable
     by = {x['f']: x for x in lists}
     idx = open(os.path.join(B.ROOT, 'index.html'), encoding='utf-8').read()
     last = re.findall(r'"([^"]+)"', re.search(r'var LAST5 = \[(.*?)\];', idx, re.S).group(1))
     items = len(json.load(open(os.path.join(B.ROOT, 'search-index.json'), encoding='utf-8'))['i'])
-    out = {'songs': sum(x['y'] == 'c' for x in lists), 'albums': sum(x['y'] == 'a' for x in lists), 'total': len(meta), 'items': items,
-           'new': [{k: by[f][k] for k in ('f', 't', 's', 'y', 'n')} for f in last if f in by], 'lists': lists}
+    def acl(var):   # Más aclamados, tal como los calcula build_aclamados.py
+        rows = json.loads(re.search(r'var %s=(\[.*?\]);' % var, idx).group(1))[:5]
+        return [[solo(r['name']) if var != 'topArtists' else r['name'], r.get('artist', ''), int(re.search(r'(\d+) listas', r['sub']).group(1))] for r in rows]
+    out = {'acl': [acl('topArtists'), acl('topAlbums'), acl('topSongs')], 'songs': sum(x['y'] == 'c' for x in lists), 'albums': sum(x['y'] == 'a' for x in lists), 'total': len(meta), 'items': items,
+           'new': [{k: by[f][k] for k in ('f', 't', 's', 'o', 'y', 'n')} for f in last if f in by], 'lists': lists}
     path = os.path.join(B.ROOT, 'widget-data.json')
     json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('widget-data.json:', len(lists), 'listas,', items, 'ítems,', os.path.getsize(path), 'bytes')
