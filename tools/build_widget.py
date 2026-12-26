@@ -12,6 +12,10 @@ solo = lambda a: re.sub(r'\s*[(\[]?\s*\b(feat|ft|featuring)\b\.?.*$', '', clean(
 
 # Nombres cortos para que quepan en el widget (el sitio conserva el título completo)
 CORTO = {
+  'colombia-cancion-mas-escuchada-por-ano.html': 'Lo más Oído de Cada Año en Colombia',
+  'rolling-stone-esp-200-mejores-canciones-pop-rock-espanol.html': 'Canciones del Pop-Rock Español',
+  'shock-50-mejores-canciones-colombianas-2023.html': 'Canciones Colombianas de 2023',
+  'rolling-stone-esp-25-discos-rock-psicodelico.html': 'Discos del Rock Psicodélico',
   'las-4-fiestas-navidad-barranquilla.html': 'Las 4 Fiestas',
   'foromusicos-50-mejores-discos-electronica-siglo-xxi.html': 'Electrónica del Siglo XXI',
   'rolling-stone-15-canciones-futbol-espanol.html': 'Canciones Futboleras en Español',
