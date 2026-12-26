@@ -88,7 +88,7 @@ def main():
     last = re.findall(r'"([^"]+)"', re.search(r'var LAST5 = \[(.*?)\];', idx, re.S).group(1))
     items = len(json.load(open(os.path.join(B.ROOT, 'search-index.json'), encoding='utf-8'))['i'])
     def acl(var):   # Más aclamados, tal como los calcula build_aclamados.py
-        rows = json.loads(re.search(r'var %s=(\[.*?\]);' % var, idx).group(1))[:8]
+        rows = json.loads(re.search(r'var %s=(\[.*?\]);' % var, idx).group(1))[:10]
         return [[solo(r['name']) if var != 'topArtists' else r['name'], r.get('artist', ''), int(re.search(r'(\d+) listas', r['sub']).group(1))] for r in rows]
     out = {'acl': [acl('topArtists'), acl('topAlbums'), acl('topSongs')], 'songs': sum(x['y'] == 'c' for x in lists), 'albums': sum(x['y'] == 'a' for x in lists), 'total': len(meta), 'items': items,
            'new': [{k: by[f][k] for k in ('f', 't', 's', 'o', 'y', 'n')} for f in last if f in by], 'lists': lists}
