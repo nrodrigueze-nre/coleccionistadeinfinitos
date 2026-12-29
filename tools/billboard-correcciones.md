@@ -13,3 +13,4 @@
 - 1972 #4: el título es «Without You».
 - 1996: «Macarena» está en los puestos 1 (Bayside Boys Mix) y 98; puede ser correcto, son versiones distintas.
 - 1971 #10: el sencillo salió a nombre de Dawn; «Tony Orlando & Dawn» es posterior (opcional).
+- 1973 #1: el título completo es «Tie a Yellow Ribbon Round the Ole Oak Tree» (opcional).
