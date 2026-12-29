@@ -1,25 +1,4 @@
-# Billboard: correcciones pendientes de decisión de Nelson
-(Artistas y títulos ya aplicados el 2026-12-29 con su visto bueno; de las líneas de abajo solo falta lo marcado «opcional» o por revisar.)
-- 1971 #10: el sencillo salió a nombre de Dawn; «Tony Orlando & Dawn» es posterior (opcional).
-- 1973 #1: el título completo es «Tie a Yellow Ribbon Round the Ole Oak Tree» (opcional).
-- 1980 #7: la versión que fue número 1 en Estados Unidos salió a nombre de Paul McCartney & Wings (opcional).
-- 1982 #7 y #8: entonces firmaba como John Cougar (opcional).
-- 1986 #1: salió a nombre de Dionne & Friends, con Elton John, Gladys Knight y Stevie Wonder (opcional).
-- 1987 #8: el artista completo es Bruce Hornsby & the Range (opcional).
-- 1994 #5: el título completo es «Stay (I Missed You)», de Lisa Loeb & Nine Stories (opcional).
-- 1997 #3: con Faith Evans y 112 (opcional).
-- 2001 #5: con Ja Rule (opcional). 2001 #7: con Gwen Stefani (opcional).
-- 2002 #4: con Kelly Rowland (opcional). 2002 #8: «What's Luv» → «What's Luv?», con Ashanti.
-- 2003 #4: con Jay-Z (opcional).
-- 2005 #5: con Missy Elliott (opcional). 2005 #6: con Jamie Foxx (opcional).
-- 2006 #3: con Timbaland (opcional). 2006 #5: con Wyclef Jean (opcional).
-- 2008 #6: con Chris Brown (opcional).
-- 2010 #6: con Hayley Williams (opcional). 2010 #7: con Rihanna (opcional).
-- 2013 #7: con Nate Ruess (opcional).
-- 2016 #4: con Drake (opcional). 2016 #8: con Daya (opcional). 2016 #10: con Halsey; en 2017 sí la tienes.
-- 2017 #10: con Quavo (opcional).
-- 2019 #1: con Billy Ray Cyrus (opcional). 2019 #2: falta Swae Lee.
-- 2023 #5: con The Weeknd y 21 Savage (opcional). 2023 #6: con Selena Gomez (opcional). 2023 #7: con Ariana Grande (opcional). 2023 #10: falta Bebe Rexha.
-- Dance 2012 #3: la versión de baile es «Spectrum (Say My Name)» (opcional).
+# Billboard: correcciones
+Todo aplicado con el visto bueno de Nelson (2026-12-29). Notas que quedan:
 - Dance Club: cotejado el 2026-12-29 con el artículo oficial de Billboard «Top 10 Dance Club Songs Year-by-Year, 1976-2015» (billboard.com, chart-beat 7595924). 1980 #2 y 1985 #1 están bien.
 - 1940 (orden alfabético; no hay conteo oficial encontrado): Nelson decidió dejarlo así (2026-12-29). 1948 («You Can't Be True, Dear» en 6 y 19) y 1996 («Macarena» en 1 y 98) están bien según el conteo. No volver a preguntar.
