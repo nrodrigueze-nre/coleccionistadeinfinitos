@@ -50,3 +50,15 @@
 - 2004 #1: «Yeah» → «Yeah!», con Lil Jon y Ludacris.
 - 2004 #10: está al revés: la canción es «Lean Back» y el artista es Terror Squad.
 - 2005 #5: con Missy Elliott (opcional). 2005 #6: con Jamie Foxx (opcional).
+- 2006 #3: con Timbaland (opcional). 2006 #5: con Wyclef Jean (opcional).
+- 2006 #9: «Sexyback» → «SexyBack».
+- 2008 #1: «Low (New Radio Mix)» → «Low», con T-Pain.
+- 2008 #4: «Lollipop (Clean) (Promo Only C)» → «Lollipop», con Static Major.
+- 2008 #6: con Chris Brown (opcional).
+- 2008 #8: «Love in This Club (Promo Only)» → «Love in This Club», con Young Jeezy.
+- 2008 #9: «With You (Main)» → «With You».
+- 2010 #5: «Omg» → «OMG», con will.i.am.
+- 2010 #6: con Hayley Williams (opcional). 2010 #7: con Rihanna (opcional).
+- 2011: el orden del año no coincide con el conteo oficial de Billboard. El oficial empieza: 1 Rolling in the Deep, 2 Party Rock Anthem, 3 Firework, 4 E.T., 5 Give Me Everything, 6 Grenade, 7 F**k You, 8 Super Bass, 9 Moves Like Jagger, 10 Just Can't Get Enough, 11 On the Floor, 12 S&M. Hay que revisar el año completo.
+- 2012 #7: el título oficial es «Stronger (What Doesn't Kill You)».
+- 2013 #7: con Nate Ruess (opcional).
