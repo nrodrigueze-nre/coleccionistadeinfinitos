@@ -22,4 +22,4 @@
 - 2023 #5: con The Weeknd y 21 Savage (opcional). 2023 #6: con Selena Gomez (opcional). 2023 #7: con Ariana Grande (opcional). 2023 #10: falta Bebe Rexha.
 - Dance 2012 #3: la versión de baile es «Spectrum (Say My Name)» (opcional).
 - Dance Club: cotejado el 2026-12-29 con el artículo oficial de Billboard «Top 10 Dance Club Songs Year-by-Year, 1976-2015» (billboard.com, chart-beat 7595924). 1980 #2 y 1985 #1 están bien.
-- 1940 (orden alfabético), 1948 («You Can't Be True Dear» en 6 y 19) y 1996 («Macarena» en 1 y 98): Nelson decidió dejarlos así (2026-12-29). No volver a preguntar.
+- 1940 (orden alfabético; no hay conteo oficial encontrado): Nelson decidió dejarlo así (2026-12-29). 1948 («You Can't Be True, Dear» en 6 y 19) y 1996 («Macarena» en 1 y 98) están bien según el conteo. No volver a preguntar.
