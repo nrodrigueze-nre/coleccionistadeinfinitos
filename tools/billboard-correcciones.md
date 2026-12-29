@@ -25,6 +25,7 @@
 - 2017 #10: con Quavo (opcional).
 - 2019 #1: con Billy Ray Cyrus (opcional). 2019 #2: falta Swae Lee.
 - 2023 #5: con The Weeknd y 21 Savage (opcional). 2023 #6: con Selena Gomez (opcional). 2023 #7: con Ariana Grande (opcional). 2023 #10: falta Bebe Rexha.
-- Dance 1980 #2: «Right in the Socket» solo llegó al 11 en la lista de baile; la que fue número 1 es «The Second Time Around», del mismo disco. Revisar.
-- Dance 1985 #1: «Never You Done That» no pasó del 13 en la lista de baile; es raro que abra el año. Revisar.
 - Dance 2012 #3: la versión de baile es «Spectrum (Say My Name)» (opcional).
+- Dance Club: cotejado el 2026-12-29 con el artículo oficial de Billboard «Top 10 Dance Club Songs Year-by-Year, 1976-2015» (billboard.com, chart-beat 7595924). 1980 #2 y 1985 #1 están bien.
+- Dance 1988 #8: la oficial es «I'm Beggin' You» (Billboard la firma por error a Jody Watley; es de Supertramp). La página tiene «Looking for a New Love», que es del 1987 #9.
+- Dance 1988 #10: «Dserve» → «Deserve».
