@@ -19,7 +19,6 @@
 - 2006 #3: con Timbaland (opcional). 2006 #5: con Wyclef Jean (opcional).
 - 2008 #6: con Chris Brown (opcional).
 - 2010 #6: con Hayley Williams (opcional). 2010 #7: con Rihanna (opcional).
-- 2011: el orden del año no coincide con el conteo oficial de Billboard. El oficial empieza: 1 Rolling in the Deep, 2 Party Rock Anthem, 3 Firework, 4 E.T., 5 Give Me Everything, 6 Grenade, 7 F**k You, 8 Super Bass, 9 Moves Like Jagger, 10 Just Can't Get Enough, 11 On the Floor, 12 S&M. Hay que revisar el año completo.
 - 2013 #7: con Nate Ruess (opcional).
 - 2016 #4: con Drake (opcional). 2016 #8: con Daya (opcional). 2016 #10: con Halsey; en 2017 sí la tienes.
 - 2017 #10: con Quavo (opcional).
