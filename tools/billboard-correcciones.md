@@ -1,8 +1,5 @@
 # Billboard: correcciones pendientes de decisión de Nelson
 (Artistas y títulos ya aplicados el 2026-12-29 con su visto bueno; de las líneas de abajo solo falta lo marcado «opcional» o por revisar.)
-- 1940: viene en orden alfabético por artista, no por puesto.
-- 1948: «You Can't Be True Dear» (Ken Griffin) está en los puestos 6 y 19.
-- 1996: «Macarena» está en los puestos 1 (Bayside Boys Mix) y 98; puede ser correcto, son versiones distintas.
 - 1971 #10: el sencillo salió a nombre de Dawn; «Tony Orlando & Dawn» es posterior (opcional).
 - 1973 #1: el título completo es «Tie a Yellow Ribbon Round the Ole Oak Tree» (opcional).
 - 1980 #7: la versión que fue número 1 en Estados Unidos salió a nombre de Paul McCartney & Wings (opcional).
@@ -14,7 +11,6 @@
 - 2001 #5: con Ja Rule (opcional). 2001 #7: con Gwen Stefani (opcional).
 - 2002 #4: con Kelly Rowland (opcional). 2002 #8: «What's Luv» → «What's Luv?», con Ashanti.
 - 2003 #4: con Jay-Z (opcional).
-- 2004 #10: está al revés: la canción es «Lean Back» y el artista es Terror Squad.
 - 2005 #5: con Missy Elliott (opcional). 2005 #6: con Jamie Foxx (opcional).
 - 2006 #3: con Timbaland (opcional). 2006 #5: con Wyclef Jean (opcional).
 - 2008 #6: con Chris Brown (opcional).
@@ -26,3 +22,4 @@
 - 2023 #5: con The Weeknd y 21 Savage (opcional). 2023 #6: con Selena Gomez (opcional). 2023 #7: con Ariana Grande (opcional). 2023 #10: falta Bebe Rexha.
 - Dance 2012 #3: la versión de baile es «Spectrum (Say My Name)» (opcional).
 - Dance Club: cotejado el 2026-12-29 con el artículo oficial de Billboard «Top 10 Dance Club Songs Year-by-Year, 1976-2015» (billboard.com, chart-beat 7595924). 1980 #2 y 1985 #1 están bien.
+- 1940 (orden alfabético), 1948 («You Can't Be True Dear» en 6 y 19) y 1996 («Macarena» en 1 y 98): Nelson decidió dejarlos así (2026-12-29). No volver a preguntar.
