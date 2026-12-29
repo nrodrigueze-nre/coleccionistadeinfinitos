@@ -21,3 +21,12 @@
 - 1982 #7 y #8: entonces firmaba como John Cougar (opcional).
 - 1983 #3: el título completo es «Flashdance... What a Feeling».
 - 1983 #10: «Are Made of These» → «Are Made of This».
+- 1986 #1: salió a nombre de Dionne & Friends, con Elton John, Gladys Knight y Stevie Wonder (opcional).
+- 1986 #4: el artista es Patti LaBelle & Michael McDonald, no LaBelle (que era su grupo de los setenta).
+- 1987 #8: el artista completo es Bruce Hornsby & the Range (opcional).
+- 1989 #3: «Every Rose Has It's Thorn» → «Every Rose Has Its Thorn».
+- 1991 #2: el título completo es «It's So Hard to Say Goodbye to Yesterday».
+- 1994 #4: «Power of Love» → «The Power of Love».
+- 1994 #5: el título completo es «Stay (I Missed You)», de Lisa Loeb & Nine Stories (opcional).
+- 1994 #8: «Bump and Grind» → «Bump n' Grind».
+- 1995 #1: «Gangstas Paradise» → «Gangsta's Paradise».
