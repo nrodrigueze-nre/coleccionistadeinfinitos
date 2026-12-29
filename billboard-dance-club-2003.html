@@ -177,12 +177,12 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 
 <section class="hero">
   <div class="cover-wrap">
-    <img id="hero-cover" class="cover-img" src="" alt="Into the Sun (Riva Mix) – Weekend Players">
+    <img id="hero-cover" class="cover-img" src="" alt="Into the Sun – Weekend Players">
     <p class="cover-cap">BILLBOARD · 2003</p>
   </div>
   <div class="hero-text">
     <div class="sec-label">Reseña de la lista</div>
-    <p class="rtext">Las 10 canciones que mandaron en las discotecas en 2003 según Billboard. Abre «Into the Sun (Riva Mix)», de Weekend Players, seguida de «Get It Together», de Seal y de «Some Lovin (Peter Rauhofer Radio Mix)», de Murk &amp; Kristine W.</p>
+    <p class="rtext">Las 10 canciones que mandaron en las discotecas en 2003 según Billboard. Abre «Into the Sun», de Weekend Players, seguida de «Get It Together», de Seal y de «Some Lovin'», de Murk &amp; Kristine W.</p>
     <p class="rtext">Justin Timberlake es quien más canciones tiene: 2. 3 de estas canciones aparecen además en otras listas de la página.</p>
     <p class="rtext">La columna de scrobbles muestra tus reproducciones de Last.fm por canción.</p>
   </div>
@@ -194,9 +194,9 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 
   <div class="feat-item">
     <div class="feat-pos">1</div>
-    <img class="feat-cover" id="fc-1" src="" alt="Into the Sun (Riva Mix)">
+    <img class="feat-cover" id="fc-1" src="" alt="Into the Sun">
     <div class="feat-info">
-      <div class="feat-title">Into the Sun (Riva Mix)</div>
+      <div class="feat-title">Into the Sun</div>
       <div class="feat-artist">Weekend Players</div>
       <div class="feat-meta"><span class="feat-pill">2003</span></div>
       <p class="feat-rev">Weekend Players era el otro proyecto de Andy Cato, de Groove Armada, con la cantante Rachel Foster. Fue número uno en las discotecas de Estados Unidos.</p>
@@ -216,9 +216,9 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 
   <div class="feat-item">
     <div class="feat-pos">3</div>
-    <img class="feat-cover" id="fc-3" src="" alt="Some Lovin (Peter Rauhofer Radio Mix)">
+    <img class="feat-cover" id="fc-3" src="" alt="Some Lovin&#x27;">
     <div class="feat-info">
-      <div class="feat-title">Some Lovin (Peter Rauhofer Radio Mix)</div>
+      <div class="feat-title">Some Lovin&#x27;</div>
       <div class="feat-artist">Murk &amp; Kristine W</div>
       <div class="feat-meta"><span class="feat-pill">2003</span></div>
       <p class="feat-rev">El dúo de Miami Murk con Kristine W. Ganó el premio a mejor canción house de 2004 y sonó en «Queer as Folk».</p>
@@ -278,9 +278,9 @@ function fetchTO(url, ms){
   ]);
 }
 
-var SONGS = [[1, "Into the Sun (Riva Mix)", "Weekend Players", 2003], [2, "Get It Together", "Seal", 2003], [3, "Some Lovin (Peter Rauhofer Radio Mix)", "Murk & Kristine W", 2003], [4, "Dark Beat", "Oscar G. & Ralph Falcon", 2003], [5, "Head", "Thunderpuss & Barnes", 2003], [6, "The Wreckoning", "Boomkat", 2003], [7, "Send Your Love", "Sting", 2003], [8, "Rock Your Body", "Justin Timberlake", 2003], [9, "Surrender", "Laura Pausini", 2003], [10, "Cry Me a River", "Justin Timberlake", 2003]];
+var SONGS = [[1, "Into the Sun", "Weekend Players", 2003], [2, "Get It Together", "Seal", 2003], [3, "Some Lovin'", "Murk & Kristine W", 2003], [4, "Dark Beat", "Oscar G. & Ralph Falcon", 2003], [5, "Head", "Thunderpuss & Barnes", 2003], [6, "The Wreckoning", "Boomkat", 2003], [7, "Send Your Love", "Sting", 2003], [8, "Rock Your Body", "Justin Timberlake", 2003], [9, "Surrender", "Laura Pausini", 2003], [10, "Cry Me a River", "Justin Timberlake", 2003]];
 
-var FEAT = [["fc-1", "Weekend Players", "Into the Sun (Riva Mix)"], ["fc-2", "Seal", "Get It Together"], ["fc-3", "Murk & Kristine W", "Some Lovin (Peter Rauhofer Radio Mix)"], ["fc-4", "Oscar G. & Ralph Falcon", "Dark Beat"], ["fc-5", "Thunderpuss & Barnes", "Head"]];
+var FEAT = [["fc-1", "Weekend Players", "Into the Sun"], ["fc-2", "Seal", "Get It Together"], ["fc-3", "Murk & Kristine W", "Some Lovin'"], ["fc-4", "Oscar G. & Ralph Falcon", "Dark Beat"], ["fc-5", "Thunderpuss & Barnes", "Head"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";
@@ -327,7 +327,7 @@ function loadArt(el, artist, track) {
         }).catch(function() {});
     });
 }
-loadArt(document.getElementById("hero-cover"), "Weekend Players", "Into the Sun (Riva Mix)");
+loadArt(document.getElementById("hero-cover"), "Weekend Players", "Into the Sun");
 FEAT.forEach(function(fc, i) {
   setTimeout(function() { var el = document.getElementById(fc[0]); if (el) loadArt(el, fc[1], fc[2]); }, i * 300);
 });
