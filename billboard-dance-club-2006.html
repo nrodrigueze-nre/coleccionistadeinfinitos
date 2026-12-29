@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Madonna</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">World, Hold On — Bob Sinclar</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">Sorry — Madonna</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">Ain&#x27;t No Other Man — Christina Aguilera</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="World, Hold On">
+    <div class="feat-info">
+      <div class="feat-title">World, Hold On</div>
+      <div class="feat-artist">Bob Sinclar</div>
+      <div class="feat-meta"><span class="feat-pill">2006</span></div>
+      <p class="feat-rev">El francés Bob Sinclar con la voz de Steve Edwards. Fue número uno en las discotecas y segunda en Francia.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="House Is Not A Home">
+    <div class="feat-info">
+      <div class="feat-title">House Is Not A Home</div>
+      <div class="feat-artist">Deborah Cox</div>
+      <div class="feat-meta"><span class="feat-pill">2006</span></div>
+      <p class="feat-rev">El noveno número uno de la canadiense Deborah Cox en las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Don&#x27;t Forget About Us">
+    <div class="feat-info">
+      <div class="feat-title">Don&#x27;t Forget About Us</div>
+      <div class="feat-artist">Mariah Carey</div>
+      <div class="feat-meta"><span class="feat-pill">2006</span></div>
+      <p class="feat-rev">Mariah Carey con el mismo equipo de «We Belong Together». Fue su número uno diecisiete en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="I Want More (Cling On To Me)">
+    <div class="feat-info">
+      <div class="feat-title">I Want More (Cling On To Me)</div>
+      <div class="feat-artist">Amuka</div>
+      <div class="feat-meta"><span class="feat-pill">2006</span></div>
+      <p class="feat-rev">Amuka es Sheila Brody, una cantante de Detroit que descubrió George Clinton. Con esta tuvo su primer número uno.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Talk">
+    <div class="feat-info">
+      <div class="feat-title">Talk</div>
+      <div class="feat-artist">Coldplay</div>
+      <div class="feat-meta"><span class="feat-pill">2006</span></div>
+      <p class="feat-rev">Coldplay sobre la melodía de «Computer Love», de Kraftwerk. La remezcla «Thin White Duke» ganó un Grammy.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "World, Hold On", "Bob Sinclar", 2006], [2, "House Is Not A Home", "Deborah Cox", 2006], [3, "Don't Forget About Us", "Mariah Carey", 2006], [4, "I Want More (Cling On To Me)", "Amuka", 2006], [5, "Talk", "Coldplay", 2006], [6, "Sorry", "Madonna", 2006], [7, "Glory of Life", "mink", 2006], [8, "Ain't No Other Man", "Christina Aguilera", 2006], [9, "Get Together", "Madonna", 2006], [10, "Buttons", "The Pussycat Dolls", 2006]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Bob Sinclar", "World, Hold On"], ["fc-2", "Deborah Cox", "House Is Not A Home"], ["fc-3", "Mariah Carey", "Don't Forget About Us"], ["fc-4", "Amuka", "I Want More (Cling On To Me)"], ["fc-5", "Coldplay", "Talk"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

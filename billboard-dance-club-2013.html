@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Next to Me — Emeli Sandé</span><span class="s3-c">2013</span></li><li><span class="s3-n">Let There Be Love — Christina Aguilera</span><span class="s3-c">2013</span></li><li><span class="s3-n">Closer — Tegan and Sara</span><span class="s3-c">2013</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Get Lucky — Daft Punk</span><span class="s3-c">8 listas</span></li><li><span class="s3-n">Wake Me Up — Avicii</span><span class="s3-c">5 listas</span></li><li><span class="s3-n">Closer — Tegan and Sara</span><span class="s3-c">2 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Next to Me">
+    <div class="feat-info">
+      <div class="feat-title">Next to Me</div>
+      <div class="feat-artist">Emeli Sandé</div>
+      <div class="feat-meta"><span class="feat-pill">2013</span></div>
+      <p class="feat-rev">La escocesa Emeli Sandé con palmas y un piano de góspel. Fue número uno en Irlanda y segunda en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Let There Be Love">
+    <div class="feat-info">
+      <div class="feat-title">Let There Be Love</div>
+      <div class="feat-artist">Christina Aguilera</div>
+      <div class="feat-meta"><span class="feat-pill">2013</span></div>
+      <p class="feat-rev">La primera vez que Christina Aguilera trabajó con Max Martin. La hicieron también con Shellback.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Closer">
+    <div class="feat-info">
+      <div class="feat-title">Closer</div>
+      <div class="feat-artist">Tegan and Sara</div>
+      <div class="feat-meta"><span class="feat-pill">2013</span></div>
+      <p class="feat-rev">Las gemelas canadienses Tegan and Sara se pasaron al pop electrónico. Ganó el Juno a sencillo del año.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Get Lucky">
+    <div class="feat-info">
+      <div class="feat-title">Get Lucky</div>
+      <div class="feat-artist">Daft Punk</div>
+      <div class="feat-meta"><span class="feat-pill">2013</span></div>
+      <p class="feat-rev">Daft Punk con Pharrell Williams y la guitarra de Nile Rodgers, de Chic. Fue segunda en el Hot 100 y una de las canciones de ese año en todo el mundo.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Play Hard">
+    <div class="feat-info">
+      <div class="feat-title">Play Hard</div>
+      <div class="feat-artist">David Guetta, Ne-Yo &amp; Akon</div>
+      <div class="feat-meta"><span class="feat-pill">2013</span></div>
+      <p class="feat-rev">David Guetta, Ne-Yo y Akon sobre «Better Off Alone», de Alice Deejay. Llegó al segundo puesto en las discotecas.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Next to Me", "Emeli Sandé", 2013], [2, "Let There Be Love", "Christina Aguilera", 2013], [3, "Closer", "Tegan and Sara", 2013], [4, "Get Lucky", "Daft Punk", 2013], [5, "Play Hard", "David Guetta, Ne-Yo & Akon", 2013], [6, "Wake Me Up", "Avicii", 2013], [7, "Clarity", "Zedd & Foxes", 2013], [8, "We Are Young", "Vassy", 2013], [9, "Scream & Shout", "will.i.am & Britney Spears", 2013], [10, "Beauty and a Beat", "Justin Bieber", 2013]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Emeli Sandé", "Next to Me"], ["fc-2", "Christina Aguilera", "Let There Be Love"], ["fc-3", "Tegan and Sara", "Closer"], ["fc-4", "Daft Punk", "Get Lucky"], ["fc-5", "David Guetta, Ne-Yo & Akon", "Play Hard"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

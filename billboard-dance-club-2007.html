@@ -188,6 +188,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">I Need Someone — Ralph Falcon</span><span class="s3-c">2007</span></li><li><span class="s3-n">Rock This Party Remix 2007 — Bob Sinclar</span><span class="s3-c">2007</span></li><li><span class="s3-n">Say It Right — Nelly Furtado</span><span class="s3-c">2007</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="I Need Someone">
+    <div class="feat-info">
+      <div class="feat-title">I Need Someone</div>
+      <div class="feat-artist">Ralph Falcon</div>
+      <div class="feat-meta"><span class="feat-pill">2007</span></div>
+      <p class="feat-rev">Ralph Falcon, la mitad de Murk, esta vez en solitario. Encabeza el conteo de baile de 2007.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Rock This Party Remix 2007">
+    <div class="feat-info">
+      <div class="feat-title">Rock This Party Remix 2007</div>
+      <div class="feat-artist">Bob Sinclar</div>
+      <div class="feat-meta"><span class="feat-pill">2007</span></div>
+      <p class="feat-rev">Bob Sinclar rehízo «Gonna Make You Sweat», de C+C Music Factory, con Dollarman, Big Ali y Makedah. Fue número uno en Bélgica y tercera en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Say It Right">
+    <div class="feat-info">
+      <div class="feat-title">Say It Right</div>
+      <div class="feat-artist">Nelly Furtado</div>
+      <div class="feat-meta"><span class="feat-pill">2007</span></div>
+      <p class="feat-rev">Nelly Furtado y Timbaland, con «Here Comes the Rain Again», de Eurythmics, en la cabeza. También fue número uno del Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Runaway">
+    <div class="feat-info">
+      <div class="feat-title">Runaway</div>
+      <div class="feat-artist">Jamiroquai</div>
+      <div class="feat-meta"><span class="feat-pill">2007</span></div>
+      <p class="feat-rev">La canción nueva del disco de grandes éxitos de Jamiroquai. Fue su quinto número uno en las discotecas de Estados Unidos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Minimal">
+    <div class="feat-info">
+      <div class="feat-title">Minimal</div>
+      <div class="feat-artist">Pet Shop Boys</div>
+      <div class="feat-meta"><span class="feat-pill">2007</span></div>
+      <p class="feat-rev">Pet Shop Boys le cantan al minimalismo, letra por letra. Es del disco «Fundamental» y fue la quinta del año en las discotecas.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -220,7 +279,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "I Need Someone", "Ralph Falcon", 2007], [2, "Rock This Party Remix 2007", "Bob Sinclar", 2007], [3, "Say It Right", "Nelly Furtado", 2007], [4, "Runaway", "Jamiroquai", 2007], [5, "Minimal", "Pet Shop Boys", 2007], [6, "Don't Stop the Music", "Rihanna", 2007], [7, "You're the One", "Yoko Ono", 2007], [8, "Change", "Kimberley Locke", 2007], [9, "Discotech", "Young Love", 2007], [10, "Make It Last", "Dave Audé & J Sutta", 2007]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Ralph Falcon", "I Need Someone"], ["fc-2", "Bob Sinclar", "Rock This Party Remix 2007"], ["fc-3", "Nelly Furtado", "Say It Right"], ["fc-4", "Jamiroquai", "Runaway"], ["fc-5", "Pet Shop Boys", "Minimal"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

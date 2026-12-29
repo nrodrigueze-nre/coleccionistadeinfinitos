@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Madonna</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Living for Love — Madonna</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">Bitch I&#x27;m Madonna — Madonna</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">Bitch Better Have My Money — Rihanna</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Something New">
+    <div class="feat-info">
+      <div class="feat-title">Something New</div>
+      <div class="feat-artist">Axwell &amp; Sebastian Ingrosso</div>
+      <div class="feat-meta"><span class="feat-pill">2015</span></div>
+      <p class="feat-rev">Axwell y Sebastian Ingrosso, dos tercios de Swedish House Mafia. La estrenaron en un comercial de audífonos y terminó como canción del año en las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Holding On">
+    <div class="feat-info">
+      <div class="feat-title">Holding On</div>
+      <div class="feat-artist">Disclosure &amp; Gregory Porter</div>
+      <div class="feat-meta"><span class="feat-pill">2015</span></div>
+      <p class="feat-rev">Los hermanos ingleses Disclosure con Gregory Porter, una de las grandes voces del jazz actual.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Honey, I&#x27;m Good">
+    <div class="feat-info">
+      <div class="feat-title">Honey, I&#x27;m Good</div>
+      <div class="feat-artist">Andy Grammer</div>
+      <div class="feat-meta"><span class="feat-pill">2015</span></div>
+      <p class="feat-rev">Andy Grammer rechaza una tentación en el bar porque alguien lo espera en la casa. Fue su primera canción entre las diez primeras del Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Living for Love">
+    <div class="feat-info">
+      <div class="feat-title">Living for Love</div>
+      <div class="feat-artist">Madonna</div>
+      <div class="feat-meta"><span class="feat-pill">2015</span></div>
+      <p class="feat-rev">Madonna con Diplo, un coro de góspel y Alicia Keys al piano. Se filtró antes de tiempo y tuvo que adelantar el lanzamiento.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Talking Body">
+    <div class="feat-info">
+      <div class="feat-title">Talking Body</div>
+      <div class="feat-artist">Tove Lo</div>
+      <div class="feat-meta"><span class="feat-pill">2015</span></div>
+      <p class="feat-rev">La sueca Tove Lo sin rodeos, como en todo su primer disco. Entró a los veinte primeros en Estados Unidos y en el Reino Unido.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Something New", "Axwell & Sebastian Ingrosso", 2015], [2, "Holding On", "Disclosure & Gregory Porter", 2015], [3, "Honey, I'm Good", "Andy Grammer", 2015], [4, "Living for Love", "Madonna", 2015], [5, "Talking Body", "Tove Lo", 2015], [6, "Beautiful Now", "Zedd & Jon Bellion", 2015], [7, "Right Now", "Mary J. Blige", 2015], [8, "Bitch I'm Madonna", "Madonna", 2015], [9, "Bitch Better Have My Money", "Rihanna", 2015], [10, "7/11", "Beyoncé", 2015]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Axwell & Sebastian Ingrosso", "Something New"], ["fc-2", "Disclosure & Gregory Porter", "Holding On"], ["fc-3", "Andy Grammer", "Honey, I'm Good"], ["fc-4", "Madonna", "Living for Love"], ["fc-5", "Tove Lo", "Talking Body"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

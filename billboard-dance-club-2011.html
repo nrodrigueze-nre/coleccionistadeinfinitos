@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Katy Perry</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">S&amp;M — Rihanna</span><span class="s3-c">2 listas</span></li><li><span class="s3-n">Hello (Radio Edit) — Martin Solveig &amp; Dragonette</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">Last Friday Night (T.G.I.F.) — Katy Perry</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="E.T.">
+    <div class="feat-info">
+      <div class="feat-title">E.T.</div>
+      <div class="feat-artist">Katy Perry</div>
+      <div class="feat-meta"><span class="feat-pill">2011</span></div>
+      <p class="feat-rev">Katy Perry y un amor de otro planeta, con mucho dubstep. También fue número uno del Hot 100, con Kanye West.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="S&amp;M">
+    <div class="feat-info">
+      <div class="feat-title">S&amp;M</div>
+      <div class="feat-artist">Rihanna</div>
+      <div class="feat-meta"><span class="feat-pill">2011</span></div>
+      <p class="feat-rev">Rihanna llegó sola al segundo puesto del Hot 100. Con Britney Spears en la remezcla subió al primero.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Higher">
+    <div class="feat-info">
+      <div class="feat-title">Higher</div>
+      <div class="feat-artist">Taio Cruz &amp; Kylie Minogue</div>
+      <div class="feat-meta"><span class="feat-pill">2011</span></div>
+      <p class="feat-rev">Nació para un disco de Kylie Minogue y se quedó por fuera. Taio Cruz la grabó con ella después, y fue número uno en las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Who&#x27;s That Chick?">
+    <div class="feat-info">
+      <div class="feat-title">Who&#x27;s That Chick?</div>
+      <div class="feat-artist">David Guetta &amp; Rihanna</div>
+      <div class="feat-meta"><span class="feat-pill">2011</span></div>
+      <p class="feat-rev">David Guetta y Rihanna juegan con «Who's That Girl», de Madonna, desde el mismo título.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Hello (Radio Edit)">
+    <div class="feat-info">
+      <div class="feat-title">Hello (Radio Edit)</div>
+      <div class="feat-artist">Martin Solveig &amp; Dragonette</div>
+      <div class="feat-meta"><span class="feat-pill">2011</span></div>
+      <p class="feat-rev">El francés Martin Solveig con los canadienses Dragonette. Es su mayor éxito: número uno en Austria, en los Países Bajos y en las discotecas de Estados Unidos.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "E.T.", "Katy Perry", 2011], [2, "S&M", "Rihanna", 2011], [3, "Higher", "Taio Cruz & Kylie Minogue", 2011], [4, "Who's That Chick?", "David Guetta & Rihanna", 2011], [5, "Hello (Radio Edit)", "Martin Solveig & Dragonette", 2011], [6, "Last Friday Night (T.G.I.F.)", "Katy Perry", 2011], [7, "Dirty Dancer", "Enrique Iglesias, Usher & Lil Wayne", 2011], [8, "Beautiful People", "Chris Brown & Benny Benassi", 2011], [9, "Save the World", "Swedish House Mafia", 2011], [10, "Better Than Today", "Kylie Minogue", 2011]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Katy Perry", "E.T."], ["fc-2", "Rihanna", "S&M"], ["fc-3", "Taio Cruz & Kylie Minogue", "Higher"], ["fc-4", "David Guetta & Rihanna", "Who's That Chick?"], ["fc-5", "Martin Solveig & Dragonette", "Hello (Radio Edit)"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

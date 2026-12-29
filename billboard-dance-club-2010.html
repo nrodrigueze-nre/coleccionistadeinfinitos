@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Rocket — Goldfrapp</span><span class="s3-c">2010</span></li><li><span class="s3-n">Bad Romance — Lady Gaga</span><span class="s3-c">2010</span></li><li><span class="s3-n">All the Lovers — Kylie Minogue</span><span class="s3-c">2010</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Bad Romance — Lady Gaga</span><span class="s3-c">5 listas</span></li><li><span class="s3-n">Rocket — Goldfrapp</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">All the Lovers — Kylie Minogue</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Rocket">
+    <div class="feat-info">
+      <div class="feat-title">Rocket</div>
+      <div class="feat-artist">Goldfrapp</div>
+      <div class="feat-meta"><span class="feat-pill">2010</span></div>
+      <p class="feat-rev">Goldfrapp con sintetizadores de los ochenta y nominación al Grammy a mejor grabación de baile.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Bad Romance">
+    <div class="feat-info">
+      <div class="feat-title">Bad Romance</div>
+      <div class="feat-artist">Lady Gaga</div>
+      <div class="feat-meta"><span class="feat-pill">2010</span></div>
+      <p class="feat-rev">Lady Gaga y RedOne, con un coro de sílabas inventadas. La estrenó en un desfile de Alexander McQueen en París.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="All the Lovers">
+    <div class="feat-info">
+      <div class="feat-title">All the Lovers</div>
+      <div class="feat-artist">Kylie Minogue</div>
+      <div class="feat-meta"><span class="feat-pill">2010</span></div>
+      <p class="feat-rev">Kylie Minogue abrió con ella el disco «Aphrodite», con Stuart Price en la producción. Fue número uno en las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Fire With Fire">
+    <div class="feat-info">
+      <div class="feat-title">Fire With Fire</div>
+      <div class="feat-artist">Scissor Sisters</div>
+      <div class="feat-meta"><span class="feat-pill">2010</span></div>
+      <p class="feat-rev">Scissor Sisters la escribieron con Stuart Price, que también la produjo. Número uno en las discotecas y puesto once en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="California Gurls">
+    <div class="feat-info">
+      <div class="feat-title">California Gurls</div>
+      <div class="feat-artist">Katy Perry &amp; Snoop Dogg</div>
+      <div class="feat-meta"><span class="feat-pill">2010</span></div>
+      <p class="feat-rev">Katy Perry y Snoop Dogg le responden a «Empire State of Mind» desde la playa. Fue número uno del Hot 100.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Rocket", "Goldfrapp", 2010], [2, "Bad Romance", "Lady Gaga", 2010], [3, "All the Lovers", "Kylie Minogue", 2010], [4, "Fire With Fire", "Scissor Sisters", 2010], [5, "California Gurls", "Katy Perry & Snoop Dogg", 2010], [6, "Commander", "David Guetta", 2010], [7, "Push 'N Pull", "Sylvia Tosun & Noferini & Marini", 2010], [8, "Body Shots", "Kaci & Ludacris", 2010], [9, "Happiness", "Alexis Jordan", 2010], [10, "Fresh Out The Oven", "Jennifer Lopez & Pitbull", 2010]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Goldfrapp", "Rocket"], ["fc-2", "Lady Gaga", "Bad Romance"], ["fc-3", "Kylie Minogue", "All the Lovers"], ["fc-4", "Scissor Sisters", "Fire With Fire"], ["fc-5", "Katy Perry & Snoop Dogg", "California Gurls"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

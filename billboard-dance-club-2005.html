@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Don&#x27;t Cha — The Pussycat Dolls</span><span class="s3-c">2005</span></li><li><span class="s3-n">Say Hello — Deep Dish</span><span class="s3-c">2005</span></li><li><span class="s3-n">We Belong Together — Mariah Carey</span><span class="s3-c">2005</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">We Belong Together — Mariah Carey</span><span class="s3-c">6 listas</span></li><li><span class="s3-n">Don&#x27;t Cha — The Pussycat Dolls</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">Most Precious Love — Blaze</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Don&#x27;t Cha">
+    <div class="feat-info">
+      <div class="feat-title">Don&#x27;t Cha</div>
+      <div class="feat-artist">The Pussycat Dolls</div>
+      <div class="feat-meta"><span class="feat-pill">2005</span></div>
+      <p class="feat-rev">La cantó primero Tori Alamaze. Las Pussycat Dolls y Busta Rhymes la llevaron al número uno de las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Say Hello">
+    <div class="feat-info">
+      <div class="feat-title">Say Hello</div>
+      <div class="feat-artist">Deep Dish</div>
+      <div class="feat-meta"><span class="feat-pill">2005</span></div>
+      <p class="feat-rev">Deep Dish, el dúo de Washington, con la voz y el piano de Anousheh Khalili. Fue número uno y tuvo nominación al Grammy.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="We Belong Together">
+    <div class="feat-info">
+      <div class="feat-title">We Belong Together</div>
+      <div class="feat-artist">Mariah Carey</div>
+      <div class="feat-meta"><span class="feat-pill">2005</span></div>
+      <p class="feat-rev">El gran regreso de Mariah Carey, también en las pistas. En el Hot 100 pasó catorce semanas en el número uno.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Lose My Breath">
+    <div class="feat-info">
+      <div class="feat-title">Lose My Breath</div>
+      <div class="feat-artist">Destiny’s Child</div>
+      <div class="feat-meta"><span class="feat-pill">2005</span></div>
+      <p class="feat-rev">La marcha militar con la que Destiny's Child abrió su último disco. El coro lo reescribió Jay-Z.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Most Precious Love">
+    <div class="feat-info">
+      <div class="feat-title">Most Precious Love</div>
+      <div class="feat-artist">Blaze</div>
+      <div class="feat-meta"><span class="feat-pill">2005</span></div>
+      <p class="feat-rev">El dúo Blaze con la voz de Barbara Tucker. Subió durante 16 semanas hasta llegar al número uno.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Don't Cha", "The Pussycat Dolls", 2005], [2, "Say Hello", "Deep Dish", 2005], [3, "We Belong Together", "Mariah Carey", 2005], [4, "Lose My Breath", "Destiny’s Child", 2005], [5, "Most Precious Love", "Blaze", 2005], [6, "Avalon", "Juliet", 2005], [7, "Accept Me", "Vernessa Mitchell", 2005], [8, "Krafty", "New Order", 2005], [9, "What You Waiting for?", "Gwen Stefani", 2005], [10, "Silence '2004", "Delerium & Sarah McLachlan", 2005]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "The Pussycat Dolls", "Don't Cha"], ["fc-2", "Deep Dish", "Say Hello"], ["fc-3", "Mariah Carey", "We Belong Together"], ["fc-4", "Destiny’s Child", "Lose My Breath"], ["fc-5", "Blaze", "Most Precious Love"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

@@ -188,6 +188,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Make the World Go Round — Sandy B</span><span class="s3-c">1996</span></li><li><span class="s3-n">Day By Day — Dajaé</span><span class="s3-c">1996</span></li><li><span class="s3-n">Stand Up — Love Tribe</span><span class="s3-c">1996</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Make the World Go Round">
+    <div class="feat-info">
+      <div class="feat-title">Make the World Go Round</div>
+      <div class="feat-artist">Sandy B</div>
+      <div class="feat-meta"><span class="feat-pill">1996</span></div>
+      <p class="feat-rev">Sandy B es Sandra Barber, una cantante de house de Nueva York. La remezcla del dúo Deep Dish la llevó al número uno de las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Day By Day">
+    <div class="feat-info">
+      <div class="feat-title">Day By Day</div>
+      <div class="feat-artist">Dajaé</div>
+      <div class="feat-meta"><span class="feat-pill">1996</span></div>
+      <p class="feat-rev">Dajaé es una de las grandes voces del house de Chicago, la de «Brighter Days». Con esta llegó al número uno en 1996.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Stand Up">
+    <div class="feat-info">
+      <div class="feat-title">Stand Up</div>
+      <div class="feat-artist">Love Tribe</div>
+      <div class="feat-meta"><span class="feat-pill">1996</span></div>
+      <p class="feat-rev">Tres productores armaron Love Tribe como proyecto de estudio y les salió un número uno. Cinco años después Thunderpuss la remezcló y volvió a los diez primeros de las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Looking At You">
+    <div class="feat-info">
+      <div class="feat-title">Looking At You</div>
+      <div class="feat-artist">Sunscreem</div>
+      <div class="feat-meta"><span class="feat-pill">1996</span></div>
+      <p class="feat-rev">Los ingleses Sunscreem tenían fama de ser de las pocas bandas de techno que de verdad sonaban bien en vivo. Fueron habituales de la lista de baile durante toda la década.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="You&#x27;re Makin&#x27; Me High">
+    <div class="feat-info">
+      <div class="feat-title">You&#x27;re Makin&#x27; Me High</div>
+      <div class="feat-artist">Toni Braxton</div>
+      <div class="feat-meta"><span class="feat-pill">1996</span></div>
+      <p class="feat-rev">La misma canción que fue número uno del Hot 100. La base la había hecho Bryce Wilson pensando en Brandy, y David Morales la remezcló para las pistas.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -220,7 +279,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Make the World Go Round", "Sandy B", 1996], [2, "Day By Day", "Dajaé", 1996], [3, "Stand Up", "Love Tribe", 1996], [4, "Looking At You", "Sunscreem", 1996], [5, "You're Makin' Me High", "Toni Braxton", 1996], [6, "Wrong", "Everything but the Girl", 1996], [7, "The Lover That You Are", "Pulse & Antoinette Roberson", 1996], [8, "Move Your Body", "Ruffneck & Yavahn", 1996], [9, "I Found It", "Daphne", 1996], [10, "Keep On Jumpin'", "Todd Terry, Martha Wash & Jocelyn Brown", 1996]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Sandy B", "Make the World Go Round"], ["fc-2", "Dajaé", "Day By Day"], ["fc-3", "Love Tribe", "Stand Up"], ["fc-4", "Sunscreem", "Looking At You"], ["fc-5", "Toni Braxton", "You're Makin' Me High"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

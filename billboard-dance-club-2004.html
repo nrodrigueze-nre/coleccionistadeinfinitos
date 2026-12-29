@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Took My Life — Vernessa Mitchell</span><span class="s3-c">2004</span></li><li><span class="s3-n">Stoned — Dido</span><span class="s3-c">2004</span></li><li><span class="s3-n">Not In Love — Enrique Iglesias &amp; Kelis</span><span class="s3-c">2004</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Naughty Girl — Beyoncé</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Took My Life">
+    <div class="feat-info">
+      <div class="feat-title">Took My Life</div>
+      <div class="feat-artist">Vernessa Mitchell</div>
+      <div class="feat-meta"><span class="feat-pill">2004</span></div>
+      <p class="feat-rev">Vernessa Mitchell empezó en Motown con el grupo juvenil High Inergy y después se dedicó al góspel. Billboard la puso en el primer lugar de las discotecas de 2004.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Stoned">
+    <div class="feat-info">
+      <div class="feat-title">Stoned</div>
+      <div class="feat-artist">Dido</div>
+      <div class="feat-meta"><span class="feat-pill">2004</span></div>
+      <p class="feat-rev">La remezcla de Deep Dish llegó al número uno en enero de 2004. Fue la segunda canción más sonada del año en las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Not In Love">
+    <div class="feat-info">
+      <div class="feat-title">Not In Love</div>
+      <div class="feat-artist">Enrique Iglesias &amp; Kelis</div>
+      <div class="feat-meta"><span class="feat-pill">2004</span></div>
+      <p class="feat-rev">Enrique Iglesias con Kelis, que solo aparece en la versión del sencillo. Entró a los diez primeros en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Nothing Fails">
+    <div class="feat-info">
+      <div class="feat-title">Nothing Fails</div>
+      <div class="feat-artist">Madonna</div>
+      <div class="feat-meta"><span class="feat-pill">2004</span></div>
+      <p class="feat-rev">Madonna con guitarra acústica y un coro de góspel que hizo pensar en «Like a Prayer». Es del disco «American Life».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="A Thousand Beautiful Things">
+    <div class="feat-info">
+      <div class="feat-title">A Thousand Beautiful Things</div>
+      <div class="feat-artist">Annie Lennox</div>
+      <div class="feat-meta"><span class="feat-pill">2004</span></div>
+      <p class="feat-rev">Annie Lennox la incluyó en «Bare», su tercer disco en solitario. Salió como sencillo promocional en 2004 y las discotecas la hicieron suya.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Took My Life", "Vernessa Mitchell", 2004], [2, "Stoned", "Dido", 2004], [3, "Not In Love", "Enrique Iglesias & Kelis", 2004], [4, "Nothing Fails", "Madonna", 2004], [5, "A Thousand Beautiful Things", "Annie Lennox", 2004], [6, "Burning (Two Dollars Mix)", "Robbie Rivera, Axwell, JJ & Suzan Brittan", 2004], [7, "Push the Feeling On", "Nightcrawlers & John Reid", 2004], [8, "O.G. Bitch", "Esthero", 2004], [9, "Slow", "Kylie Minogue", 2004], [10, "Naughty Girl", "Beyoncé", 2004]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Vernessa Mitchell", "Took My Life"], ["fc-2", "Dido", "Stoned"], ["fc-3", "Enrique Iglesias & Kelis", "Not In Love"], ["fc-4", "Madonna", "Nothing Fails"], ["fc-5", "Annie Lennox", "A Thousand Beautiful Things"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

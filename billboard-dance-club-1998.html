@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Madonna</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Music Sounds Better with You — Stardust</span><span class="s3-c">7 listas</span></li><li><span class="s3-n">Ray of Light — Madonna</span><span class="s3-c">3 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Ray of Light">
+    <div class="feat-info">
+      <div class="feat-title">Ray of Light</div>
+      <div class="feat-artist">Madonna</div>
+      <div class="feat-meta"><span class="feat-pill">1998</span></div>
+      <p class="feat-rev">Madonna y William Orbit la armaron sobre «Sepheryn», una canción del dúo Curtiss Maldoon. Es el título de uno de sus discos más celebrados.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Music Sounds Better with You">
+    <div class="feat-info">
+      <div class="feat-title">Music Sounds Better with You</div>
+      <div class="feat-artist">Stardust</div>
+      <div class="feat-meta"><span class="feat-pill">1998</span></div>
+      <p class="feat-rev">La única canción de Stardust, el trío de Thomas Bangalter, de Daft Punk. La guitarra sale de «Fate», de Chaka Khan, y el video es de Michel Gondry.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Found A Cure">
+    <div class="feat-info">
+      <div class="feat-title">Found A Cure</div>
+      <div class="feat-artist">Ultra Naté</div>
+      <div class="feat-meta"><span class="feat-pill">1998</span></div>
+      <p class="feat-rev">La que siguió a «Free», otra vez con Mood II Swing. Fue número uno en las discotecas de Estados Unidos y sexta en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Until The Day">
+    <div class="feat-info">
+      <div class="feat-title">Until The Day</div>
+      <div class="feat-artist">Funky Green Dogs</div>
+      <div class="feat-meta"><span class="feat-pill">1998</span></div>
+      <p class="feat-rev">Funky Green Dogs es otro de los nombres de Murk, el dúo de Miami de Oscar Gaetan y Ralph Falcon.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Frozen">
+    <div class="feat-info">
+      <div class="feat-title">Frozen</div>
+      <div class="feat-artist">Madonna</div>
+      <div class="feat-meta"><span class="feat-pill">1998</span></div>
+      <p class="feat-rev">Madonna la escribió con Patrick Leonard: una balada fría con cuerdas y sintetizadores. Victor Calderone la llevó a las pistas con su remezcla.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Ray of Light", "Madonna", 1998], [2, "Music Sounds Better with You", "Stardust", 1998], [3, "Found A Cure", "Ultra Naté", 1998], [4, "Until The Day", "Funky Green Dogs", 1998], [5, "Frozen", "Madonna", 1998], [6, "Remember", "BT", 1998], [7, "You Only Have To Say You Love Me", "Hannah Jones", 1998], [8, "Can't Get High Without U", "Joey Negro & Taka Boom", 1998], [9, "Let Me Go...Release Me", "Veronica", 1998], [10, "Stay", "Sash! & La Trec", 1998]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Madonna", "Ray of Light"], ["fc-2", "Stardust", "Music Sounds Better with You"], ["fc-3", "Ultra Naté", "Found A Cure"], ["fc-4", "Funky Green Dogs", "Until The Day"], ["fc-5", "Madonna", "Frozen"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

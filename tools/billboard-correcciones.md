@@ -74,3 +74,8 @@
 - Dance 1983 #4: «Rock It» → «Rockit».
 - Dance 1985 #1: «Never You Done That» no pasó del 13 en la lista de baile; es raro que abra el año. Revisar.
 - Dance 1994 #2: «Movin' On Up» → «Moving On Up».
+- Dance 1997 #1: «Unbreak My Heart» → «Un-Break My Heart».
+- Dance, títulos con la versión pegada: 2003 #1 «(Riva Mix)», 2003 #3 «(Peter Rauhofer Radio Mix)», 2011 #5 «(Radio Edit)», 2012 #1 «(Radio Mix)», 2014 #5 «(Original Mix)». Se pueden quitar.
+- Dance 2003 #3: «Some Lovin» → «Some Lovin'».
+- Dance 2007 #2: «Rock This Party Remix 2007» → «Rock This Party (Everybody Dance Now)».
+- Dance 2012 #3: la versión de baile es «Spectrum (Say My Name)» (opcional).

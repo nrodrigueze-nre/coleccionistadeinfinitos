@@ -188,6 +188,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Escape — Enrique Iglesias</span><span class="s3-c">2002</span></li><li><span class="s3-n">Blame — Sono</span><span class="s3-c">2002</span></li><li><span class="s3-n">Wish I Didn&#x27;t Miss You — Angie Stone</span><span class="s3-c">2002</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Escape">
+    <div class="feat-info">
+      <div class="feat-title">Escape</div>
+      <div class="feat-artist">Enrique Iglesias</div>
+      <div class="feat-meta"><span class="feat-pill">2002</span></div>
+      <p class="feat-rev">Enrique Iglesias la escribió con Kara DioGuardi, Steve Morales y David Siegel. También la grabó en español, como «Escapar».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Blame">
+    <div class="feat-info">
+      <div class="feat-title">Blame</div>
+      <div class="feat-artist">Sono</div>
+      <div class="feat-meta"><span class="feat-pill">2002</span></div>
+      <p class="feat-rev">Los alemanes Sono repitieron el número uno un año después de «Keep Control».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Wish I Didn&#x27;t Miss You">
+    <div class="feat-info">
+      <div class="feat-title">Wish I Didn&#x27;t Miss You</div>
+      <div class="feat-artist">Angie Stone</div>
+      <div class="feat-meta"><span class="feat-pill">2002</span></div>
+      <p class="feat-rev">Angie Stone canta sobre «Back Stabbers», de The O'Jays. Fue la última canción que sonó en Space, en Ibiza, antes de su cierre en 2016, y la puso Carl Cox.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Love Is Gonna Save the Day">
+    <div class="feat-info">
+      <div class="feat-title">Love Is Gonna Save the Day</div>
+      <div class="feat-artist">Georgie Porgie</div>
+      <div class="feat-meta"><span class="feat-pill">2002</span></div>
+      <p class="feat-rev">Georgie Porgie, productor de house de Chicago, la escribió como respuesta a los atentados del 11 de septiembre. Fue su primer número uno.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Love at First Sight">
+    <div class="feat-info">
+      <div class="feat-title">Love at First Sight</div>
+      <div class="feat-artist">Kylie Minogue</div>
+      <div class="feat-meta"><span class="feat-pill">2002</span></div>
+      <p class="feat-rev">Kylie Minogue en pleno éxito de «Fever», con aire de disco de los setenta. Llegó al segundo puesto en el Reino Unido.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -220,7 +279,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Escape", "Enrique Iglesias", 2002], [2, "Blame", "Sono", 2002], [3, "Wish I Didn't Miss You", "Angie Stone", 2002], [4, "Love Is Gonna Save the Day", "Georgie Porgie", 2002], [5, "Love at First Sight", "Kylie Minogue", 2002], [6, "The Need To Be Naked", "Amber", 2002], [7, "A Different Kind Of Love Song", "Cher", 2002], [8, "Fire", "Dolce", 2002], [9, "Two Months Off", "Underworld", 2002], [10, "It's Love (Trippin')", "Goldtrix & Andrea Brown", 2002]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Enrique Iglesias", "Escape"], ["fc-2", "Sono", "Blame"], ["fc-3", "Angie Stone", "Wish I Didn't Miss You"], ["fc-4", "Georgie Porgie", "Love Is Gonna Save the Day"], ["fc-5", "Kylie Minogue", "Love at First Sight"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Keep Control — Sono</span><span class="s3-c">2001</span></li><li><span class="s3-n">One More Time — Daft Punk</span><span class="s3-c">2001</span></li><li><span class="s3-n">All for You — Janet Jackson</span><span class="s3-c">2001</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">One More Time — Daft Punk</span><span class="s3-c">8 listas</span></li><li><span class="s3-n">Lady (Hear Me Tonight) — Modjo</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Keep Control — Sono</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Keep Control">
+    <div class="feat-info">
+      <div class="feat-title">Keep Control</div>
+      <div class="feat-artist">Sono</div>
+      <div class="feat-meta"><span class="feat-pill">2001</span></div>
+      <p class="feat-rev">Los alemanes Sono, de Hamburgo, fueron número uno cuatro semanas en las discotecas de Estados Unidos. También fue la canción del año en esa lista.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="One More Time">
+    <div class="feat-info">
+      <div class="feat-title">One More Time</div>
+      <div class="feat-artist">Daft Punk</div>
+      <div class="feat-meta"><span class="feat-pill">2001</span></div>
+      <p class="feat-rev">Daft Punk con la voz de Romanthony pasada por Auto-Tune. Los lectores de Mixmag la eligieron el mejor disco de baile de todos los tiempos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="All for You">
+    <div class="feat-info">
+      <div class="feat-title">All for You</div>
+      <div class="feat-artist">Janet Jackson</div>
+      <div class="feat-meta"><span class="feat-pill">2001</span></div>
+      <p class="feat-rev">Janet Jackson sobre «The Glow of Love», de Change, un clásico de las pistas de 1980. También fue número uno del Hot 100, siete semanas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Are You Satisfied">
+    <div class="feat-info">
+      <div class="feat-title">Are You Satisfied</div>
+      <div class="feat-artist">Deborah Cooper &amp; Victor Calderone</div>
+      <div class="feat-meta"><span class="feat-pill">2001</span></div>
+      <p class="feat-rev">Victor Calderone, el DJ de Brooklyn que remezclaba a Madonna, con la voz de Deborah Cooper. Dos semanas en el número uno.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="The Underground">
+    <div class="feat-info">
+      <div class="feat-title">The Underground</div>
+      <div class="feat-artist">Celeda</div>
+      <div class="feat-meta"><span class="feat-pill">2001</span></div>
+      <p class="feat-rev">Celeda es drag y cantante, de Chicago. La canción la produjo Peter Rauhofer y llegó al número uno en 2001.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Keep Control", "Sono", 2001], [2, "One More Time", "Daft Punk", 2001], [3, "All for You", "Janet Jackson", 2001], [4, "Are You Satisfied", "Deborah Cooper & Victor Calderone", 2001], [5, "The Underground", "Celeda", 2001], [6, "Stand Still", "Aubrey", 2001], [7, "Don't Tell Me", "Madonna", 2001], [8, "Lady (Hear Me Tonight)", "Modjo", 2001], [9, "Little L", "Jamiroquai", 2001], [10, "Crystal", "New Order", 2001]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Sono", "Keep Control"], ["fc-2", "Daft Punk", "One More Time"], ["fc-3", "Janet Jackson", "All for You"], ["fc-4", "Deborah Cooper & Victor Calderone", "Are You Satisfied"], ["fc-5", "Celeda", "The Underground"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

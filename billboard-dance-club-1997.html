@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Toni Braxton</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Free — Ultra Naté</span><span class="s3-c">3 listas</span></li><li><span class="s3-n">Insomnia — Faithless</span><span class="s3-c">3 listas</span></li><li><span class="s3-n">Unbreak My Heart — Toni Braxton</span><span class="s3-c">2 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Unbreak My Heart">
+    <div class="feat-info">
+      <div class="feat-title">Unbreak My Heart</div>
+      <div class="feat-artist">Toni Braxton</div>
+      <div class="feat-meta"><span class="feat-pill">1997</span></div>
+      <p class="feat-rev">La balada de Diane Warren que en las discotecas se volvió otra cosa: también allí fue número uno. Toni Braxton ganó con ella un Grammy.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="No One Can Love You More Than Me">
+    <div class="feat-info">
+      <div class="feat-title">No One Can Love You More Than Me</div>
+      <div class="feat-artist">Hannah Jones</div>
+      <div class="feat-meta"><span class="feat-pill">1997</span></div>
+      <p class="feat-rev">El primero de los dos números uno de la inglesa Hannah Jones en las discotecas de Estados Unidos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Never Miss the Water">
+    <div class="feat-info">
+      <div class="feat-title">Never Miss the Water</div>
+      <div class="feat-artist">Chaka Khan &amp; Me&#x27;Shell NdegéOcello</div>
+      <div class="feat-meta"><span class="feat-pill">1997</span></div>
+      <p class="feat-rev">Chaka Khan con Meshell Ndegeocello. Fue su sexto número uno en la lista de baile, y tuvo que esperar diez años para el siguiente.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Free">
+    <div class="feat-info">
+      <div class="feat-title">Free</div>
+      <div class="feat-artist">Ultra Naté</div>
+      <div class="feat-meta"><span class="feat-pill">1997</span></div>
+      <p class="feat-rev">Ultra Naté la escribió con el dúo Mood II Swing y le salió un himno de libertad que sigue llenando pistas. Fue número uno en Italia.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Insomnia">
+    <div class="feat-info">
+      <div class="feat-title">Insomnia</div>
+      <div class="feat-artist">Faithless</div>
+      <div class="feat-meta"><span class="feat-pill">1997</span></div>
+      <p class="feat-rev">Faithless la sacó en 1995 y triunfó de verdad un año después, al relanzarla. Los lectores de Mixmag la votaron entre los cinco mejores discos de baile de la historia.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Unbreak My Heart", "Toni Braxton", 1997], [2, "No One Can Love You More Than Me", "Hannah Jones", 1997], [3, "Never Miss the Water", "Chaka Khan & Me'Shell NdegéOcello", 1997], [4, "Free", "Ultra Naté", 1997], [5, "Insomnia", "Faithless", 1997], [6, "Din Da Da", "Kevin Aviance", 1997], [7, "Blue Skies", "BT", 1997], [8, "Discothèque", "U2", 1997], [9, "The Boss", "The Braxtons", 1997], [10, "I Don't Want To", "Toni Braxton", 1997]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Toni Braxton", "Unbreak My Heart"], ["fc-2", "Hannah Jones", "No One Can Love You More Than Me"], ["fc-3", "Chaka Khan & Me'Shell NdegéOcello", "Never Miss the Water"], ["fc-4", "Ultra Naté", "Free"], ["fc-5", "Faithless", "Insomnia"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

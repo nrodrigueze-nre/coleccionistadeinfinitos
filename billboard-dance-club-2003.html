@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Justin Timberlake</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Cry Me a River — Justin Timberlake</span><span class="s3-c">3 listas</span></li><li><span class="s3-n">Rock Your Body — Justin Timberlake</span><span class="s3-c">2 listas</span></li><li><span class="s3-n">Dark Beat — Oscar G. &amp; Ralph Falcon</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Into the Sun (Riva Mix)">
+    <div class="feat-info">
+      <div class="feat-title">Into the Sun (Riva Mix)</div>
+      <div class="feat-artist">Weekend Players</div>
+      <div class="feat-meta"><span class="feat-pill">2003</span></div>
+      <p class="feat-rev">Weekend Players era el otro proyecto de Andy Cato, de Groove Armada, con la cantante Rachel Foster. Fue número uno en las discotecas de Estados Unidos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Get It Together">
+    <div class="feat-info">
+      <div class="feat-title">Get It Together</div>
+      <div class="feat-artist">Seal</div>
+      <div class="feat-meta"><span class="feat-pill">2003</span></div>
+      <p class="feat-rev">Seal volvió con ella después de descartar un disco entero. Abrió «Seal IV» y llegó al número uno de las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Some Lovin (Peter Rauhofer Radio Mix)">
+    <div class="feat-info">
+      <div class="feat-title">Some Lovin (Peter Rauhofer Radio Mix)</div>
+      <div class="feat-artist">Murk &amp; Kristine W</div>
+      <div class="feat-meta"><span class="feat-pill">2003</span></div>
+      <p class="feat-rev">El dúo de Miami Murk con Kristine W. Ganó el premio a mejor canción house de 2004 y sonó en «Queer as Folk».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Dark Beat">
+    <div class="feat-info">
+      <div class="feat-title">Dark Beat</div>
+      <div class="feat-artist">Oscar G. &amp; Ralph Falcon</div>
+      <div class="feat-meta"><span class="feat-pill">2003</span></div>
+      <p class="feat-rev">Otra vez los de Murk, aquí con sus nombres propios: Oscar G y Ralph Falcon. Tambores, oscuridad y número uno.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Head">
+    <div class="feat-info">
+      <div class="feat-title">Head</div>
+      <div class="feat-artist">Thunderpuss &amp; Barnes</div>
+      <div class="feat-meta"><span class="feat-pill">2003</span></div>
+      <p class="feat-rev">La última gran canción de Thunderpuss, que se separó ese mismo año. Fue la primera en llegar al número uno de una lista de Billboard sin tener disquera.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Into the Sun (Riva Mix)", "Weekend Players", 2003], [2, "Get It Together", "Seal", 2003], [3, "Some Lovin (Peter Rauhofer Radio Mix)", "Murk & Kristine W", 2003], [4, "Dark Beat", "Oscar G. & Ralph Falcon", 2003], [5, "Head", "Thunderpuss & Barnes", 2003], [6, "The Wreckoning", "Boomkat", 2003], [7, "Send Your Love", "Sting", 2003], [8, "Rock Your Body", "Justin Timberlake", 2003], [9, "Surrender", "Laura Pausini", 2003], [10, "Cry Me a River", "Justin Timberlake", 2003]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Weekend Players", "Into the Sun (Riva Mix)"], ["fc-2", "Seal", "Get It Together"], ["fc-3", "Murk & Kristine W", "Some Lovin (Peter Rauhofer Radio Mix)"], ["fc-4", "Oscar G. & Ralph Falcon", "Dark Beat"], ["fc-5", "Thunderpuss & Barnes", "Head"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

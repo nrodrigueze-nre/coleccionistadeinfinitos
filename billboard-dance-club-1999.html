@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Cher</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Believe — Cher</span><span class="s3-c">6 listas</span></li><li><span class="s3-n">U Don&#x27;t Know Me — Armand van Helden</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Sexual — Amber</span><span class="s3-c">3 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Believe">
+    <div class="feat-info">
+      <div class="feat-title">Believe</div>
+      <div class="feat-artist">Cher</div>
+      <div class="feat-meta"><span class="feat-pill">1999</span></div>
+      <p class="feat-rev">Cher y la canción que popularizó el Auto-Tune como efecto. Ganó el Grammy a mejor grabación de baile, el único de su carrera.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Big Love">
+    <div class="feat-info">
+      <div class="feat-title">Big Love</div>
+      <div class="feat-artist">Pete Heller</div>
+      <div class="feat-meta"><span class="feat-pill">1999</span></div>
+      <p class="feat-rev">El inglés Pete Heller pasó tres semanas en el número uno de las discotecas. Billboard la puso en lo más alto de la música de baile de 1999.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="My Love Is Your Love">
+    <div class="feat-info">
+      <div class="feat-title">My Love Is Your Love</div>
+      <div class="feat-artist">Whitney Houston</div>
+      <div class="feat-meta"><span class="feat-pill">1999</span></div>
+      <p class="feat-rev">Wyclef Jean y Jerry Duplessis hicieron el ritmo en el bus de la gira. Whitney Houston la convirtió en una de sus canciones más queridas, y fue cuarta en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="All or Nothing">
+    <div class="feat-info">
+      <div class="feat-title">All or Nothing</div>
+      <div class="feat-artist">Cher</div>
+      <div class="feat-meta"><span class="feat-pill">1999</span></div>
+      <p class="feat-rev">Otra del disco «Believe», con Mark Taylor, el productor de la canción que le dio título. Cher volvió al número uno de las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="I Will Go With You (Con Te Partiró)">
+    <div class="feat-info">
+      <div class="feat-title">I Will Go With You (Con Te Partiró)</div>
+      <div class="feat-artist">Donna Summer</div>
+      <div class="feat-meta"><span class="feat-pill">1999</span></div>
+      <p class="feat-rev">Es «Con te partirò», la canción que hizo famosa Andrea Bocelli, en versión de baile. Donna Summer fue número uno y tuvo nominación al Grammy.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Believe", "Cher", 1999], [2, "Big Love", "Pete Heller", 1999], [3, "My Love Is Your Love", "Whitney Houston", 1999], [4, "All or Nothing", "Cher", 1999], [5, "I Will Go With You (Con Te Partiró)", "Donna Summer", 1999], [6, "Sexual", "Amber", 1999], [7, "Situation", "Yazoo", 1999], [8, "I'm Beautiful", "Bette Midler", 1999], [9, "Nothing Really Matters", "Madonna", 1999], [10, "U Don't Know Me", "Armand van Helden", 1999]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Cher", "Believe"], ["fc-2", "Pete Heller", "Big Love"], ["fc-3", "Whitney Houston", "My Love Is Your Love"], ["fc-4", "Cher", "All or Nothing"], ["fc-5", "Donna Summer", "I Will Go With You (Con Te Partiró)"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";
