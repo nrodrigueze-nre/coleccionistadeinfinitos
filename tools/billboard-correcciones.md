@@ -1,0 +1,14 @@
+# Correcciones por decirle a Nelson al terminar todos los años (no tocar los datos hasta que él diga)
+- 1940: viene en orden alfabético por artista, no por puesto.
+- 1948: «You Can't Be True Dear» (Ken Griffin) está en los puestos 6 y 19.
+- 1964 #3: el título es «Oh, Pretty Woman».
+- 1966 #1: el título es «Ballad of the Green Berets» (en plural).
+- 1966 #2: en 1966 el grupo era The Supremes; «Diana Ross & The Supremes» es de 1967 en adelante.
+- 1966 #4 y 1967 #9: entonces eran The Young Rascals.
+- 1966 #7 y 1967 #4: el grupo es The Association, no «The Associations».
+- 1967 #7: es de Nancy y Frank Sinatra; falta Frank.
+- 1968 #9: es de Eric Burdon & The Animals.
+- 1971 #6: «Cheroke» → «Cherokee».
+- 1971 #7: es de Donny Osmond solo, sin Marie.
+- 1972 #4: el título es «Without You».
+- 1996: «Macarena» está en los puestos 1 (Bayside Boys Mix) y 98; puede ser correcto, son versiones distintas.
