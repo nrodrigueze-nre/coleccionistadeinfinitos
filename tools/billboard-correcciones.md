@@ -14,3 +14,10 @@
 - 1996: «Macarena» está en los puestos 1 (Bayside Boys Mix) y 98; puede ser correcto, son versiones distintas.
 - 1971 #10: el sencillo salió a nombre de Dawn; «Tony Orlando & Dawn» es posterior (opcional).
 - 1973 #1: el título completo es «Tie a Yellow Ribbon Round the Ole Oak Tree» (opcional).
+- 1976 #2: falta Kiki Dee; es de Elton John & Kiki Dee.
+- 1976 #7: es de The Miracles, sin Smokey Robinson (ya había dejado el grupo).
+- 1977 #1: «Tonights» → «Tonight's the Night».
+- 1980 #7: la versión que fue número 1 en Estados Unidos salió a nombre de Paul McCartney & Wings (opcional).
+- 1982 #7 y #8: entonces firmaba como John Cougar (opcional).
+- 1983 #3: el título completo es «Flashdance... What a Feeling».
+- 1983 #10: «Are Made of These» → «Are Made of This».
