@@ -62,3 +62,9 @@
 - 2011: el orden del año no coincide con el conteo oficial de Billboard. El oficial empieza: 1 Rolling in the Deep, 2 Party Rock Anthem, 3 Firework, 4 E.T., 5 Give Me Everything, 6 Grenade, 7 F**k You, 8 Super Bass, 9 Moves Like Jagger, 10 Just Can't Get Enough, 11 On the Floor, 12 S&M. Hay que revisar el año completo.
 - 2012 #7: el título oficial es «Stronger (What Doesn't Kill You)».
 - 2013 #7: con Nate Ruess (opcional).
+- 2016 #4: con Drake (opcional). 2016 #8: con Daya (opcional). 2016 #10: con Halsey; en 2017 sí la tienes.
+- 2017 #10: con Quavo (opcional).
+- 2019 #1: con Billy Ray Cyrus (opcional). 2019 #2: falta Swae Lee.
+- 2019 #3: Louis Bell es el productor; la artista es solo Halsey. 2019 #6: Steve Mac es coautor; los artistas son Marshmello y Bastille.
+- 2023 #5: con The Weeknd y 21 Savage (opcional). 2023 #6: con Selena Gomez (opcional). 2023 #7: con Ariana Grande (opcional). 2023 #10: falta Bebe Rexha.
+- 2025 #8: falta Morgan Wallen; en 2024 sí lo tienes.
