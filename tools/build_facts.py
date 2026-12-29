@@ -2,6 +2,7 @@
 """Fun facts de la página de inicio y del widget.
  · tools/fun-facts.txt: datos escritos a mano, uno por línea: «top-1968 1|texto» (conteo de Billboard, puesto, dato).
    Solo datos ya verificados; el título y el artista salen de billboard-datos.json.
+ · tools/fun-facts-listas.txt: datos sacados de las reseñas de las demás listas: «página.html|Título|Artista|texto» (96 letras o menos).
  · Los de la colección se calculan aquí con las listas de hoy.
 Escribe fun-facts.js (página) y FACTS() lo usa build_widget.py. Correr con tools/todo.sh."""
 import json, re, os, sys, hashlib, collections
@@ -17,6 +18,10 @@ def FACTS():
         m = re.fullmatch(r'(top|dance)-(\d{4}) (\d+)\|(.+)', l.strip()); assert m, f'fun-facts.txt línea {i}: {l}'
         r = next(x for x in d[m[1] + '-' + m[2]] if x[0] == int(m[3]))
         out.append([m[4], re.sub(r' \((?:Remix|Bayside Boys Mix)\)$', '', r[1]), r[2], f"billboard-{'dance-club' if m[1] == 'dance' else 'top'}-{m[2]}.html"])
+    for i, l in enumerate(open(os.path.join(T, 'fun-facts-listas.txt'), encoding='utf-8'), 1):
+        if not l.strip(): continue
+        f, t, a, x = l.strip().split('|'); assert os.path.exists(os.path.join(B.ROOT, f)) and len(x) <= 96, f'fun-facts-listas.txt línea {i} ({len(x)} letras): {l}'
+        out.append([x, t, a, f])
     idx = open(os.path.join(B.ROOT, 'index.html'), encoding='utf-8').read()
     top = {v: json.loads(re.search(r'var %s=(\[.*?\]);' % v, idx).group(1))[0] for v in ('topArtists', 'topAlbums', 'topSongs')}
     n = lambda r: re.search(r'(\d+) listas', r['sub']).group(1)
