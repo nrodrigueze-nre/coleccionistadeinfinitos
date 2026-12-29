@@ -30,3 +30,23 @@
 - 1994 #5: el título completo es «Stay (I Missed You)», de Lisa Loeb & Nine Stories (opcional).
 - 1994 #8: «Bump and Grind» → «Bump n' Grind».
 - 1995 #1: «Gangstas Paradise» → «Gangsta's Paradise».
+- 1996 #2: falta Boyz II Men (Mariah Carey & Boyz II Men).
+- 1996 #7: «Crossroads» → «Tha Crossroads».
+- 1997 #1 y 1998 #8: el título es «Candle in the Wind 1997» / «Something About the Way You Look Tonight»; además está escrito distinto en los dos años.
+- 1997 #3: con Faith Evans y 112 (opcional).
+- 1997 #4: «Unbreak My Heart» → «Un-Break My Heart».
+- 1997 #7: el título completo es «Don't Let Go (Love)».
+- 1998 #2: falta Monica (Brandy & Monica).
+- 1998 #9: «Nice and Slow» → «Nice & Slow».
+- 1999 #9: «Nobodys Suppose to Be Here» → «Nobody's Supposed to Be Here».
+- 2000 #2: falta Rob Thomas (Santana con Rob Thomas).
+- 2000 #3: «Maria, Maria» → «Maria Maria», con The Product G&B.
+- 2001 #5: con Ja Rule (opcional). 2001 #7: con Gwen Stefani (opcional).
+- 2002 #4: con Kelly Rowland (opcional). 2002 #8: «What's Luv» → «What's Luv?», con Ashanti.
+- 2003 #2: «Ignition» → «Ignition (Remix)».
+- 2003 #4: con Jay-Z (opcional).
+- 2003 #5: «When Im Gone» → «When I'm Gone».
+- 2003 #9: falta Sheryl Crow (Kid Rock & Sheryl Crow).
+- 2004 #1: «Yeah» → «Yeah!», con Lil Jon y Ludacris.
+- 2004 #10: está al revés: la canción es «Lean Back» y el artista es Terror Squad.
+- 2005 #5: con Missy Elliott (opcional). 2005 #6: con Jamie Foxx (opcional).
