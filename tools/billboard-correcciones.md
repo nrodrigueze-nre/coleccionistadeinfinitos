@@ -27,5 +27,3 @@
 - 2023 #5: con The Weeknd y 21 Savage (opcional). 2023 #6: con Selena Gomez (opcional). 2023 #7: con Ariana Grande (opcional). 2023 #10: falta Bebe Rexha.
 - Dance 2012 #3: la versión de baile es «Spectrum (Say My Name)» (opcional).
 - Dance Club: cotejado el 2026-12-29 con el artículo oficial de Billboard «Top 10 Dance Club Songs Year-by-Year, 1976-2015» (billboard.com, chart-beat 7595924). 1980 #2 y 1985 #1 están bien.
-- Dance 1988 #8: la oficial es «I'm Beggin' You» (Billboard la firma por error a Jody Watley; es de Supertramp). La página tiene «Looking for a New Love», que es del 1987 #9.
-- Dance 1988 #10: «Dserve» → «Deserve».
