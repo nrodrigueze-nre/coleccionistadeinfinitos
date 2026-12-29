@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Les Paul &amp; Mary Ford</span><span class="s3-c">3</span></li><li><span class="s3-n">Patti Page</span><span class="s3-c">3</span></li><li><span class="s3-n">Tony Bennett</span><span class="s3-c">2</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Too Young">
+    <div class="feat-info">
+      <div class="feat-title">Too Young</div>
+      <div class="feat-artist">Nat King Cole</div>
+      <div class="feat-meta"><span class="feat-pill">1951</span></div>
+      <p class="feat-rev">De Sidney Lippman y Sylvia Dee. La versión de Nat King Cole llegó al número 1 en 1951, y su éxito ayudó a que las disqueras empezaran a pensar en canciones para adolescentes.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Because of You">
+    <div class="feat-info">
+      <div class="feat-title">Because of You</div>
+      <div class="feat-artist">Tony Bennett</div>
+      <div class="feat-meta"><span class="feat-pill">1951</span></div>
+      <p class="feat-rev">Arthur Hammerstein y Dudley Wilkinson la escribieron en 1940, y en su primera versión pasó casi inadvertida. Volvió en 1951 con la película «I Was an American Spy» y con la voz de Tony Bennett.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="How High the Moon">
+    <div class="feat-info">
+      <div class="feat-title">How High the Moon</div>
+      <div class="feat-artist">Les Paul &amp; Mary Ford</div>
+      <div class="feat-meta"><span class="feat-pill">1951</span></div>
+      <p class="feat-rev">Nació en Broadway en 1940, en la revista «Two for the Show», y se volvió un estándar del jazz. Les Paul y Mary Ford la llevaron al número 1 en 1951. Benny Goodman ya la tenía en el conteo de 1940.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Come On-A My House">
+    <div class="feat-info">
+      <div class="feat-title">Come On-A My House</div>
+      <div class="feat-artist">Rosemary Clooney</div>
+      <div class="feat-meta"><span class="feat-pill">1951</span></div>
+      <p class="feat-rev">Ross Bagdasarian y su primo, el novelista William Saroyan, la escribieron en un viaje en carro por Nuevo México, sobre una melodía armenia. Años después, Bagdasarian creó a Alvin y las ardillas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Be My Love">
+    <div class="feat-info">
+      <div class="feat-title">Be My Love</div>
+      <div class="feat-artist">Mario Lanza</div>
+      <div class="feat-meta"><span class="feat-pill">1951</span></div>
+      <p class="feat-rev">La escribieron para Mario Lanza, que la canta en la película «The Toast of New Orleans». Fue nominada al Óscar y perdió con «Mona Lisa». Vendió más de dos millones de copias y fue su primer disco de oro.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Too Young", "Nat King Cole", 1951], [2, "Because of You", "Tony Bennett", 1951], [3, "How High the Moon", "Les Paul & Mary Ford", 1951], [4, "Come On-A My House", "Rosemary Clooney", 1951], [5, "Be My Love", "Mario Lanza", 1951], [6, "On Top of Old Smokey", "The Weavers", 1951], [7, "Cold Cold Heart", "Tony Bennett", 1951], [8, "If", "Perry Como", 1951], [9, "Loveliest Night of the Year", "Mario Lanza", 1951], [10, "Tennessee Waltz", "Patti Page", 1951], [11, "Jezebel", "Frankie Laine", 1951], [12, "I Get Ideas", "Tony Martin", 1951], [13, "Mockingbird Hill", "Les Paul & Mary Ford", 1951], [14, "Mockingbird Hill", "Patti Page", 1951], [15, "My Heart Cries for You", "Guy Mitchell & Mitch Miller & His Orchestra", 1951], [16, "(It's No) Sin", "Eddy Howard", 1951], [17, "Sound Off", "Vaughn Monroe", 1951], [18, "Sweet Violets", "Dinah Shore", 1951], [19, "The World Is Waiting for the Sunrise", "Les Paul & Mary Ford", 1951], [20, "My Truly, Truly Fair", "Guy Mitchell & Mitch Miller & His Orchestra", 1951], [21, "(It's No) Sin", "The Four Aces", 1951], [22, "Aba Daba Honeymoon", "Debbie Reynolds & Carleton Carpenter", 1951], [23, "Rose, Rose I Love You", "Frankie Laine", 1951], [24, "Down Yonder", "Del Wood", 1951], [25, "I Apologize", "Billy Eckstine", 1951], [26, "Would I Love You", "Patti Page", 1951], [27, "You're Just in Love", "Perry Como", 1951], [28, "Undecided", "The Ames Brothers", 1951], [29, "The Thing", "Phil Harris", 1951], [30, "Because of You", "Les Baxter", 1951]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Nat King Cole", "Too Young"], ["fc-2", "Tony Bennett", "Because of You"], ["fc-3", "Les Paul & Mary Ford", "How High the Moon"], ["fc-4", "Rosemary Clooney", "Come On-A My House"], ["fc-5", "Mario Lanza", "Be My Love"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

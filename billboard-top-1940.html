@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Glenn Miller</span><span class="s3-c">6</span></li><li><span class="s3-n">Bing Crosby</span><span class="s3-c">4</span></li><li><span class="s3-n">The Andrews Sisters</span><span class="s3-c">2</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="All Too Soon">
+    <div class="feat-info">
+      <div class="feat-title">All Too Soon</div>
+      <div class="feat-artist">Duke Ellington</div>
+      <div class="feat-meta"><span class="feat-pill">1940</span></div>
+      <p class="feat-rev">Duke Ellington compuso esta balada en 1940 y la grabó en julio de ese año, con Ben Webster en el saxo tenor. La letra es de Carl Sigman, y desde entonces la han cantado, entre otras, Mildred Bailey y Sarah Vaughan.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Say &quot;Si Si&quot; (Para Vigo Me Voy)">
+    <div class="feat-info">
+      <div class="feat-title">Say &quot;Si Si&quot; (Para Vigo Me Voy)</div>
+      <div class="feat-artist">The Andrews Sisters</div>
+      <div class="feat-meta"><span class="feat-pill">1940</span></div>
+      <p class="feat-rev">Una conga cubana que se volvió éxito en inglés: «Para Vigo me voy» es de Ernesto Lecuona, de 1935. Las Andrews Sisters la grabaron en febrero de 1940, con letra en inglés de Al Stillman, y llegó al puesto 4 de Billboard.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="The Woodpecker Song">
+    <div class="feat-info">
+      <div class="feat-title">The Woodpecker Song</div>
+      <div class="feat-artist">The Andrews Sisters</div>
+      <div class="feat-meta"><span class="feat-pill">1940</span></div>
+      <p class="feat-rev">Viene de Italia: es «Reginella campagnola», de 1939, con letra nueva en inglés de Harold Adamson. En 1940 fue éxito por partida triple, con las Andrews Sisters, Glenn Miller y Kate Smith. La versión de Miller también está en este conteo.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="All The Things You Are">
+    <div class="feat-info">
+      <div class="feat-title">All The Things You Are</div>
+      <div class="feat-artist">Artie Shaw</div>
+      <div class="feat-meta"><span class="feat-pill">1940</span></div>
+      <p class="feat-rev">Jerome Kern y Oscar Hammerstein II la escribieron para el musical «Very Warm for May», de 1939. La orquesta de Artie Shaw estuvo entre las primeras en hacerla popular, y hoy es un estándar del jazz.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Darn That Dream">
+    <div class="feat-info">
+      <div class="feat-title">Darn That Dream</div>
+      <div class="feat-artist">Benny Goodman</div>
+      <div class="feat-meta"><span class="feat-pill">1940</span></div>
+      <p class="feat-rev">Nació en «Swingin' the Dream», un musical que llevó «Sueño de una noche de verano» a Nueva Orleans y cerró a las 13 funciones. La canción sí sobrevivió: Benny Goodman la llevó al número 1 en 1940, con la voz de Mildred Bailey.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "All Too Soon", "Duke Ellington", 1940], [2, "Say \"Si Si\" (Para Vigo Me Voy)", "The Andrews Sisters", 1940], [3, "The Woodpecker Song", "The Andrews Sisters", 1940], [4, "All The Things You Are", "Artie Shaw", 1940], [5, "Darn That Dream", "Benny Goodman", 1940], [6, "How High The Moon", "Benny Goodman", 1940], [7, "Yodelin' Jive", "Bing Crosby", 1940], [8, "I'm Too Romantic", "Bing Crosby", 1940], [9, "The Singing Hills", "Bing Crosby", 1940], [10, "Btw 18th & 19th On Chestnut St", "Bing Crosby", 1940], [11, "With Wind & Rain In Your Hair", "Bob Crosby", 1940], [12, "Where Was I?", "Charlie Barnet", 1940], [13, "When You Wish Upon a Star", "Cliff Edwards", 1940], [14, "On The Isle Of May", "Connee Boswell", 1940], [15, "Cecelia", "Dick Jurgens", 1940], [16, "In An Old Dutch Garden", "Dick Jurgens", 1940], [17, "Down The Road A-piece", "Will Bradley", 1940], [18, "Boogie Woogie On StLouis Blues", "Earl Hines and His Orchestra", 1940], [19, "Tuxedo Junction", "Erskine Hawkins and His Orchestra", 1940], [20, "No Name Jive (Parts 1 & 2)", "Glen Gray", 1940], [21, "Careless", "Glenn Miller", 1940], [22, "Say It", "Glenn Miller", 1940], [23, "The Woodpecker Song", "Glenn Miller", 1940], [24, "Tuxedo Junction", "Glenn Miller", 1940], [25, "When You Wish Upon a Star", "Glenn Miller", 1940], [26, "In the Mood", "Glenn Miller", 1940], [27, "I'm Alabama Bound", "Louis Jordan and His Tympany Five", 1940], [28, "Contrasts", "Jimmy Dorsey", 1940], [29, "Just A Little Bit South Of North Carolina", "Freddy Martin", 1940], [30, "Friendship", "Kay Kyser", 1940]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Duke Ellington", "All Too Soon"], ["fc-2", "The Andrews Sisters", "Say \"Si Si\" (Para Vigo Me Voy)"], ["fc-3", "The Andrews Sisters", "The Woodpecker Song"], ["fc-4", "Artie Shaw", "All The Things You Are"], ["fc-5", "Benny Goodman", "Darn That Dream"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

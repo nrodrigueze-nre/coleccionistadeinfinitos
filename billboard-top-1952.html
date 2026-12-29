@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Johnnie Ray</span><span class="s3-c">4</span></li><li><span class="s3-n">Eddie Fisher &amp; Hugo Winterhalter</span><span class="s3-c">3</span></li><li><span class="s3-n">Jo Stafford</span><span class="s3-c">2</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Blue Tango">
+    <div class="feat-info">
+      <div class="feat-title">Blue Tango</div>
+      <div class="feat-artist">Leroy Anderson</div>
+      <div class="feat-meta"><span class="feat-pill">1952</span></div>
+      <p class="feat-rev">Leroy Anderson la compuso para orquesta en 1951, sin letra. Mitchell Parish se la puso después, pero el éxito fue la versión instrumental.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Wheel of Fortune">
+    <div class="feat-info">
+      <div class="feat-title">Wheel of Fortune</div>
+      <div class="feat-artist">Kay Starr</div>
+      <div class="feat-meta"><span class="feat-pill">1952</span></div>
+      <p class="feat-rev">Bennie Benjamin y George David Weiss la publicaron en 1951, y hubo varias versiones en las listas. Ganó la de Kay Starr, con diez semanas en el número 1 desde marzo de 1952. Está en el Salón de la Fama del Grammy.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Cry">
+    <div class="feat-info">
+      <div class="feat-title">Cry</div>
+      <div class="feat-artist">Johnnie Ray</div>
+      <div class="feat-meta"><span class="feat-pill">1952</span></div>
+      <p class="feat-rev">Johnnie Ray la grabó en Nueva York con The Four Lads el 16 de octubre de 1951. La canción es de Churchill Kohlman, y Ronnie Dove volvió a hacerla éxito en 1966.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="You Belong to Me">
+    <div class="feat-info">
+      <div class="feat-title">You Belong to Me</div>
+      <div class="feat-artist">Jo Stafford</div>
+      <div class="feat-meta"><span class="feat-pill">1952</span></div>
+      <p class="feat-rev">Una balada con pirámides del Nilo en el primer verso. La versión de Jo Stafford fue la más popular y llegó al número 1 en Estados Unidos y en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Auf Wiederseh&#x27;n Sweetheart">
+    <div class="feat-info">
+      <div class="feat-title">Auf Wiederseh&#x27;n Sweetheart</div>
+      <div class="feat-artist">Vera Lynn</div>
+      <div class="feat-meta"><span class="feat-pill">1952</span></div>
+      <p class="feat-rev">El alemán Eberhard Storch la escribió para su esposa, Maria, mientras estaba en el hospital. Rudi Schuricke la grabó en alemán en 1950, y Vera Lynn la hizo famosa en inglés.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Blue Tango", "Leroy Anderson", 1952], [2, "Wheel of Fortune", "Kay Starr", 1952], [3, "Cry", "Johnnie Ray", 1952], [4, "You Belong to Me", "Jo Stafford", 1952], [5, "Auf Wiederseh'n Sweetheart", "Vera Lynn", 1952], [6, "I Went to Your Wedding", "Patti Page", 1952], [7, "Half As Much", "Rosemary Clooney", 1952], [8, "Wish You Were Here", "Eddie Fisher", 1952], [9, "Here in My Heart", "Al Martino", 1952], [10, "Delicado", "Percy Faith", 1952], [11, "Kiss of Fire", "Georgia Gibbs", 1952], [12, "Any Time", "Eddie Fisher & Hugo Winterhalter", 1952], [13, "Tell Me Why", "The Four Aces", 1952], [14, "Blacksmith Blues", "Ella Mae Morse", 1952], [15, "Jambalaya", "Jo Stafford", 1952], [16, "Botch-A-Me", "Rosemary Clooney", 1952], [17, "A Guy Is a Guy", "Doris Day", 1952], [18, "The Little White Cloud That Cried", "Johnnie Ray", 1952], [19, "High Noon", "Frankie Laine", 1952], [20, "I'm Yours", "Eddie Fisher & Hugo Winterhalter", 1952], [21, "Glow Worm", "The Mills Brothers", 1952], [22, "It's in the Book", "Johnny Standley", 1952], [23, "Slow Poke", "Pee Wee King", 1952], [24, "Walkin' My Baby Back Home", "Johnnie Ray", 1952], [25, "Meet Mister Callaghan", "Les Paul", 1952], [26, "I'm Yours", "Don Cornell", 1952], [27, "I'll Walk Alone", "Don Cornell", 1952], [28, "Tell Me Why", "Eddie Fisher & Hugo Winterhalter", 1952], [29, "Trying", "The Hilltoppers", 1952], [30, "Please, Mr. Sun", "Johnnie Ray", 1952]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Leroy Anderson", "Blue Tango"], ["fc-2", "Kay Starr", "Wheel of Fortune"], ["fc-3", "Johnnie Ray", "Cry"], ["fc-4", "Jo Stafford", "You Belong to Me"], ["fc-5", "Vera Lynn", "Auf Wiederseh'n Sweetheart"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

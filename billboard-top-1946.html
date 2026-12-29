@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Perry Como</span><span class="s3-c">3</span></li><li><span class="s3-n">Bing Crosby</span><span class="s3-c">3</span></li><li><span class="s3-n">Dinah Shore</span><span class="s3-c">3</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Prisoner of Love">
+    <div class="feat-info">
+      <div class="feat-title">Prisoner of Love</div>
+      <div class="feat-artist">Perry Como</div>
+      <div class="feat-meta"><span class="feat-pill">1946</span></div>
+      <p class="feat-rev">Russ Columbo la compuso con Clarence Gaskill en 1931, con letra de Leo Robin. Quince años después, Perry Como la llevó al número 1.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="To Each His Own">
+    <div class="feat-info">
+      <div class="feat-title">To Each His Own</div>
+      <div class="feat-artist">Eddy Howard</div>
+      <div class="feat-meta"><span class="feat-pill">1946</span></div>
+      <p class="feat-rev">Es el tema de la película del mismo nombre. El compositor Victor Young rechazó el encargo, y se lo dieron a Jay Livingston y Ray Evans. Ese año también llegó al número 1 la versión de The Ink Spots.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="The Gypsy">
+    <div class="feat-info">
+      <div class="feat-title">The Gypsy</div>
+      <div class="feat-artist">The Ink Spots</div>
+      <div class="feat-meta"><span class="feat-pill">1946</span></div>
+      <p class="feat-rev">La escribió el inglés Billy Reid y la estrenó Dorothy Squires en el Reino Unido. Cuenta la visita a una adivina. The Ink Spots, con Bill Kenny, fueron número 1 en pop y en R&amp;B, y Sam Cooke la grabó en 1958.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Five Minutes More">
+    <div class="feat-info">
+      <div class="feat-title">Five Minutes More</div>
+      <div class="feat-artist">Frank Sinatra</div>
+      <div class="feat-meta"><span class="feat-pill">1946</span></div>
+      <p class="feat-rev">Sammy Cahn y Jule Styne la hicieron para la película «Sweetheart of Sigma Chi». El disco de Frank Sinatra llegó al número 1 en septiembre de 1946 y se quedó cuatro semanas. La volvió a grabar en 1961.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Rumors Are Flying">
+    <div class="feat-info">
+      <div class="feat-title">Rumors Are Flying</div>
+      <div class="feat-artist">Frankie Carle</div>
+      <div class="feat-meta"><span class="feat-pill">1946</span></div>
+      <p class="feat-rev">Una de las canciones de 1946, en la versión del pianista y director Frankie Carle. También la hicieron popular The Andrews Sisters, con la guitarra de Les Paul.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Prisoner of Love", "Perry Como", 1946], [2, "To Each His Own", "Eddy Howard", 1946], [3, "The Gypsy", "The Ink Spots", 1946], [4, "Five Minutes More", "Frank Sinatra", 1946], [5, "Rumors Are Flying", "Frankie Carle", 1946], [6, "Oh! What It Seemed to Be", "Frankie Carle", 1946], [7, "Personality", "Johnny Mercer", 1946], [8, "South America, Take It Away", "Bing Crosby", 1946], [9, "The Gypsy", "Dinah Shore", 1946], [10, "Oh! What It Seemed to Be", "Frank Sinatra", 1946], [11, "Surrender", "Perry Como", 1946], [12, "Doctor, Lawyer, Indian Chief", "Betty Hutton", 1946], [13, "Let It Snow, Let It Snow, Let It Snow", "Vaughn Monroe", 1946], [14, "To Each His Own", "Freddy Martin", 1946], [15, "Ol' Buttermilk Sky", "Kay Kyser", 1946], [16, "To Each His Own", "The Ink Spots", 1946], [17, "Symphony", "Freddy Martin", 1946], [18, "The Old Lamplighter", "Sammy Kaye", 1946], [19, "I Can't Begin to Tell You", "Bing Crosby", 1946], [20, "I'm a Big Girl Now", "Sammy Kaye", 1946], [21, "Symphony", "Bing Crosby", 1946], [22, "Doin' What Comes Natur'lly", "Dinah Shore", 1946], [23, "The Gypsy", "Sammy Kaye", 1946], [24, "Laughing On the Outside (Crying On the Inside)", "Dinah Shore", 1946], [25, "Five Minutes More", "Tex Beneke", 1946], [26, "Laughing On the Outside (Crying On the Inside)", "Andy Russell", 1946], [27, "Hey! Ba-Ba-Re-Bop", "Tex Beneke", 1946], [28, "They Say It's Wonderful", "Perry Como", 1946], [29, "To Each His Own", "Tony Martin", 1946], [30, "You Won't Be Satisfied (Until You Break My Heart)", "Les Brown", 1946]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Perry Como", "Prisoner of Love"], ["fc-2", "Eddy Howard", "To Each His Own"], ["fc-3", "The Ink Spots", "The Gypsy"], ["fc-4", "Frank Sinatra", "Five Minutes More"], ["fc-5", "Frankie Carle", "Rumors Are Flying"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

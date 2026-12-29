@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Peggy Lee</span><span class="s3-c">2</span></li><li><span class="s3-n">Art Mooney</span><span class="s3-c">2</span></li><li><span class="s3-n">Doris Day</span><span class="s3-c">2</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Twelfth Street Rag">
+    <div class="feat-info">
+      <div class="feat-title">Twelfth Street Rag</div>
+      <div class="feat-artist">Pee Wee Hunt &amp; His Orchestra</div>
+      <div class="feat-meta"><span class="feat-pill">1948</span></div>
+      <p class="feat-rev">Un ragtime que Euday L. Bowman publicó en 1914. El trombonista Pee Wee Hunt lo llevó al número 1 en septiembre de 1948 y vendió tres millones de copias.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Mañana">
+    <div class="feat-info">
+      <div class="feat-title">Mañana</div>
+      <div class="feat-artist">Peggy Lee</div>
+      <div class="feat-meta"><span class="feat-pill">1948</span></div>
+      <p class="feat-rev">La escribió la propia Peggy Lee con su esposo, el guitarrista Dave Barbour. Fue su mayor éxito: 21 semanas en la lista, nueve de ellas en el número 1.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Now Is the Hour">
+    <div class="feat-info">
+      <div class="feat-title">Now Is the Hour</div>
+      <div class="feat-artist">Bing Crosby</div>
+      <div class="feat-meta"><span class="feat-pill">1948</span></div>
+      <p class="feat-rev">Muchos la creen una canción tradicional maorí, pero se le atribuye a varios autores, entre ellos Clement Scott, Maewa Kaihau y Dorothy Stewart. Bing Crosby la trajo a este conteo.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="A Tree in the Meadow">
+    <div class="feat-info">
+      <div class="feat-title">A Tree in the Meadow</div>
+      <div class="feat-artist">Margaret Whiting</div>
+      <div class="feat-meta"><span class="feat-pill">1948</span></div>
+      <p class="feat-rev">La escribió el inglés Billy Reid. Margaret Whiting la grabó cantando sobre una pista traída de Europa, sin saber que la estaban grabando, porque había huelga de músicos en Estados Unidos. Llegó al número 1.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="My Happiness">
+    <div class="feat-info">
+      <div class="feat-title">My Happiness</div>
+      <div class="feat-artist">John Steele</div>
+      <div class="feat-meta"><span class="feat-pill">1948</span></div>
+      <p class="feat-rev">La melodía es de Borney Bergantine, de 1933, y la letra de Betty Peterson Blasco. El primer éxito fue el de Jon y Sondra Steele, en mayo de 1948. Ella Fitzgerald la cantó a capela ese mismo año.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Twelfth Street Rag", "Pee Wee Hunt & His Orchestra", 1948], [2, "Mañana", "Peggy Lee", 1948], [3, "Now Is the Hour", "Bing Crosby", 1948], [4, "A Tree in the Meadow", "Margaret Whiting", 1948], [5, "My Happiness", "John Steele", 1948], [6, "You Can't Be True Dear", "Ken Griffin", 1948], [7, "Little White Lies", "Dick Haymes", 1948], [8, "You Call Everybody Darlin'", "Al Trace", 1948], [9, "My Happiness", "The Pied Pipers", 1948], [10, "Im Looking Over a Four Leaf Clover", "Art Mooney", 1948], [11, "It's Magic", "Doris Day", 1948], [12, "Maybe You'll Be There", "Gordon Jenkins", 1948], [13, "Ballerina", "Vaughn Monroe", 1948], [14, "Nature Boy", "The Nat King Cole Trio", 1948], [15, "Woody Woodpecker", "Kay Kyser", 1948], [16, "Love Somebody", "Doris Day", 1948], [17, "Now Is the Hour", "Gracie Fields", 1948], [18, "Beg Your Pardon", "Francis Craig", 1948], [19, "You Can't Be True Dear", "Ken Griffin", 1948], [20, "Toolie Oolie Doolie", "The Andrews Sisters", 1948], [21, "Buttons and Bows", "Dinah Shore", 1948], [22, "Golden Earrings", "Peggy Lee", 1948], [23, "Baby Face", "Art Mooney", 1948], [24, "Too Fat Polka", "Arthur Godfrey", 1948], [25, "My Happiness", "Ella Fitzgerald", 1948], [26, "Because", "Perry Como", 1948], [27, "Serenade of the Bells", "Sammy Kaye", 1948], [28, "Until", "Tommy Dorsey", 1948], [29, "William Tell Overture", "Spike Jones", 1948], [30, "Beg Your Pardon", "Frankie Carle", 1948]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Pee Wee Hunt & His Orchestra", "Twelfth Street Rag"], ["fc-2", "Peggy Lee", "Mañana"], ["fc-3", "Bing Crosby", "Now Is the Hour"], ["fc-4", "Margaret Whiting", "A Tree in the Meadow"], ["fc-5", "John Steele", "My Happiness"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Gordon Jenkins</span><span class="s3-c">4</span></li><li><span class="s3-n">The Ames Brothers</span><span class="s3-c">3</span></li><li><span class="s3-n">Gary Crosby &amp; Bing Crosby</span><span class="s3-c">2</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Goodnight Irene">
+    <div class="feat-info">
+      <div class="feat-title">Goodnight Irene</div>
+      <div class="feat-artist">Gordon Jenkins</div>
+      <div class="feat-meta"><span class="feat-pill">1950</span></div>
+      <p class="feat-rev">Lead Belly, el bluesman, fue el primero en grabarla, en 1933. En 1950 The Weavers, el grupo de Pete Seeger, la llevó al número 1 con la orquesta de Gordon Jenkins.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Mona Lisa">
+    <div class="feat-info">
+      <div class="feat-title">Mona Lisa</div>
+      <div class="feat-artist">Nat King Cole</div>
+      <div class="feat-meta"><span class="feat-pill">1950</span></div>
+      <p class="feat-rev">Ray Evans y Jay Livingston la escribieron para la película «Captain Carey, U.S.A.», y ganó el Óscar a la mejor canción en 1950. La voz que la hizo inmortal es la de Nat King Cole.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Third Man Theme">
+    <div class="feat-info">
+      <div class="feat-title">Third Man Theme</div>
+      <div class="feat-artist">Anton Karas</div>
+      <div class="feat-meta"><span class="feat-pill">1950</span></div>
+      <p class="feat-rev">La música de la película «El tercer hombre», escrita y tocada por Anton Karas. Pasó once semanas en el número 1 de ventas de Estados Unidos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Sam&#x27;s Song">
+    <div class="feat-info">
+      <div class="feat-title">Sam&#x27;s Song</div>
+      <div class="feat-artist">Gary Crosby &amp; Bing Crosby</div>
+      <div class="feat-meta"><span class="feat-pill">1950</span></div>
+      <p class="feat-rev">Gary Crosby debutó en disco a los 17 años cantando con su papá, Bing. En la etiqueta decía «Gary Crosby and Friend». Billboard la contó como la cuarta más vendida de 1950.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Simple Melody">
+    <div class="feat-info">
+      <div class="feat-title">Simple Melody</div>
+      <div class="feat-artist">Gary Crosby &amp; Bing Crosby</div>
+      <div class="feat-meta"><span class="feat-pill">1950</span></div>
+      <p class="feat-rev">La otra cara del mismo disco. Irving Berlin la escribió para «Watch Your Step», de 1914, su primer musical, y juega con dos melodías que se cantan al tiempo, cada una con su letra.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Goodnight Irene", "Gordon Jenkins", 1950], [2, "Mona Lisa", "Nat King Cole", 1950], [3, "Third Man Theme", "Anton Karas", 1950], [4, "Sam's Song", "Gary Crosby & Bing Crosby", 1950], [5, "Simple Melody", "Gary Crosby & Bing Crosby", 1950], [6, "Music, Music, Music", "Teresa Brewer", 1950], [7, "Third Man Theme", "Guy Lombardo", 1950], [8, "Chattanoogie Shoe Shine Boy", "Red Foley", 1950], [9, "Harbor Lights", "Sammy Kaye", 1950], [10, "It Isn't Fair", "Sammy Kaye & Don Cornell", 1950], [11, "If I Knew You Were Comin' I'd Have Baked a Cake", "Eileen Barton", 1950], [12, "Bonaparte's Retreat", "Kay Starr", 1950], [13, "Tzena, Tzena, Tzena", "Gordon Jenkins", 1950], [14, "There's No Tomorrow", "Tony Martin", 1950], [15, "The Thing", "Phil Harris", 1950], [16, "Sentimental Me", "The Ames Brothers", 1950], [17, "I Wanna Be Loved", "The Andrews Sisters & Gordon Jenkins", 1950], [18, "Tennessee Waltz", "Patti Page", 1950], [19, "I Can Dream Can't I", "The Andrews Sisters & Gordon Jenkins", 1950], [20, "I'll Never Be Free", "Tennessee Ernie Ford & Kay Starr", 1950], [21, "All My Love", "Patti Page", 1950], [22, "My Foolish Heart", "Gordon Jenkins", 1950], [23, "Rag Mop", "The Ames Brothers", 1950], [24, "Bewitched", "Bill Snyder", 1950], [25, "Hoop Dee Dog", "Perry Como", 1950], [26, "Bewitched", "Gordon Jenkins", 1950], [27, "Can Anyone Explain", "The Ames Brothers", 1950], [28, "My Foolish Heart", "Billy Eckstine", 1950], [29, "Dear Hearts and Gentle People", "Bing Crosby", 1950], [30, "Cry of the Wild Goose", "Frankie Laine", 1950]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Gordon Jenkins", "Goodnight Irene"], ["fc-2", "Nat King Cole", "Mona Lisa"], ["fc-3", "Anton Karas", "Third Man Theme"], ["fc-4", "Gary Crosby & Bing Crosby", "Sam's Song"], ["fc-5", "Gary Crosby & Bing Crosby", "Simple Melody"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

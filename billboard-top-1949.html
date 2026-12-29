@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Vaughn Monroe</span><span class="s3-c">3</span></li><li><span class="s3-n">Perry Como</span><span class="s3-c">3</span></li><li><span class="s3-n">Russ Morgan</span><span class="s3-c">3</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Riders in the Sky">
+    <div class="feat-info">
+      <div class="feat-title">Riders in the Sky</div>
+      <div class="feat-artist">Vaughn Monroe</div>
+      <div class="feat-meta"><span class="feat-pill">1949</span></div>
+      <p class="feat-rev">Stan Jones, un guardabosques que escribía canciones, la compuso en 1948 a partir de una leyenda que le contaron de niño. Vaughn Monroe la llevó al número 1 en mayo de 1949, y Johnny Cash la grabó años después.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="That Lucky Old Sun">
+    <div class="feat-info">
+      <div class="feat-title">That Lucky Old Sun</div>
+      <div class="feat-artist">Frankie Laine</div>
+      <div class="feat-meta"><span class="feat-pill">1949</span></div>
+      <p class="feat-rev">Haven Gillespie escribió la letra y Beasley Smith la música. Frankie Laine tuvo dos números 1 seguidos en 1949: este y «Mule Train», que lo sacó del primer lugar.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="You&#x27;re Breaking My Heart">
+    <div class="feat-info">
+      <div class="feat-title">You&#x27;re Breaking My Heart</div>
+      <div class="feat-artist">Vic Damone</div>
+      <div class="feat-meta"><span class="feat-pill">1949</span></div>
+      <p class="feat-rev">La melodía es «Mattinata», del italiano Ruggero Leoncavallo, que ya era de dominio público en Estados Unidos. Pat Genaro y Sunny Skylar le pusieron letra en inglés, y la cantó Vic Damone.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Some Enchanted Evening">
+    <div class="feat-info">
+      <div class="feat-title">Some Enchanted Evening</div>
+      <div class="feat-artist">Perry Como</div>
+      <div class="feat-meta"><span class="feat-pill">1949</span></div>
+      <p class="feat-rev">Sale del musical «South Pacific», de Rodgers y Hammerstein, estrenado en 1949. En la obra la canta Emile, el protagonista, y la versión de Perry Como llegó al número 1 ese año.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Slipping Around">
+    <div class="feat-info">
+      <div class="feat-title">Slipping Around</div>
+      <div class="feat-artist">Jimmy Wakely</div>
+      <div class="feat-meta"><span class="feat-pill">1949</span></div>
+      <p class="feat-rev">La escribió y la grabó Floyd Tillman en 1949. La versión a dúo de Jimmy Wakely y Margaret Whiting estuvo 17 semanas en el número 1 del country.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Riders in the Sky", "Vaughn Monroe", 1949], [2, "That Lucky Old Sun", "Frankie Laine", 1949], [3, "You're Breaking My Heart", "Vic Damone", 1949], [4, "Some Enchanted Evening", "Perry Como", 1949], [5, "Slipping Around", "Jimmy Wakely", 1949], [6, "I Can Dream Can't", "The Andrews Sisters", 1949], [7, "Cruising Down the River", "Russ Morgan", 1949], [8, "A Little Bird Told Me", "Evelyn Knight", 1949], [9, "Mule Train", "Frankie Laine", 1949], [10, "Jealous Heart", "Al Morgan", 1949], [11, "Cruising Down the River", "Blue Barron", 1949], [12, "Someday", "Vaughn Monroe", 1949], [13, "Again", "Gordon Jenkins", 1949], [14, "Forever and Ever", "Russ Morgan", 1949], [15, "Forever and Ever", "Perry Como", 1949], [16, "Don't Cry Joe", "Gordon Jenkins", 1949], [17, "Room Full of Roses", "Sammy Kaye", 1949], [18, "Far Away Places", "Bing Crosby", 1949], [19, "Buttons and Bows", "Dinah Shore", 1949], [20, "Galway Bay", "Bing Crosby", 1949], [21, "Red Roses for a Blue Lady", "Vaughn Monroe", 1949], [22, "So Tired", "Russ Morgan", 1949], [23, "Powder Your Face with Sunshine", "Evelyn Knight", 1949], [24, "Baby It's Cold Ou", "Johnny Mercer", 1949], [25, "Whispering Hope", "Jo Stafford", 1949], [26, "Maybe It's Because", "Dick Haymes", 1949], [27, "Careless Hands", "Sammy Kaye", 1949], [28, "Are You're Adorable", "Perry Como", 1949], [29, "The Hucklebuck", "Tommy Dorsey", 1949], [30, "I Don't See Me in Your Eyes Anymore", "Gordon Jenkins", 1949]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Vaughn Monroe", "Riders in the Sky"], ["fc-2", "Frankie Laine", "That Lucky Old Sun"], ["fc-3", "Vic Damone", "You're Breaking My Heart"], ["fc-4", "Perry Como", "Some Enchanted Evening"], ["fc-5", "Jimmy Wakely", "Slipping Around"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

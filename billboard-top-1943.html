@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Harry James</span><span class="s3-c">5</span></li><li><span class="s3-n">Bing Crosby</span><span class="s3-c">5</span></li><li><span class="s3-n">Tommy Dorsey</span><span class="s3-c">3</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Paper Doll">
+    <div class="feat-info">
+      <div class="feat-title">Paper Doll</div>
+      <div class="feat-artist">The Mills Brothers</div>
+      <div class="feat-meta"><span class="feat-pill">1943</span></div>
+      <p class="feat-rev">Estuvo doce semanas en el número 1, de noviembre de 1943 a enero de 1944, y revivió a The Mills Brothers después de varios años de ventas flojas. Es uno de los pocos sencillos con 10 millones de copias físicas vendidas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="I&#x27;ve Heard That Song Before">
+    <div class="feat-info">
+      <div class="feat-title">I&#x27;ve Heard That Song Before</div>
+      <div class="feat-artist">Harry James</div>
+      <div class="feat-meta"><span class="feat-pill">1943</span></div>
+      <p class="feat-rev">Harry James la grabó con Helen Forrest el 31 de julio de 1942, el último día antes de la huelga de músicos que paró las grabaciones en Estados Unidos. Woody Allen la usó en «Hannah y sus hermanas».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="There Are Such Things">
+    <div class="feat-info">
+      <div class="feat-title">There Are Such Things</div>
+      <div class="feat-artist">Tommy Dorsey</div>
+      <div class="feat-meta"><span class="feat-pill">1943</span></div>
+      <p class="feat-rev">La orquesta de Tommy Dorsey con un cantante joven llamado Frank Sinatra, acompañado por The Pied Pipers. Llegó al número 1 en 1942.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Sunday Monday Or Always">
+    <div class="feat-info">
+      <div class="feat-title">Sunday Monday Or Always</div>
+      <div class="feat-artist">Bing Crosby</div>
+      <div class="feat-meta"><span class="feat-pill">1943</span></div>
+      <p class="feat-rev">Bing Crosby la grabó en plena huelga de músicos, así que en lugar de orquesta lo acompaña un coro, los Ken Darby Singers. Sale en su película «Dixie» y llegó al número 1.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Brazil (Aquarela Do Brasil)">
+    <div class="feat-info">
+      <div class="feat-title">Brazil (Aquarela Do Brasil)</div>
+      <div class="feat-artist">Xavier Cugat</div>
+      <div class="feat-meta"><span class="feat-pill">1943</span></div>
+      <p class="feat-rev">Es «Aquarela do Brasil», el samba que Ary Barroso escribió en 1939 y que ayudó a crear el samba-exaltação. Salió en «Saludos Amigos», de Disney. Aquí suena con la orquesta de Xavier Cugat.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Paper Doll", "The Mills Brothers", 1943], [2, "I've Heard That Song Before", "Harry James", 1943], [3, "There Are Such Things", "Tommy Dorsey", 1943], [4, "Sunday Monday Or Always", "Bing Crosby", 1943], [5, "Brazil (Aquarela Do Brasil)", "Xavier Cugat", 1943], [6, "I Had The Craziest Dream", "Harry James", 1943], [7, "You'll Never Know", "Dick Haymes", 1943], [8, "In The Blue Of Evening", "Tommy Dorsey", 1943], [9, "Pistol Packin' Mama", "Al Dexter", 1943], [10, "All Or Nothing At All", "Harry James", 1943], [11, "That Old Black Magic", "Glenn Miller", 1943], [12, "I Heard You Cried Last Night", "Harry James", 1943], [13, "People Will Say We're In Love", "Bing Crosby", 1943], [14, "Comin’ in on a Wing and a Prayer", "The Song Spinners", 1943], [15, "Taking A Chance On Love", "Benny Goodman", 1943], [16, "Don't Get Around Much Anymore", "The Ink Spots", 1943], [17, "You'll Never Know", "Frank Sinatra", 1943], [18, "It Can't Be Wrong", "Dick Haymes", 1943], [19, "Velvet Moon", "Harry James", 1943], [20, "As Time Goes By", "Jacques Renard", 1943], [21, "Pistol Packin' Mama", "Bing Crosby", 1943], [22, "You'd Be So Nice To Come...", "Dinah Shore", 1943], [23, "Why Don't You Do Right", "Benny Goodman", 1943], [24, "It Started All Over Again", "Tommy Dorsey", 1943], [25, "Moonlight Becomes You", "Bing Crosby", 1943], [26, "As Time Goes By", "Rudy Vallée & His Orchestra", 1943], [27, "Why Don't U Fall In Love w Me", "Dinah Shore", 1943], [28, "They're Either Too Young/2 Old", "Jimmy Dorsey", 1943], [29, "Oh! What A Beautiful Mornin'", "Bing Crosby", 1943], [30, "For Me And My Gal", "Judy Garland", 1943]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "The Mills Brothers", "Paper Doll"], ["fc-2", "Harry James", "I've Heard That Song Before"], ["fc-3", "Tommy Dorsey", "There Are Such Things"], ["fc-4", "Bing Crosby", "Sunday Monday Or Always"], ["fc-5", "Xavier Cugat", "Brazil (Aquarela Do Brasil)"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

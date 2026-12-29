@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Glenn Miller</span><span class="s3-c">4</span></li><li><span class="s3-n">Jimmy Dorsey &amp; Bob and Helen</span><span class="s3-c">3</span></li><li><span class="s3-n">Jimmy Dorsey &amp; Bob Eberly</span><span class="s3-c">3</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Chattanooga Choo Choo">
+    <div class="feat-info">
+      <div class="feat-title">Chattanooga Choo Choo</div>
+      <div class="feat-artist">Glenn Miller</div>
+      <div class="feat-meta"><span class="feat-pill">1941</span></div>
+      <p class="feat-rev">Harry Warren y Mack Gordon la escribieron para la película «Sun Valley Serenade». Vendió cerca de 1,2 millones de copias, y en 1942 RCA Victor le entregó a Glenn Miller por ella el primer disco de oro.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Frenesí">
+    <div class="feat-info">
+      <div class="feat-title">Frenesí</div>
+      <div class="feat-artist">Artie Shaw</div>
+      <div class="feat-meta"><span class="feat-pill">1941</span></div>
+      <p class="feat-rev">La compuso el mexicano Alberto Domínguez para marimba, y Lupita Palomera la grabó en 1939. Artie Shaw la convirtió en un instrumental de swing que llegó al número 1 de Estados Unidos en diciembre de 1940.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Piano Concerto In B Flat">
+    <div class="feat-info">
+      <div class="feat-title">Piano Concerto In B Flat</div>
+      <div class="feat-artist">Freddy Martin &amp; Jack Fina and His Orchestra</div>
+      <div class="feat-meta"><span class="feat-pill">1941</span></div>
+      <p class="feat-rev">Tchaikovski en la pista de baile: es el primer movimiento de su Concierto para piano n.º 1, con Jack Fina al piano. Funcionó tan bien que Freddy Martin la regrabó con letra como «Tonight We Love», su mayor éxito.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Amapola (Pretty Little Poppy)">
+    <div class="feat-info">
+      <div class="feat-title">Amapola (Pretty Little Poppy)</div>
+      <div class="feat-artist">Jimmy Dorsey &amp; Bob and Helen</div>
+      <div class="feat-meta"><span class="feat-pill">1941</span></div>
+      <p class="feat-rev">José María Lacalle, compositor hispano-estadounidense, la escribió en 1920. Fue un clásico de la rumba en los años 30, y Albert Gamse le puso la letra en inglés después de la muerte de Lacalle, en 1937.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Daddy">
+    <div class="feat-info">
+      <div class="feat-title">Daddy</div>
+      <div class="feat-artist">Sammy Kaye &amp; The Kaye Choir</div>
+      <div class="feat-meta"><span class="feat-pill">1941</span></div>
+      <p class="feat-rev">La escribió Bobby Troup y la estrenó Sammy Kaye con las voces de su coro. Llegó al número 1 de Billboard el 21 de junio de 1941 y se quedó ocho semanas.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Chattanooga Choo Choo", "Glenn Miller", 1941], [2, "Frenesí", "Artie Shaw", 1941], [3, "Piano Concerto In B Flat", "Freddy Martin & Jack Fina and His Orchestra", 1941], [4, "Amapola (Pretty Little Poppy)", "Jimmy Dorsey & Bob and Helen", 1941], [5, "Daddy", "Sammy Kaye & The Kaye Choir", 1941], [6, "Green Eyes", "Jimmy Dorsey & Bob and Helen", 1941], [7, "Maria Elena", "Jimmy Dorsey & Bob Eberly", 1941], [8, "Elmer's Tune", "Glenn Miller", 1941], [9, "This Love of Mine", "Tommy Dorsey & Frank Sinatra", 1941], [10, "Oh! Look At Me Now", "Tommy Dorsey, Frank Sinatra & Steve Haines", 1941], [11, "Blue Champagne", "Jimmy Dorsey & Bob Eberly", 1941], [12, "I Hear A Rhapsody", "Charlie Barnet & Bob Carroll", 1941], [13, "Yours (Quiereme Mucho)", "Jimmy Dorsey & Bob and Helen", 1941], [14, "I Don't Want To/World On Fire", "Horace Heidt & Larry Cotton", 1941], [15, "My Sister and I", "Jimmy Dorsey", 1941], [16, "Yes Indeed!", "Tommy Dorsey, Sy Oliver & Jo-S", 1941], [17, "Perfidia", "Xavier Cugat", 1941], [18, "I Hear A Rhapsody", "Jimmy Dorsey & Bob Eberly", 1941], [19, "Intermezzo (Souvenir De Vienne", "Wayne King & His Orchestra", 1941], [20, "Dolores", "Bing Crosby & The Merry Macs", 1941], [21, "The Hut-Sut Song", "Freddy Martin & Eddie Stone", 1941], [22, "Song Of The Volga Boatmen", "Glenn Miller", 1941], [23, "Anvil Chorus Parts 1&2", "Glenn Miller", 1941], [24, "In Apple Blossom Time", "The Andrews Sisters & Vic Schoen", 1941], [25, "You Made Me Love You", "Harry James", 1941], [26, "I Don't Want/Set World On Fire", "Tommy Tucker & Amy Arnell", 1941], [27, "Jim", "Jimmy Dorsey", 1941], [28, "G'Bye Now", "Horace Heidt & Ronnie Kemper", 1941], [29, "High On A Windy Hill", "Gene Krupa & Howard Dulany", 1941], [30, "I Don't Want/Set World On Fire", "The Ink Spots", 1941]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Glenn Miller", "Chattanooga Choo Choo"], ["fc-2", "Artie Shaw", "Frenesí"], ["fc-3", "Freddy Martin & Jack Fina and His Orchestra", "Piano Concerto In B Flat"], ["fc-4", "Jimmy Dorsey & Bob and Helen", "Amapola (Pretty Little Poppy)"], ["fc-5", "Sammy Kaye & The Kaye Choir", "Daddy"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

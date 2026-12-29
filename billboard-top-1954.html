@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Kitty Kallen</span><span class="s3-c">2</span></li><li><span class="s3-n">Perry Como</span><span class="s3-c">2</span></li><li><span class="s3-n">Rosemary Clooney</span><span class="s3-c">2</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Little Things Mean a Lot">
+    <div class="feat-info">
+      <div class="feat-title">Little Things Mean a Lot</div>
+      <div class="feat-artist">Kitty Kallen</div>
+      <div class="feat-meta"><span class="feat-pill">1954</span></div>
+      <p class="feat-rev">La letra es de Edith Lindeman, editora de un periódico de Richmond, y la música de Carl Stutz, un locutor de la misma ciudad. Con Kitty Kallen llegó al número 1 en Estados Unidos y en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Wanted">
+    <div class="feat-info">
+      <div class="feat-title">Wanted</div>
+      <div class="feat-artist">Perry Como</div>
+      <div class="feat-meta"><span class="feat-pill">1954</span></div>
+      <p class="feat-rev">De Jack Fulton y Lois Steele. Perry Como la llevó al número 1 de Estados Unidos en 1954. Al Martino también la grabó.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Hey There">
+    <div class="feat-info">
+      <div class="feat-title">Hey There</div>
+      <div class="feat-artist">Rosemary Clooney</div>
+      <div class="feat-meta"><span class="feat-pill">1954</span></div>
+      <p class="feat-rev">Es de «The Pajama Game», el musical de Richard Adler y Jerry Ross. En la obra, el protagonista se la canta a una grabadora y después hace un dúo consigo mismo. Rosemary Clooney la hizo éxito.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="SH Boom">
+    <div class="feat-info">
+      <div class="feat-title">SH Boom</div>
+      <div class="feat-artist">The Crew-Cuts</div>
+      <div class="feat-meta"><span class="feat-pill">1954</span></div>
+      <p class="feat-rev">La escribieron y la grabaron The Chords, un grupo de doo-wop, y también llegó al top 10 con ellos. The Crew-Cuts la llevaron al número 1. A veces se la cuenta como el primer rock and roll que entró al top 10.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Make Love to Me">
+    <div class="feat-info">
+      <div class="feat-title">Make Love to Me</div>
+      <div class="feat-artist">Jo Stafford</div>
+      <div class="feat-meta"><span class="feat-pill">1954</span></div>
+      <p class="feat-rev">La melodía viene de «Tin Roof Blues», una pieza de 1923 de los New Orleans Rhythm Kings. Por eso tiene tantos autores: los músicos de la banda más los dos que hicieron la versión nueva.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Little Things Mean a Lot", "Kitty Kallen", 1954], [2, "Wanted", "Perry Como", 1954], [3, "Hey There", "Rosemary Clooney", 1954], [4, "SH Boom", "The Crew-Cuts", 1954], [5, "Make Love to Me", "Jo Stafford", 1954], [6, "Oh! My Papa", "Eddie Fisher", 1954], [7, "I Get So Lonely", "The Four Knights", 1954], [8, "Three Coins in the Fountain", "The Four Aces", 1954], [9, "Secret Love", "Doris Day", 1954], [10, "Hernando's Hideaway", "Archie Bleyer", 1954], [11, "Young at Heart", "Frank Sinatra", 1954], [12, "This Ole House", "Rosemary Clooney", 1954], [13, "I Need You Now", "Eddie Fisher", 1954], [14, "Cross Over the Bridge", "Patti Page", 1954], [15, "The Little Shoemaker", "The Gaylords", 1954], [16, "That's Amore", "Dean Martin", 1954], [17, "Happy Wanderer", "Frank Weir and His Orchestra", 1954], [18, "Answer Me", "Nat King Cole", 1954], [19, "Stranger in Paradise", "Tony Bennett", 1954], [20, "If I Give My Heart to You", "Doris Day", 1954], [21, "If You Love Me", "Kay Starr", 1954], [22, "Skokiaan", "Ralph Marterie & His Orchestra", 1954], [23, "Hold My Hand", "Don Cornell", 1954], [24, "Changing Partners", "Patti Page", 1954], [25, "Papa Loves Mambo", "Perry Como", 1954], [26, "Shake, Rattle and Roll", "Bill Haley and His Comets", 1954], [27, "Rags to Riches", "Tony Bennett", 1954], [28, "In the Chapel in the Moonlight", "Kitty Kallen", 1954], [29, "Stranger in Paradise", "The Four Aces", 1954], [30, "Here", "Tony Martin", 1954]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Kitty Kallen", "Little Things Mean a Lot"], ["fc-2", "Perry Como", "Wanted"], ["fc-3", "Rosemary Clooney", "Hey There"], ["fc-4", "The Crew-Cuts", "SH Boom"], ["fc-5", "Jo Stafford", "Make Love to Me"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

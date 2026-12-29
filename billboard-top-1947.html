@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Vaughn Monroe</span><span class="s3-c">3</span></li><li><span class="s3-n">Ted Weems and His Orchestra</span><span class="s3-c">2</span></li><li><span class="s3-n">Sammy Kaye</span><span class="s3-c">2</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Near You">
+    <div class="feat-info">
+      <div class="feat-title">Near You</div>
+      <div class="feat-artist">Francis Craig</div>
+      <div class="feat-meta"><span class="feat-pill">1947</span></div>
+      <p class="feat-rev">Francis Craig la escribió y la grabó con su orquesta en el estudio Castle, con letra de Kermit Goell. Se convirtió en un clásico del pop estadounidense.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Peg O My Heart">
+    <div class="feat-info">
+      <div class="feat-title">Peg O My Heart</div>
+      <div class="feat-artist">The Harmonicats</div>
+      <div class="feat-meta"><span class="feat-pill">1947</span></div>
+      <p class="feat-rev">Es de 1913 y se inspira en la protagonista de una comedia de Broadway con el mismo título. The Harmonicats la devolvieron a las listas 34 años después, tocada con armónicas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Heartaches">
+    <div class="feat-info">
+      <div class="feat-title">Heartaches</div>
+      <div class="feat-artist">Ted Weems and His Orchestra</div>
+      <div class="feat-meta"><span class="feat-pill">1947</span></div>
+      <p class="feat-rev">Se publicó en 1931, y la versión rápida e instrumental de Ted Weems llegó al número 1 en 1947. En la década de 2010, The Caretaker usó versiones antiguas de la canción en «Everywhere at the End of Time».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Linda">
+    <div class="feat-info">
+      <div class="feat-title">Linda</div>
+      <div class="feat-artist">Ray Noble</div>
+      <div class="feat-meta"><span class="feat-pill">1947</span></div>
+      <p class="feat-rev">Jack Lawrence la escribió pensando en una niña de un año que se llamaba Linda. Era Linda Eastman, que después sería Linda McCartney.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Smoke Smoke Smoke">
+    <div class="feat-info">
+      <div class="feat-title">Smoke Smoke Smoke</div>
+      <div class="feat-artist">Tex Williams</div>
+      <div class="feat-meta"><span class="feat-pill">1947</span></div>
+      <p class="feat-rev">Merle Travis escribió casi toda la canción para el estilo hablado de Tex Williams. Se grabó en marzo de 1947 y estuvo 16 semanas en el número 1 del country y seis en el de ventas general.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Near You", "Francis Craig", 1947], [2, "Peg O My Heart", "The Harmonicats", 1947], [3, "Heartaches", "Ted Weems and His Orchestra", 1947], [4, "Linda", "Ray Noble", 1947], [5, "Smoke Smoke Smoke", "Tex Williams", 1947], [6, "I Wish I Didnt Love You So", "Vaughn Monroe", 1947], [7, "Peg O My Heart", "The Three Suns", 1947], [8, "Anniversary Song", "Al Johnson", 1947], [9, "Near You", "Larry Green", 1947], [10, "Thats My Disare", "Sammy Kaye", 1947], [11, "Ballerina", "Vaughn Monroe", 1947], [12, "Mamselle", "Art Lund", 1947], [13, "Chi-Baba", "Perry Como", 1947], [14, "Timtayshun", "Red Ingle", 1947], [15, "I Wonder Whoos Kissing Her Now", "Ted Weems and His Orchestra", 1947], [16, "Near You", "The Andrews Sisters", 1947], [17, "The Old Lamplighter", "Sammy Kaye", 1947], [18, "When Youre Where Sweet Sixteen", "Perry Como", 1947], [19, "How Soon", "Jack Owens", 1947], [20, "Too Fat Polka", "Arthur Godfrey", 1947], [21, "I Wonder I Wonder I Wonder", "Eddy Howard", 1947], [22, "My Addobe Hacienda", "Eddy Howard", 1947], [23, "Huggin and Chalkin", "Hoagy Carmichael", 1947], [24, "Ole Buttermilk Sky", "Hoagy Carmichael", 1947], [25, "For Sentimental Reasons", "The Nat King Cole Trio", 1947], [26, "Mamselle", "Dick Haymes", 1947], [27, "You Do", "Vaughn Monroe", 1947], [28, "Anniversary Song", "Guy Lombardo", 1947], [29, "White Christmass", "Bing Crosby", 1947], [30, "Anniversary Song", "Dinah Shore", 1947]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Francis Craig", "Near You"], ["fc-2", "The Harmonicats", "Peg O My Heart"], ["fc-3", "Ted Weems and His Orchestra", "Heartaches"], ["fc-4", "Ray Noble", "Linda"], ["fc-5", "Tex Williams", "Smoke Smoke Smoke"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

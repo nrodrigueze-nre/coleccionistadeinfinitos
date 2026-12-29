@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Perry Como</span><span class="s3-c">3</span></li><li><span class="s3-n">Joni James</span><span class="s3-c">3</span></li><li><span class="s3-n">Eddie Fisher</span><span class="s3-c">2</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Song from Moulin Rouge">
+    <div class="feat-info">
+      <div class="feat-title">Song from Moulin Rouge</div>
+      <div class="feat-artist">Percy Faith</div>
+      <div class="feat-meta"><span class="feat-pill">1953</span></div>
+      <p class="feat-rev">El francés Georges Auric compuso la melodía para «Moulin Rouge», la película de 1952. Percy Faith tuvo la versión que encabeza este conteo, y la de Mantovani fue número 1 en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Vaya Con Dios">
+    <div class="feat-info">
+      <div class="feat-title">Vaya Con Dios</div>
+      <div class="feat-artist">Les Paul &amp; Mary Ford</div>
+      <div class="feat-meta"><span class="feat-pill">1953</span></div>
+      <p class="feat-rev">A pesar del título, es una canción estadounidense, de Larry Russell, Inez James y Buddy Pepper. Anita O'Day la grabó primero, y Les Paul y Mary Ford la llevaron al número 1 en 1953.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Doggie in the Window">
+    <div class="feat-info">
+      <div class="feat-title">Doggie in the Window</div>
+      <div class="feat-artist">Patti Page</div>
+      <div class="feat-meta"><span class="feat-pill">1953</span></div>
+      <p class="feat-rev">Bob Merrill la escribió y Patti Page la grabó en diciembre de 1952. Vendió más de dos millones de copias. En el Reino Unido la cantó Lita Roza, la primera británica en llegar al número 1.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="I&#x27;m Walking Behind You">
+    <div class="feat-info">
+      <div class="feat-title">I&#x27;m Walking Behind You</div>
+      <div class="feat-artist">Eddie Fisher</div>
+      <div class="feat-meta"><span class="feat-pill">1953</span></div>
+      <p class="feat-rev">Otra del inglés Billy Reid, el de «The Gypsy» y «A Tree in the Meadow». Eddie Fisher la llevó al número 1 en Estados Unidos y en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="You, You, You">
+    <div class="feat-info">
+      <div class="feat-title">You, You, You</div>
+      <div class="feat-artist">The Ames Brothers</div>
+      <div class="feat-meta"><span class="feat-pill">1953</span></div>
+      <p class="feat-rev">La música es del alemán Lotar Olias y la letra original de Walter Rothenberg. Robert Mellin la pasó al inglés, y así la cantaron The Ames Brothers en 1953.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 30 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Song from Moulin Rouge", "Percy Faith", 1953], [2, "Vaya Con Dios", "Les Paul & Mary Ford", 1953], [3, "Doggie in the Window", "Patti Page", 1953], [4, "I'm Walking Behind You", "Eddie Fisher", 1953], [5, "You, You, You", "The Ames Brothers", 1953], [6, "Till I Waltz with You Again", "Teresa Brewer", 1953], [7, "April in Portugal", "Les Baxter", 1953], [8, "No Other Love", "Perry Como", 1953], [9, "Don't Let the Stars Get in Your Eyes", "Perry Como", 1953], [10, "I Believe", "Frankie Laine", 1953], [11, "Oh", "Pee Wee Hunt & His Orchestra", 1953], [12, "Ebb Tide", "Frank Chacksfield", 1953], [13, "Pretend", "Nat King Cole", 1953], [14, "Ruby", "Richard Hayman", 1953], [15, "St. George & the Dragonet", "Stan Freberg", 1953], [16, "P.S. I Love You", "The Hilltoppers", 1953], [17, "Tell Me You're Mine", "The Gaylords", 1953], [18, "Eh Cumpari", "Julius La Rosa", 1953], [19, "Rags to Riches", "Tony Bennett", 1953], [20, "Anna", "Silvana Mangano", 1953], [21, "Say You're Mine Again", "Perry Como", 1953], [22, "Dragnet", "Ray Anthony", 1953], [23, "Tell Me a Story", "Frankie Laine & Jimmy Boyd", 1953], [24, "Crying in the Chapel", "June Valli", 1953], [25, "Why Don't You Believe Me", "Joni James", 1953], [26, "Your Cheatin' Heart", "Joni James", 1953], [27, "Terry's Theme", "Frank Chacksfield", 1953], [28, "With These Hands", "Eddie Fisher", 1953], [29, "C'est Si Bon", "Eartha Kitt", 1953], [30, "Have You Heard", "Joni James", 1953]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Percy Faith", "Song from Moulin Rouge"], ["fc-2", "Les Paul & Mary Ford", "Vaya Con Dios"], ["fc-3", "Patti Page", "Doggie in the Window"], ["fc-4", "Eddie Fisher", "I'm Walking Behind You"], ["fc-5", "The Ames Brothers", "You, You, You"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";
