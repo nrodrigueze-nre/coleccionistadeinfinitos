@@ -5,6 +5,7 @@ import json, re, os, sys, hashlib, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_aclamados as B
 import build_search as S
+import build_facts as F
 
 clean = lambda s: re.sub(r'\s+', ' ', html.unescape(str(s))).strip()
 
@@ -90,7 +91,8 @@ def main():
     def acl(var):   # Más aclamados, tal como los calcula build_aclamados.py
         rows = json.loads(re.search(r'var %s=(\[.*?\]);' % var, idx).group(1))[:10]
         return [[solo(r['name']) if var != 'topArtists' else r['name'], r.get('artist', ''), int(re.search(r'(\d+) listas', r['sub']).group(1))] for r in rows]
-    out = {'acl': [acl('topArtists'), acl('topAlbums'), acl('topSongs')], 'songs': sum(x['y'] == 'c' for x in lists), 'albums': sum(x['y'] == 'a' for x in lists), 'total': len(meta), 'items': items,
+    # Fun facts: [dato, título, artista, página]; los más largos no caben en el mediano y ese tamaño los salta
+    out = {'facts': F.FACTS(), 'acl': [acl('topArtists'), acl('topAlbums'), acl('topSongs')], 'songs': sum(x['y'] == 'c' for x in lists), 'albums': sum(x['y'] == 'a' for x in lists), 'total': len(meta), 'items': items,
            'new': [{k: by[f][k] for k in ('f', 't', 's', 'o', 'y', 'n')} for f in last if f in by], 'lists': lists}
     path = os.path.join(B.ROOT, 'widget-data.json')
     json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

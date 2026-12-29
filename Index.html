@@ -361,6 +361,21 @@ a{color:inherit;}
 .acl-cnt{font-size:11.5px!important;color:var(--sub2)!important;font-weight:400!important;}
 .acl-rev{font-size:11.8px!important;line-height:1.55!important;color:var(--sub)!important;margin:0!important;white-space:normal!important;}
 
+/* -------- fun fact -------- */
+.ff-sec{padding:0 48px 48px;position:relative;z-index:2;}
+.ff-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px 28px 24px;}
+.ff-lbl{font:600 13px/1.2 'Space Grotesk';color:var(--c);margin-bottom:14px;}
+.ff-text{font:600 22px/1.4 'Space Grotesk';color:var(--ink);letter-spacing:-.01em;margin:0 0 14px;max-width:60ch;min-height:2.8em;}
+.ff-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.ff-src{display:block;text-decoration:none;margin-bottom:10px;}
+.ff-link{color:var(--sub);font-size:14px;padding:12px 0;}
+.ff-link:hover{color:var(--c);}
+.ff-src b{display:block;font-size:16px;margin-bottom:2px;color:var(--ink);font-weight:600;}
+.ff-src span{font-size:13.5px;color:var(--sub);}
+.ff-src:hover b{color:var(--c);}
+.ff-btn{flex:none;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--p);background:none;color:var(--ink);font:600 14px 'Space Grotesk';cursor:pointer;}
+.ff-btn:hover{background:var(--p);}
+@media(max-width:640px){.ff-sec{padding:0 18px 32px;}.ff-card{padding:20px 20px 18px;border-radius:16px;}.ff-text{font-size:18px;min-height:5.6em;}}
 /* -------- music quotes -------- */
 .quotes-sec{padding:0 48px 70px;position:relative;z-index:2;}
 .quotes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;}
@@ -531,6 +546,7 @@ a{color:inherit;}
   </div>
 </div>
 
+<script src="fun-facts.js?v=9cd2b1cf"></script>
 <script>
 // ══ DATOS REALES ══
 const LISTS = [
@@ -3781,6 +3797,16 @@ function loadLfm(){
   }).catch(function(){});
 }
 
+// ══ FUN FACT ══ (los datos están en fun-facts.js, que genera tools/build_facts.py)
+var ffLast=-1;
+function funFact(){
+  var t=document.getElementById('ffText'), s=document.getElementById('ffSrc'); if(!t) return;
+  var i; do{ i=Math.floor(Math.random()*FUN_FACTS.length); }while(i===ffLast&&FUN_FACTS.length>1);
+  ffLast=i; var f=FUN_FACTS[i];
+  t.textContent=f[0]; s.children[0].textContent=f[1]; s.children[1].textContent=f[2];
+  s.href=document.getElementById('ffLink').href=f[3].replace('index.html','');
+}
+
 // ══ HOME ══
 function homeHTML(){
   var recentLists=LAST5.map(function(f){return LISTS.find(function(l){return l.file===f;})}).filter(Boolean);
@@ -3809,6 +3835,12 @@ function homeHTML(){
     +'<div><div class="lfm-col-label">🎵 Canción</div><div class="lfm-item"><div class="lfm-cover" id="lfm-trk-img"></div><div class="lfm-info" style="min-width:0"><div class="lfm-name" id="lfm-trk-name">Cargando...</div><div class="lfm-plays" id="lfm-trk-plays"></div></div></div></div>'
     +'</div></div>';
   setTimeout(loadLfm,200);
+  if(typeof FUN_FACTS!=='undefined'&&FUN_FACTS.length){
+    h+='<div class="ff-sec"><div class="ff-card"><div class="ff-lbl">Fun fact</div>'
+      +'<div aria-live="polite"><a class="ff-src" id="ffSrc"><b></b><span></span></a><p class="ff-text" id="ffText"></p></div>'
+      +'<div class="ff-foot"><a class="ff-link" id="ffLink">Ver la lista</a><button class="ff-btn" onclick="funFact()">Otro dato</button></div></div></div>';
+    setTimeout(funFact,0);
+  }
   h+='<div class="acl-grid">'
     +'<div class="acl-card"><div class="acl-lbl">🎤 Artistas</div><div class="si-collapse">'+topArtists.map(function(a,i){return aclRow(a,i,true)}).join('')+'</div><button class="si-toggle" data-closed="Ver todos" data-open="Ver menos" onclick="siToggle(this)">Ver todos <span class="si-chev"></span></button></div>'
     +'<div class="acl-card"><div class="acl-lbl">💿 Álbumes</div><div class="si-collapse">'+topAlbums.map(function(a,i){return aclRow(a,i,false)}).join('')+'</div><button class="si-toggle" data-closed="Ver todos" data-open="Ver menos" onclick="siToggle(this)">Ver todos <span class="si-chev"></span></button></div>'
