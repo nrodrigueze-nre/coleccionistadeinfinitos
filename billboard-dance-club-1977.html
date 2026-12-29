@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Donna Summer</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">I Feel Love — Donna Summer</span><span class="s3-c">8 listas</span></li><li><span class="s3-n">Don&#x27;t Leave Me This Way — Thelma Houston</span><span class="s3-c">5 listas</span></li><li><span class="s3-n">Disco Inferno — The Trammps</span><span class="s3-c">2 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Don&#x27;t Leave Me This Way">
+    <div class="feat-info">
+      <div class="feat-title">Don&#x27;t Leave Me This Way</div>
+      <div class="feat-artist">Thelma Houston</div>
+      <div class="feat-meta"><span class="feat-pill">1977</span></div>
+      <p class="feat-rev">Es de Gamble y Huff y estuvo a punto de ser de Diana Ross. Thelma Houston la hizo suya, llegó a la cima del Hot 100 y ganó un Grammy.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Do What You Wanna Do">
+    <div class="feat-info">
+      <div class="feat-title">Do What You Wanna Do</div>
+      <div class="feat-artist">T-Connection</div>
+      <div class="feat-meta"><span class="feat-pill">1977</span></div>
+      <p class="feat-rev">Un grupo de Nassau, en las Bahamas, que conquistó las pistas de Estados Unidos. Calvin Harris la cuenta entre las canciones que lo formaron como productor.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="San Francisco">
+    <div class="feat-info">
+      <div class="feat-title">San Francisco</div>
+      <div class="feat-artist">Village People</div>
+      <div class="feat-meta"><span class="feat-pill">1977</span></div>
+      <p class="feat-rev">El primer sencillo de Village People, un año antes de «Y.M.C.A.». Un cencerro, un ritmo que no para y un canto a la ciudad.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Devil&#x27;s Gun">
+    <div class="feat-info">
+      <div class="feat-title">Devil&#x27;s Gun</div>
+      <div class="feat-artist">C.J. &amp; Co</div>
+      <div class="feat-meta"><span class="feat-pill">1977</span></div>
+      <p class="feat-rev">Cinco semanas en el número uno de la lista disco. La produjeron en Detroit Mike Theodore y Dennis Coffey, y llegó al segundo puesto en R&amp;B.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Spring Affair">
+    <div class="feat-info">
+      <div class="feat-title">Spring Affair</div>
+      <div class="feat-artist">Donna Summer</div>
+      <div class="feat-meta"><span class="feat-pill">1977</span></div>
+      <p class="feat-rev">Más de ocho minutos sobre un amor que empieza. Abre «Four Seasons of Love», el disco en el que Donna Summer dedicó una canción a cada estación del año.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Don't Leave Me This Way", "Thelma Houston", 1977], [2, "Do What You Wanna Do", "T-Connection", 1977], [3, "San Francisco", "Village People", 1977], [4, "Devil's Gun", "C.J. & Co", 1977], [5, "Spring Affair", "Donna Summer", 1977], [6, "Disco Inferno", "The Trammps", 1977], [7, "I Feel Love", "Donna Summer", 1977], [8, "Quiet Village", "The Ritchie Family", 1977], [9, "I Found Love (Now That I Found You) [Edit]", "Love & Kisses", 1977], [10, "Uptown Festival", "Shalamar", 1977]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Thelma Houston", "Don't Leave Me This Way"], ["fc-2", "T-Connection", "Do What You Wanna Do"], ["fc-3", "Village People", "San Francisco"], ["fc-4", "C.J. & Co", "Devil's Gun"], ["fc-5", "Donna Summer", "Spring Affair"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

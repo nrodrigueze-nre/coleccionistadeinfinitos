@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Billie Jean — Michael Jackson</span><span class="s3-c">1983</span></li><li><span class="s3-n">Let&#x27;s Dance — David Bowie</span><span class="s3-c">1983</span></li><li><span class="s3-n">Holiday — Madonna</span><span class="s3-c">1983</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Billie Jean — Michael Jackson</span><span class="s3-c">8 listas</span></li><li><span class="s3-n">1999 — Prince</span><span class="s3-c">6 listas</span></li><li><span class="s3-n">Let&#x27;s Dance — David Bowie</span><span class="s3-c">4 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Billie Jean">
+    <div class="feat-info">
+      <div class="feat-title">Billie Jean</div>
+      <div class="feat-artist">Michael Jackson</div>
+      <div class="feat-meta"><span class="feat-pill">1983</span></div>
+      <p class="feat-rev">Michael Jackson la escribió pensando en las fans que perseguían a sus hermanos. Con ella estrenó el moonwalk en televisión.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Let&#x27;s Dance">
+    <div class="feat-info">
+      <div class="feat-title">Let&#x27;s Dance</div>
+      <div class="feat-artist">David Bowie</div>
+      <div class="feat-meta"><span class="feat-pill">1983</span></div>
+      <p class="feat-rev">Empezó como una canción casi folk y Nile Rodgers, de Chic, la convirtió en baile. La guitarra es de Stevie Ray Vaughan, a quien casi nadie conocía.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Holiday">
+    <div class="feat-info">
+      <div class="feat-title">Holiday</div>
+      <div class="feat-artist">Madonna</div>
+      <div class="feat-meta"><span class="feat-pill">1983</span></div>
+      <p class="feat-rev">La escribieron dos integrantes del grupo Pure Energy, y su disquera la rechazó. John «Jellybean» Benitez se la llevó a Madonna, que buscaba una canción más para su primer disco.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Rock It">
+    <div class="feat-info">
+      <div class="feat-title">Rock It</div>
+      <div class="feat-artist">Herbie Hancock</div>
+      <div class="feat-meta"><span class="feat-pill">1983</span></div>
+      <p class="feat-rev">Un pianista de jazz con tocadiscos y scratch. Herbie Hancock ganó un Grammy y cinco premios MTV gracias al video de los robots.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="State Farm">
+    <div class="feat-info">
+      <div class="feat-title">State Farm</div>
+      <div class="feat-artist">Yazoo</div>
+      <div class="feat-meta"><span class="feat-pill">1983</span></div>
+      <p class="feat-rev">En el Reino Unido era el lado B de «Nobody's Diary». En Estados Unidos salieron juntas y llegaron al número uno de las discotecas en julio de 1983.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Billie Jean", "Michael Jackson", 1983], [2, "Let's Dance", "David Bowie", 1983], [3, "Holiday", "Madonna", 1983], [4, "Rock It", "Herbie Hancock", 1983], [5, "State Farm", "Yazoo", 1983], [6, "Nasty Girl", "Vanity 6", 1983], [7, "What a Feeling", "Irene Cara", 1983], [8, "1999", "Prince", 1983], [9, "Safety Dance", "Men Without Hats", 1983], [10, "Lies", "Thompson Twins", 1983]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Michael Jackson", "Billie Jean"], ["fc-2", "David Bowie", "Let's Dance"], ["fc-3", "Madonna", "Holiday"], ["fc-4", "Herbie Hancock", "Rock It"], ["fc-5", "Yazoo", "State Farm"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

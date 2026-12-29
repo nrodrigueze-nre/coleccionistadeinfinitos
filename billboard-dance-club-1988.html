@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Pump Up the Volume — M|A|R|R|S</span><span class="s3-c">1988</span></li><li><span class="s3-n">Say It&#x27;s Gonna Rain — Will To Power</span><span class="s3-c">1988</span></li><li><span class="s3-n">I Want To Be Your Property — Blue Mercedes</span><span class="s3-c">1988</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Pump Up the Volume — M|A|R|R|S</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Say It&#x27;s Gonna Rain — Will To Power</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">Just Got Paid — Johnny Kemp</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Pump Up the Volume">
+    <div class="feat-info">
+      <div class="feat-title">Pump Up the Volume</div>
+      <div class="feat-artist">M|A|R|R|S</div>
+      <div class="feat-meta"><span class="feat-pill">1988</span></div>
+      <p class="feat-rev">Dos grupos del sello 4AD que no se entendían hicieron un solo disco juntos y cambiaron la música de baile británica. El título sale de una frase de Eric B. &amp; Rakim.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Say It&#x27;s Gonna Rain">
+    <div class="feat-info">
+      <div class="feat-title">Say It&#x27;s Gonna Rain</div>
+      <div class="feat-artist">Will To Power</div>
+      <div class="feat-meta"><span class="feat-pill">1988</span></div>
+      <p class="feat-rev">Dos semanas en el número uno para Will to Power, con la voz de Suzi Carr. Fue el primero de sus dos números uno en las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="I Want To Be Your Property">
+    <div class="feat-info">
+      <div class="feat-title">I Want To Be Your Property</div>
+      <div class="feat-artist">Blue Mercedes</div>
+      <div class="feat-meta"><span class="feat-pill">1988</span></div>
+      <p class="feat-rev">El dúo inglés Blue Mercedes pasó cuatro semanas en el número uno. Fue el sencillo de baile más exitoso de 1988.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="So Emotional">
+    <div class="feat-info">
+      <div class="feat-title">So Emotional</div>
+      <div class="feat-artist">Whitney Houston</div>
+      <div class="feat-meta"><span class="feat-pill">1988</span></div>
+      <p class="feat-rev">Whitney Houston con aire de Prince. En las pistas llegó al número uno gracias a la remezcla de Shep Pettibone y Junior Vasquez.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Pink Cadillac">
+    <div class="feat-info">
+      <div class="feat-title">Pink Cadillac</div>
+      <div class="feat-artist">Natalie Cole</div>
+      <div class="feat-meta"><span class="feat-pill">1988</span></div>
+      <p class="feat-rev">Bruce Springsteen la escribió y la dejó en un lado B. Natalie Cole la llevó en 1988 a los diez primeros del Hot 100.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Pump Up the Volume", "M|A|R|R|S", 1988], [2, "Say It's Gonna Rain", "Will To Power", 1988], [3, "I Want To Be Your Property", "Blue Mercedes", 1988], [4, "So Emotional", "Whitney Houston", 1988], [5, "Pink Cadillac", "Natalie Cole", 1988], [6, "Never Gonna Give You Up", "Rick Astley", 1988], [7, "Trouble", "Nia Peeples", 1988], [8, "Looking for a New Love", "Jody Watley", 1988], [9, "Just Got Paid", "Johnny Kemp", 1988], [10, "What Have I Done to Dserve This", "Pet Shop Boys & Dusty Springfield", 1988]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "M|A|R|R|S", "Pump Up the Volume"], ["fc-2", "Will To Power", "Say It's Gonna Rain"], ["fc-3", "Blue Mercedes", "I Want To Be Your Property"], ["fc-4", "Whitney Houston", "So Emotional"], ["fc-5", "Natalie Cole", "Pink Cadillac"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

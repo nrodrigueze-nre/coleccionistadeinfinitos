@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">M People</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">100% Pure Love — Crystal Waters</span><span class="s3-c">2 listas</span></li><li><span class="s3-n">Movin&#x27; On Up — M People</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">A Deeper Love — Aretha Franklin</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="100% Pure Love">
+    <div class="feat-info">
+      <div class="feat-title">100% Pure Love</div>
+      <div class="feat-artist">Crystal Waters</div>
+      <div class="feat-meta"><span class="feat-pill">1994</span></div>
+      <p class="feat-rev">Crystal Waters demostró que no era cantante de un solo éxito. La escribió con los Basement Boys y fue disco de oro en Estados Unidos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Movin&#x27; On Up">
+    <div class="feat-info">
+      <div class="feat-title">Movin&#x27; On Up</div>
+      <div class="feat-artist">M People</div>
+      <div class="feat-meta"><span class="feat-pill">1994</span></div>
+      <p class="feat-rev">El sencillo más vendido de M People, con la voz de Heather Small. Llegó al segundo puesto en el Reino Unido y al número uno de las discotecas en Estados Unidos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="One Night in Heaven">
+    <div class="feat-info">
+      <div class="feat-title">One Night in Heaven</div>
+      <div class="feat-artist">M People</div>
+      <div class="feat-meta"><span class="feat-pill">1994</span></div>
+      <p class="feat-rev">La canción que abrió «Elegant Slumming», el disco más conocido de M People. El video se filmó en Barcelona, Sitges y Montserrat.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="A Deeper Love">
+    <div class="feat-info">
+      <div class="feat-title">A Deeper Love</div>
+      <div class="feat-artist">Aretha Franklin</div>
+      <div class="feat-meta"><span class="feat-pill">1994</span></div>
+      <p class="feat-rev">Aretha Franklin tomó la canción de Clivillés y Cole para «Sister Act 2». Dos semanas en el número uno de las discotecas y quinto puesto en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Love &amp; Happiness">
+    <div class="feat-info">
+      <div class="feat-title">Love &amp; Happiness</div>
+      <div class="feat-artist">River Ocean &amp; India</div>
+      <div class="feat-meta"><span class="feat-pill">1994</span></div>
+      <p class="feat-rev">River Ocean es Louie Vega, sobrino de Héctor Lavoe, y la voz es de La India. El título completo saluda a dos orishas: Yemayá y Ochún.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "100% Pure Love", "Crystal Waters", 1994], [2, "Movin' On Up", "M People", 1994], [3, "One Night in Heaven", "M People", 1994], [4, "A Deeper Love", "Aretha Franklin", 1994], [5, "Love & Happiness", "River Ocean & India", 1994], [6, "I Want You", "Juliet Roberts", 1994], [7, "So Into You", "Michael Watford", 1994], [8, "I Wouldn't Normally Do This Kind of Thing", "Pet Shop Boys", 1994], [9, "I'm Not Over You", "CeCe Peniston", 1994], [10, "I'll Take You There", "General Public", 1994]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Crystal Waters", "100% Pure Love"], ["fc-2", "M People", "Movin' On Up"], ["fc-3", "M People", "One Night in Heaven"], ["fc-4", "Aretha Franklin", "A Deeper Love"], ["fc-5", "River Ocean & India", "Love & Happiness"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

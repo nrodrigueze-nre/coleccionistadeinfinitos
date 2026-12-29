@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Showing Out (Get Fresh At the Weekend) — Mel &amp; Kim</span><span class="s3-c">1987</span></li><li><span class="s3-n">Musique Non Stop — Kraftwerk</span><span class="s3-c">1987</span></li><li><span class="s3-n">Come Go with Me — Exposé</span><span class="s3-c">1987</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Come Go with Me — Exposé</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Showing Out (Get Fresh At the Weekend)">
+    <div class="feat-info">
+      <div class="feat-title">Showing Out (Get Fresh At the Weekend)</div>
+      <div class="feat-artist">Mel &amp; Kim</div>
+      <div class="feat-meta"><span class="feat-pill">1987</span></div>
+      <p class="feat-rev">El primer sencillo de las hermanas Mel y Kim Appleby. Llegó al tercer puesto en el Reino Unido y fue número uno en cuatro países de Europa.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Musique Non Stop">
+    <div class="feat-info">
+      <div class="feat-title">Musique Non Stop</div>
+      <div class="feat-artist">Kraftwerk</div>
+      <div class="feat-meta"><span class="feat-pill">1987</span></div>
+      <p class="feat-rev">Después de inventar medio sonido electrónico, Kraftwerk llegó con esta al número uno de las discotecas de Estados Unidos por primera vez.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Come Go with Me">
+    <div class="feat-info">
+      <div class="feat-title">Come Go with Me</div>
+      <div class="feat-artist">Exposé</div>
+      <div class="feat-meta"><span class="feat-pill">1987</span></div>
+      <p class="feat-rev">Lewis Martineé la escribió y la produjo en Miami para Exposé, con Jeanette Jurado en la voz principal.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Strangelove">
+    <div class="feat-info">
+      <div class="feat-title">Strangelove</div>
+      <div class="feat-artist">Depeche Mode</div>
+      <div class="feat-meta"><span class="feat-pill">1987</span></div>
+      <p class="feat-rev">El primero de los nueve números uno de Depeche Mode en la lista de baile de Estados Unidos. Se quedó tres semanas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="How Soon We Forget">
+    <div class="feat-info">
+      <div class="feat-title">How Soon We Forget</div>
+      <div class="feat-artist">Colonel Abrams</div>
+      <div class="feat-meta"><span class="feat-pill">1987</span></div>
+      <p class="feat-rev">El último de los cuatro números uno de Colonel Abrams en las discotecas, y su mayor éxito en R&amp;B, donde llegó al sexto puesto.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Showing Out (Get Fresh At the Weekend)", "Mel & Kim", 1987], [2, "Musique Non Stop", "Kraftwerk", 1987], [3, "Come Go with Me", "Exposé", 1987], [4, "Strangelove", "Depeche Mode", 1987], [5, "How Soon We Forget", "Colonel Abrams", 1987], [6, "Someone Like You", "Sylvester", 1987], [7, "Heartache", "Pepsi & Shirlie", 1987], [8, "Certain Things Are Likely", "Kissing the Pink", 1987], [9, "Looking for a New Love", "Jody Watley", 1987], [10, "Control", "Janet Jackson", 1987]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Mel & Kim", "Showing Out (Get Fresh At the Weekend)"], ["fc-2", "Kraftwerk", "Musique Non Stop"], ["fc-3", "Exposé", "Come Go with Me"], ["fc-4", "Depeche Mode", "Strangelove"], ["fc-5", "Colonel Abrams", "How Soon We Forget"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

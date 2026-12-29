@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">C+C Music Factory</span><span class="s3-c">2</span></li><li><span class="s3-n">Black Box</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Gonna Make You Sweat — C+C Music Factory</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Gypsy Woman — Crystal Waters</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Strike It Up — Black Box</span><span class="s3-c">3 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Gonna Make You Sweat">
+    <div class="feat-info">
+      <div class="feat-title">Gonna Make You Sweat</div>
+      <div class="feat-artist">C+C Music Factory</div>
+      <div class="feat-meta"><span class="feat-pill">1991</span></div>
+      <p class="feat-rev">«Everybody dance now»: la voz es de Martha Wash, aunque en el video se vea a otra. Cinco semanas en el número uno de las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="I Don&#x27;t Know Anybody Else">
+    <div class="feat-info">
+      <div class="feat-title">I Don&#x27;t Know Anybody Else</div>
+      <div class="feat-artist">Black Box</div>
+      <div class="feat-meta"><span class="feat-pill">1991</span></div>
+      <p class="feat-rev">Otra vez Martha Wash sin crédito: en el video de los italianos Black Box, la modelo Katrin Quinol movía los labios. Fue número uno en las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Another Sleepless Night">
+    <div class="feat-info">
+      <div class="feat-title">Another Sleepless Night</div>
+      <div class="feat-artist">Shawn Christopher</div>
+      <div class="feat-meta"><span class="feat-pill">1991</span></div>
+      <p class="feat-rev">El primero de los dos números uno de Shawn Christopher, de Chicago, la misma voz de «French Kiss» en Estados Unidos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Gypsy Woman">
+    <div class="feat-info">
+      <div class="feat-title">Gypsy Woman</div>
+      <div class="feat-artist">Crystal Waters</div>
+      <div class="feat-meta"><span class="feat-pill">1991</span></div>
+      <p class="feat-rev">Crystal Waters la escribió por una mujer de la calle que cantaba góspel en una esquina de Washington, siempre maquillada. El «la da dee» se quedó para siempre.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Strike It Up">
+    <div class="feat-info">
+      <div class="feat-title">Strike It Up</div>
+      <div class="feat-artist">Black Box</div>
+      <div class="feat-meta"><span class="feat-pill">1991</span></div>
+      <p class="feat-rev">Black Box con el rapero Stepz y, otra vez, Martha Wash en la voz. Ella demandó por no aparecer en los créditos, y la disquera terminó pagándole. Llegó al octavo puesto del Hot 100.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Gonna Make You Sweat", "C+C Music Factory", 1991], [2, "I Don't Know Anybody Else", "Black Box", 1991], [3, "Another Sleepless Night", "Shawn Christopher", 1991], [4, "Gypsy Woman", "Crystal Waters", 1991], [5, "Strike It Up", "Black Box", 1991], [6, "Power of Love", "Deee-Lite", 1991], [7, "Here We Go", "C+C Music Factory", 1991], [8, "Let The Beat Hit 'Em", "Lisa Lisa & Cult Jam", 1991], [9, "Justify My Love", "Madonna", 1991], [10, "Where Love Lives", "Alison Limerick", 1991]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "C+C Music Factory", "Gonna Make You Sweat"], ["fc-2", "Black Box", "I Don't Know Anybody Else"], ["fc-3", "Shawn Christopher", "Another Sleepless Night"], ["fc-4", "Crystal Waters", "Gypsy Woman"], ["fc-5", "Black Box", "Strike It Up"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

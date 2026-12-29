@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Prince</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">When Doves Cry — Prince</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Jump (For My Love) — The Pointer Sisters</span><span class="s3-c">3 listas</span></li><li><span class="s3-n">Let&#x27;s Go Crazy — Prince</span><span class="s3-c">2 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Jump (For My Love)">
+    <div class="feat-info">
+      <div class="feat-title">Jump (For My Love)</div>
+      <div class="feat-artist">The Pointer Sisters</div>
+      <div class="feat-meta"><span class="feat-pill">1984</span></div>
+      <p class="feat-rev">June Pointer lleva la voz principal en el sencillo de baile más vendido de 1984 en Estados Unidos. En las discotecas se vendía junto con «Automatic» y «I Need You».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="The Glamorous Life">
+    <div class="feat-info">
+      <div class="feat-title">The Glamorous Life</div>
+      <div class="feat-artist">Sheila E.</div>
+      <div class="feat-meta"><span class="feat-pill">1984</span></div>
+      <p class="feat-rev">Prince la escribió y Sheila E. la hizo suya desde los timbales. Fue número uno en las discotecas y séptima en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="When Doves Cry">
+    <div class="feat-info">
+      <div class="feat-title">When Doves Cry</div>
+      <div class="feat-artist">Prince</div>
+      <div class="feat-meta"><span class="feat-pill">1984</span></div>
+      <p class="feat-rev">Prince la escribió de un día para otro porque al director de «Purple Rain» le faltaba una canción. Fue su primer número uno en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="White Horse">
+    <div class="feat-info">
+      <div class="feat-title">White Horse</div>
+      <div class="feat-artist">Laid Back</div>
+      <div class="feat-meta"><span class="feat-pill">1984</span></div>
+      <p class="feat-rev">En Europa era el lado B de «Sunshine Reggae». En Estados Unidos los DJ le dieron la vuelta al disco, y los daneses Laid Back pasaron tres semanas en el número uno.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Din Daa Daa">
+    <div class="feat-info">
+      <div class="feat-title">Din Daa Daa</div>
+      <div class="feat-artist">George Kranz</div>
+      <div class="feat-meta"><span class="feat-pill">1984</span></div>
+      <p class="feat-rev">Un baterista alemán que canta los golpes antes de tocarlos. George Kranz fue número uno dos semanas, y desde entonces la han usado M|A|R|R|S, Flo Rida y The Roots.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Jump (For My Love)", "The Pointer Sisters", 1984], [2, "The Glamorous Life", "Sheila E.", 1984], [3, "When Doves Cry", "Prince", 1984], [4, "White Horse", "Laid Back", 1984], [5, "Din Daa Daa", "George Kranz", 1984], [6, "Give Me Tonight", "Shannon", 1984], [7, "Let's Go Crazy", "Prince", 1984], [8, "Beat Box", "Art of Noise", 1984], [9, "Black Stations/White Stations", "M & M Project", 1984], [10, "Karma Chameleon", "Culture Club", 1984]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "The Pointer Sisters", "Jump (For My Love)"], ["fc-2", "Sheila E.", "The Glamorous Life"], ["fc-3", "Prince", "When Doves Cry"], ["fc-4", "Laid Back", "White Horse"], ["fc-5", "George Kranz", "Din Daa Daa"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Supermodel (You Better Work) — RuPaul</span><span class="s3-c">1993</span></li><li><span class="s3-n">I&#x27;m Gonna Get You — Bizarre Inc</span><span class="s3-c">1993</span></li><li><span class="s3-n">It&#x27;s Gonna Be a Lovely Day — The S.O.U.L. S.Y.S.T.E.M.</span><span class="s3-c">1993</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Show Me Love — Robin S.</span><span class="s3-c">6 listas</span></li><li><span class="s3-n">Supermodel (You Better Work) — RuPaul</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">I&#x27;m Gonna Get You — Bizarre Inc</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Supermodel (You Better Work)">
+    <div class="feat-info">
+      <div class="feat-title">Supermodel (You Better Work)</div>
+      <div class="feat-artist">RuPaul</div>
+      <div class="feat-meta"><span class="feat-pill">1993</span></div>
+      <p class="feat-rev">RuPaul le enseñó al mundo a desfilar: «You better work». Kurt Cobain la mencionó entre sus canciones favoritas de 1993.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="I&#x27;m Gonna Get You">
+    <div class="feat-info">
+      <div class="feat-title">I&#x27;m Gonna Get You</div>
+      <div class="feat-artist">Bizarre Inc</div>
+      <div class="feat-meta"><span class="feat-pill">1993</span></div>
+      <p class="feat-rev">Los ingleses Bizarre Inc con la voz de Angie Brown, que canta dos versos de «Love's Gonna Get You», de Jocelyn Brown. Fue número uno en las discotecas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="It&#x27;s Gonna Be a Lovely Day">
+    <div class="feat-info">
+      <div class="feat-title">It&#x27;s Gonna Be a Lovely Day</div>
+      <div class="feat-artist">The S.O.U.L. S.Y.S.T.E.M.</div>
+      <div class="feat-meta"><span class="feat-pill">1993</span></div>
+      <p class="feat-rev">Es «Lovely Day», de Bill Withers, en versión house para «The Bodyguard». Al frente del grupo estaba Michelle Visage, que hoy es jurado de «RuPaul's Drag Race».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Show Me Love">
+    <div class="feat-info">
+      <div class="feat-title">Show Me Love</div>
+      <div class="feat-artist">Robin S.</div>
+      <div class="feat-meta"><span class="feat-pill">1993</span></div>
+      <p class="feat-rev">Salió en 1990 y pasó inadvertida. El sueco StoneBridge la remezcló en 1992 y la convirtió en uno de los grandes himnos del house.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Love U More">
+    <div class="feat-info">
+      <div class="feat-title">Love U More</div>
+      <div class="feat-artist">Sunscreem</div>
+      <div class="feat-meta"><span class="feat-pill">1993</span></div>
+      <p class="feat-rev">Una de las primeras canciones de techno en entrar a las 40 primeras de Estados Unidos. Los ingleses Sunscreem pasaron dos semanas en el número uno de las discotecas.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Supermodel (You Better Work)", "RuPaul", 1993], [2, "I'm Gonna Get You", "Bizarre Inc", 1993], [3, "It's Gonna Be a Lovely Day", "The S.O.U.L. S.Y.S.T.E.M.", 1993], [4, "Show Me Love", "Robin S.", 1993], [5, "Love U More", "Sunscreem", 1993], [6, "Don't You Want Me", "FELIX", 1993], [7, "Gonna Get Back To You", "Maw & Co. & Xaviera Gold", 1993], [8, "Tubale", "Warning", 1993], [9, "Can't Get Enough of Your Love", "Taylor Dayne", 1993], [10, "I'm Every Woman", "Whitney Houston", 1993]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "RuPaul", "Supermodel (You Better Work)"], ["fc-2", "Bizarre Inc", "I'm Gonna Get You"], ["fc-3", "The S.O.U.L. S.Y.S.T.E.M.", "It's Gonna Be a Lovely Day"], ["fc-4", "Robin S.", "Show Me Love"], ["fc-5", "Sunscreem", "Love U More"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

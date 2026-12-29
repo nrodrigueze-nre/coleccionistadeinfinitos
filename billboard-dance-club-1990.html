@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">D Mob &amp; Cathy Dennis</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Groove Is in the Heart — Deee-Lite</span><span class="s3-c">6 listas</span></li><li><span class="s3-n">The Power — Snap!</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Rhythm Nation — Janet Jackson</span><span class="s3-c">2 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Groove Is in the Heart">
+    <div class="feat-info">
+      <div class="feat-title">Groove Is in the Heart</div>
+      <div class="feat-artist">Deee-Lite</div>
+      <div class="feat-meta"><span class="feat-pill">1990</span></div>
+      <p class="feat-rev">El primer sencillo de Deee-Lite, con un video psicodélico y Bootsy Collins de invitado. Fue número uno en Australia y es un clásico de cualquier pista.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="The Power">
+    <div class="feat-info">
+      <div class="feat-title">The Power</div>
+      <div class="feat-artist">Snap!</div>
+      <div class="feat-meta"><span class="feat-pill">1990</span></div>
+      <p class="feat-rev">Turbo B rapea, Penny Ford canta y el grito es de Jocelyn Brown. Fue número uno en el Reino Unido y segunda en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="All Around the World">
+    <div class="feat-info">
+      <div class="feat-title">All Around the World</div>
+      <div class="feat-artist">Lisa Stansfield</div>
+      <div class="feat-meta"><span class="feat-pill">1990</span></div>
+      <p class="feat-rev">Lisa Stansfield la escribió con Ian Devaney y Andy Morris. Fue número uno en el Reino Unido y tercera en Estados Unidos.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Rhythm Nation">
+    <div class="feat-info">
+      <div class="feat-title">Rhythm Nation</div>
+      <div class="feat-artist">Janet Jackson</div>
+      <div class="feat-meta"><span class="feat-pill">1990</span></div>
+      <p class="feat-rev">Janet Jackson quiso hablar de los problemas sociales sin dejar de bailar. Fue número uno en R&amp;B y en las discotecas, y segunda en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Love On Top Of Love (Killer Kiss)">
+    <div class="feat-info">
+      <div class="feat-title">Love On Top Of Love (Killer Kiss)</div>
+      <div class="feat-artist">Grace Jones</div>
+      <div class="feat-meta"><span class="feat-pill">1990</span></div>
+      <p class="feat-rev">Grace Jones la escribió con Clivillés y Cole, los de C+C Music Factory, que la produjeron. Dos semanas en el número uno en diciembre de 1989.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Groove Is in the Heart", "Deee-Lite", 1990], [2, "The Power", "Snap!", 1990], [3, "All Around the World", "Lisa Stansfield", 1990], [4, "Rhythm Nation", "Janet Jackson", 1990], [5, "Love On Top Of Love (Killer Kiss)", "Grace Jones", 1990], [6, "C'mon and Get My Love", "D Mob & Cathy Dennis", 1990], [7, "That's the Way of the World", "D Mob & Cathy Dennis", 1990], [8, "Two to Make It Right", "Seduction", 1990], [9, "Get Up! (Before the Night Is Over)", "Technotronic", 1990], [10, "Let The Rhythm Pump", "Doug Lazy", 1990]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Deee-Lite", "Groove Is in the Heart"], ["fc-2", "Snap!", "The Power"], ["fc-3", "Lisa Stansfield", "All Around the World"], ["fc-4", "Janet Jackson", "Rhythm Nation"], ["fc-5", "Grace Jones", "Love On Top Of Love (Killer Kiss)"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

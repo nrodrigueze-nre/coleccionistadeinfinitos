@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Never You Done That — General Public</span><span class="s3-c">1985</span></li><li><span class="s3-n">Loveride — Nuance &amp; Vikki Love</span><span class="s3-c">1985</span></li><li><span class="s3-n">Like a Virgin — Madonna</span><span class="s3-c">1985</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Smalltown Boy — Bronski Beat</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Like a Virgin — Madonna</span><span class="s3-c">3 listas</span></li><li><span class="s3-n">Oh Sheila — Ready for the World</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Never You Done That">
+    <div class="feat-info">
+      <div class="feat-title">Never You Done That</div>
+      <div class="feat-artist">General Public</div>
+      <div class="feat-meta"><span class="feat-pill">1985</span></div>
+      <p class="feat-rev">General Public nació en Birmingham cuando Dave Wakeling y Ranking Roger dejaron The Beat. Esta es de su primer disco.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Loveride">
+    <div class="feat-info">
+      <div class="feat-title">Loveride</div>
+      <div class="feat-artist">Nuance &amp; Vikki Love</div>
+      <div class="feat-meta"><span class="feat-pill">1985</span></div>
+      <p class="feat-rev">Ron Dean Miller la escribió y la produjo, con la voz de Vikki Love. Un suspiro de ella terminó en «Pump Up the Volume», de M|A|R|R|S.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Like a Virgin">
+    <div class="feat-info">
+      <div class="feat-title">Like a Virgin</div>
+      <div class="feat-artist">Madonna</div>
+      <div class="feat-meta"><span class="feat-pill">1985</span></div>
+      <p class="feat-rev">Madonna con producción de Nile Rodgers. Además de llenar las pistas, fue su primer número uno en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Neutron Dance">
+    <div class="feat-info">
+      <div class="feat-title">Neutron Dance</div>
+      <div class="feat-artist">The Pointer Sisters</div>
+      <div class="feat-meta"><span class="feat-pill">1985</span></div>
+      <p class="feat-rev">Las Pointer Sisters la tenían en un disco de 1983, pero explotó cuando sonó en la película «Beverly Hills Cop».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="We Are the Young">
+    <div class="feat-info">
+      <div class="feat-title">We Are the Young</div>
+      <div class="feat-artist">Dan Hartman</div>
+      <div class="feat-meta"><span class="feat-pill">1985</span></div>
+      <p class="feat-rev">El tercer y último número uno de Dan Hartman en la lista de baile. Es del mismo disco que «I Can Dream About You».</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Never You Done That", "General Public", 1985], [2, "Loveride", "Nuance & Vikki Love", 1985], [3, "Like a Virgin", "Madonna", 1985], [4, "Neutron Dance", "The Pointer Sisters", 1985], [5, "We Are the Young", "Dan Hartman", 1985], [6, "Lover Boy", "Billy Ocean", 1985], [7, "Rainforest", "Paul Hardcastle", 1985], [8, "Smalltown Boy", "Bronski Beat", 1985], [9, "Oh Sheila", "Ready for the World", 1985], [10, "Come Inside", "Fancy", 1985]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "General Public", "Never You Done That"], ["fc-2", "Nuance & Vikki Love", "Loveride"], ["fc-3", "Madonna", "Like a Virgin"], ["fc-4", "The Pointer Sisters", "Neutron Dance"], ["fc-5", "Dan Hartman", "We Are the Young"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

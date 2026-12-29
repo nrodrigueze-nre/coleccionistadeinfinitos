@@ -68,3 +68,9 @@
 - 2019 #3: Louis Bell es el productor; la artista es solo Halsey. 2019 #6: Steve Mac es coautor; los artistas son Marshmello y Bastille.
 - 2023 #5: con The Weeknd y 21 Savage (opcional). 2023 #6: con Selena Gomez (opcional). 2023 #7: con Ariana Grande (opcional). 2023 #10: falta Bebe Rexha.
 - 2025 #8: falta Morgan Wallen; en 2024 sí lo tienes.
+- Dance 1980 #2: «Right in the Socket» solo llegó al 11 en la lista de baile; la que fue número 1 es «The Second Time Around», del mismo disco. Revisar.
+- Dance 1980 #5: «Stomp» → «Stomp!».
+- Dance 1981 #4: el artista es The Jacksons, no The Jackson 5.
+- Dance 1983 #4: «Rock It» → «Rockit».
+- Dance 1985 #1: «Never You Done That» no pasó del 13 en la lista de baile; es raro que abra el año. Revisar.
+- Dance 1994 #2: «Movin' On Up» → «Moving On Up».

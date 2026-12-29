@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Donna Summer</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Last Dance — Donna Summer</span><span class="s3-c">2 listas</span></li><li><span class="s3-n">Boogie Oogie Oogie — A Taste of Honey</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Last Dance">
+    <div class="feat-info">
+      <div class="feat-title">Last Dance</div>
+      <div class="feat-artist">Donna Summer</div>
+      <div class="feat-meta"><span class="feat-pill">1978</span></div>
+      <p class="feat-rev">De la película «Thank God It's Friday», escrita por Paul Jabara. Ganó el Óscar, el Globo de Oro y un Grammy para Donna Summer.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Dance, Dance, Dance">
+    <div class="feat-info">
+      <div class="feat-title">Dance, Dance, Dance</div>
+      <div class="feat-artist">Chic</div>
+      <div class="feat-meta"><span class="feat-pill">1978</span></div>
+      <p class="feat-rev">El primer sencillo de Chic, con Luther Vandross en los coros. El «yowsah, yowsah, yowsah» viene de un locutor de radio de los años veinte.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Dance (Disco Heat)">
+    <div class="feat-info">
+      <div class="feat-title">Dance (Disco Heat)</div>
+      <div class="feat-artist">Sylvester</div>
+      <div class="feat-meta"><span class="feat-pill">1978</span></div>
+      <p class="feat-rev">Salió en el mismo vinilo que «You Make Me Feel (Mighty Real)», y juntas pasaron seis semanas en el número uno. Los coros son de Two Tons O' Fun, las futuras Weather Girls.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="If My Friends Could See Me Now">
+    <div class="feat-info">
+      <div class="feat-title">If My Friends Could See Me Now</div>
+      <div class="feat-artist">Linda Clifford</div>
+      <div class="feat-meta"><span class="feat-pill">1978</span></div>
+      <p class="feat-rev">Viene del musical de Broadway «Sweet Charity», de 1966. Linda Clifford, que había sido Miss Nueva York, la llevó a las discotecas en el sello de Curtis Mayfield.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Once Upon A Time">
+    <div class="feat-info">
+      <div class="feat-title">Once Upon A Time</div>
+      <div class="feat-artist">Donna Summer</div>
+      <div class="feat-meta"><span class="feat-pill">1978</span></div>
+      <p class="feat-rev">No es una canción sino un disco doble entero: la historia de la Cenicienta contada en clave disco. En las discotecas sonaba completo y llegó así al número uno.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Last Dance", "Donna Summer", 1978], [2, "Dance, Dance, Dance", "Chic", 1978], [3, "Dance (Disco Heat)", "Sylvester", 1978], [4, "If My Friends Could See Me Now", "Linda Clifford", 1978], [5, "Once Upon A Time", "Donna Summer", 1978], [6, "Souvenirs", "Voyage", 1978], [7, "Supernature", "Cerrone", 1978], [8, "Dance Little Dreamer", "Bionic Boogie", 1978], [9, "Boogie Oogie Oogie", "A Taste of Honey", 1978], [10, "Come into My Heart / Good Loving", "USA-European Connection", 1978]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Donna Summer", "Last Dance"], ["fc-2", "Chic", "Dance, Dance, Dance"], ["fc-3", "Sylvester", "Dance (Disco Heat)"], ["fc-4", "Linda Clifford", "If My Friends Could See Me Now"], ["fc-5", "Donna Summer", "Once Upon A Time"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

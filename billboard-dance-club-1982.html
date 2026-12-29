@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Glad to Know You — Chaz Jankel</span><span class="s3-c">1982</span></li><li><span class="s3-n">Controversy — Prince</span><span class="s3-c">1982</span></li><li><span class="s3-n">You&#x27;re the One for Me — D-Train</span><span class="s3-c">1982</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Don&#x27;t You Want Me — The Human League</span><span class="s3-c">8 listas</span></li><li><span class="s3-n">Tainted Love — Soft Cell</span><span class="s3-c">7 listas</span></li><li><span class="s3-n">You&#x27;re the One for Me — D-Train</span><span class="s3-c">2 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Glad to Know You">
+    <div class="feat-info">
+      <div class="feat-title">Glad to Know You</div>
+      <div class="feat-artist">Chaz Jankel</div>
+      <div class="feat-meta"><span class="feat-pill">1982</span></div>
+      <p class="feat-rev">Chaz Jankel tocaba el teclado y la guitarra con Ian Dury and the Blockheads. En solitario pasó siete semanas en el número uno y firmó la canción de baile del año.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Controversy">
+    <div class="feat-info">
+      <div class="feat-title">Controversy</div>
+      <div class="feat-artist">Prince</div>
+      <div class="feat-meta"><span class="feat-pill">1982</span></div>
+      <p class="feat-rev">Prince se ríe de la gente que se pregunta si es blanco o negro, gay o heterosexual. Fue el primero de sus siete números uno en la lista de baile.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="You&#x27;re the One for Me">
+    <div class="feat-info">
+      <div class="feat-title">You&#x27;re the One for Me</div>
+      <div class="feat-artist">D-Train</div>
+      <div class="feat-meta"><span class="feat-pill">1982</span></div>
+      <p class="feat-rev">El primer sencillo de D Train, es decir, James Williams en la voz y Hubert Eaves III en los teclados. Fue número uno, y The Prodigy la usó años después en «Girls».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="In the Name of Love">
+    <div class="feat-info">
+      <div class="feat-title">In the Name of Love</div>
+      <div class="feat-artist">Thompson Twins</div>
+      <div class="feat-meta"><span class="feat-pill">1982</span></div>
+      <p class="feat-rev">Cinco semanas en el número uno de las discotecas para los ingleses Thompson Twins, que entonces eran siete.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Don&#x27;t You Want Me">
+    <div class="feat-info">
+      <div class="feat-title">Don&#x27;t You Want Me</div>
+      <div class="feat-artist">The Human League</div>
+      <div class="feat-meta"><span class="feat-pill">1982</span></div>
+      <p class="feat-rev">The Human League con sintetizadores y una historia contada a dos voces. También fue número uno del Hot 100, por tres semanas.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Glad to Know You", "Chaz Jankel", 1982], [2, "Controversy", "Prince", 1982], [3, "You're the One for Me", "D-Train", 1982], [4, "In the Name of Love", "Thompson Twins", 1982], [5, "Don't You Want Me", "The Human League", 1982], [6, "Situation", "Yazoo", 1982], [7, "Don't Come Crying To Me", "Linda Clifford", 1982], [8, "You Can", "Madleen Kane", 1982], [9, "Tainted Love", "Soft Cell", 1982], [10, "Murphy's Law", "Cheri", 1982]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Chaz Jankel", "Glad to Know You"], ["fc-2", "Prince", "Controversy"], ["fc-3", "D-Train", "You're the One for Me"], ["fc-4", "Thompson Twins", "In the Name of Love"], ["fc-5", "The Human League", "Don't You Want Me"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

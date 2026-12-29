@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">That&#x27;s Where the Happy People Go — The Trammps</span><span class="s3-c">1976</span></li><li><span class="s3-n">I Love Music (Part 1) — The O’Jays</span><span class="s3-c">1976</span></li><li><span class="s3-n">Love Hangover — Diana Ross</span><span class="s3-c">1976</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Love Hangover — Diana Ross</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">More, More, More — The Andrea True Connection</span><span class="s3-c">1 lista</span></li><li><span class="s3-n">You Should Be Dancing — Bee Gees</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="That&#x27;s Where the Happy People Go">
+    <div class="feat-info">
+      <div class="feat-title">That&#x27;s Where the Happy People Go</div>
+      <div class="feat-artist">The Trammps</div>
+      <div class="feat-meta"><span class="feat-pill">1976</span></div>
+      <p class="feat-rev">Dos semanas en el número uno de la lista disco en mayo de 1976. Es de The Trammps, el grupo de Filadelfia que después haría «Disco Inferno».</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="I Love Music (Part 1)">
+    <div class="feat-info">
+      <div class="feat-title">I Love Music (Part 1)</div>
+      <div class="feat-artist">The O’Jays</div>
+      <div class="feat-meta"><span class="feat-pill">1976</span></div>
+      <p class="feat-rev">Gamble y Huff en su mejor momento, con bongós al comienzo y casi siete minutos de duración. Ocho semanas en el número uno de la lista disco.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Love Hangover">
+    <div class="feat-info">
+      <div class="feat-title">Love Hangover</div>
+      <div class="feat-artist">Diana Ross</div>
+      <div class="feat-meta"><span class="feat-pill">1976</span></div>
+      <p class="feat-rev">Empieza como balada y a mitad de camino se vuelve disco. El productor Hal Davis mandó instalar una luz estroboscópica en el estudio para que Diana Ross se metiera en ambiente.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="More, More, More">
+    <div class="feat-info">
+      <div class="feat-title">More, More, More</div>
+      <div class="feat-artist">The Andrea True Connection</div>
+      <div class="feat-meta"><span class="feat-pill">1976</span></div>
+      <p class="feat-rev">La canción insignia de Andrea True, escrita y producida por Gregg Diamond. Llegó al cuarto puesto del Hot 100 y al número uno en Canadá.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Mighty High">
+    <div class="feat-info">
+      <div class="feat-title">Mighty High</div>
+      <div class="feat-artist">Mighty Clouds Of Joy</div>
+      <div class="feat-meta"><span class="feat-pill">1976</span></div>
+      <p class="feat-rev">Un cuarteto de góspel de Los Ángeles en el número uno de las discotecas. The Mighty Clouds of Joy cantaban juntos desde 1959.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "That's Where the Happy People Go", "The Trammps", 1976], [2, "I Love Music (Part 1)", "The O’Jays", 1976], [3, "Love Hangover", "Diana Ross", 1976], [4, "More, More, More", "The Andrea True Connection", 1976], [5, "Mighty High", "Mighty Clouds Of Joy", 1976], [6, "You Should Be Dancing", "Bee Gees", 1976], [7, "Ten Percent", "Double Exposure", 1976], [8, "Turn the Beat Around", "Vicki Sue Robinson", 1976], [9, "Heaven Must Be Missing an Angel", "Tavares", 1976], [10, "Could It Be Magic", "Donna Summer", 1976]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "The Trammps", "That's Where the Happy People Go"], ["fc-2", "The O’Jays", "I Love Music (Part 1)"], ["fc-3", "Diana Ross", "Love Hangover"], ["fc-4", "The Andrea True Connection", "More, More, More"], ["fc-5", "Mighty Clouds Of Joy", "Mighty High"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

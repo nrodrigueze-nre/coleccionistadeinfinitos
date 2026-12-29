@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Artistas con más canciones</h4><ol><li><span class="s3-n">Donna Summer</span><span class="s3-c">2</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">I Will Survive — Gloria Gaynor</span><span class="s3-c">7 listas</span></li><li><span class="s3-n">Le Freak — Chic</span><span class="s3-c">5 listas</span></li><li><span class="s3-n">Y.M.C.A. — Village People</span><span class="s3-c">4 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Hot Stuff">
+    <div class="feat-info">
+      <div class="feat-title">Hot Stuff</div>
+      <div class="feat-artist">Donna Summer</div>
+      <div class="feat-meta"><span class="feat-pill">1979</span></div>
+      <p class="feat-rev">Donna Summer se acercó al rock con el solo de guitarra de Jeff «Skunk» Baxter, que venía de The Doobie Brothers. Fue número uno en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Le Freak">
+    <div class="feat-info">
+      <div class="feat-title">Le Freak</div>
+      <div class="feat-artist">Chic</div>
+      <div class="feat-meta"><span class="feat-pill">1979</span></div>
+      <p class="feat-rev">Nile Rodgers y Bernard Edwards la escribieron la noche en que no los dejaron entrar a Studio 54. Vendió siete millones de copias.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Dancer">
+    <div class="feat-info">
+      <div class="feat-title">Dancer</div>
+      <div class="feat-artist">Gino Soccio</div>
+      <div class="feat-meta"><span class="feat-pill">1979</span></div>
+      <p class="feat-rev">Seis semanas en el número uno de la lista disco para el canadiense Gino Soccio, de Montreal. Fue su única canción en el Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="MacArthur Park">
+    <div class="feat-info">
+      <div class="feat-title">MacArthur Park</div>
+      <div class="feat-artist">Donna Summer</div>
+      <div class="feat-meta"><span class="feat-pill">1979</span></div>
+      <p class="feat-rev">Jimmy Webb la escribió y la estrenó en 1968 el actor Richard Harris. Diez años después Donna Summer la volvió disco y llegó con ella al número uno del Hot 100.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="I Will Survive">
+    <div class="feat-info">
+      <div class="feat-title">I Will Survive</div>
+      <div class="feat-artist">Gloria Gaynor</div>
+      <div class="feat-meta"><span class="feat-pill">1979</span></div>
+      <p class="feat-rev">Gloria Gaynor cantó el himno de todo el que ha salido adelante después de una ruptura. Ganó el único Grammy que se entregó a una grabación disco.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Hot Stuff", "Donna Summer", 1979], [2, "Le Freak", "Chic", 1979], [3, "Dancer", "Gino Soccio", 1979], [4, "MacArthur Park", "Donna Summer", 1979], [5, "I Will Survive", "Gloria Gaynor", 1979], [6, "He's the Greatest Dancer", "Sister Sledge", 1979], [7, "Born to Be Alive", "Patrick Hernandez", 1979], [8, "The Boss", "Diana Ross", 1979], [9, "Y.M.C.A.", "Village People", 1979], [10, "Da Ya Think I'm Sexy?", "Rod Stewart", 1979]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Donna Summer", "Hot Stuff"], ["fc-2", "Chic", "Le Freak"], ["fc-3", "Gino Soccio", "Dancer"], ["fc-4", "Donna Summer", "MacArthur Park"], ["fc-5", "Gloria Gaynor", "I Will Survive"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

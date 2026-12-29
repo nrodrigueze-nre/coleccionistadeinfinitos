@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">Melody Of Love (Wanna Be Loved) — Donna Summer</span><span class="s3-c">1995</span></li><li><span class="s3-n">Everybody Be Somebody — Ruffneck &amp; Yavahn</span><span class="s3-c">1995</span></li><li><span class="s3-n">Bedtime Story — Madonna</span><span class="s3-c">1995</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">The Bomb (These Sounds Fall Into My Mind) — The Bucketheads</span><span class="s3-c">6 listas</span></li><li><span class="s3-n">Fantasy — Mariah Carey</span><span class="s3-c">5 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="Melody Of Love (Wanna Be Loved)">
+    <div class="feat-info">
+      <div class="feat-title">Melody Of Love (Wanna Be Loved)</div>
+      <div class="feat-artist">Donna Summer</div>
+      <div class="feat-meta"><span class="feat-pill">1995</span></div>
+      <p class="feat-rev">El décimo número uno de Donna Summer en las discotecas, casi veinte años después del primero. La escribió con Clivillés y Cole.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Everybody Be Somebody">
+    <div class="feat-info">
+      <div class="feat-title">Everybody Be Somebody</div>
+      <div class="feat-artist">Ruffneck &amp; Yavahn</div>
+      <div class="feat-meta"><span class="feat-pill">1995</span></div>
+      <p class="feat-rev">Tres semanas en el número uno con un fragmento de «Bostich», de los suizos Yello. La voz es de Joanne «Yavahn» Thomas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Bedtime Story">
+    <div class="feat-info">
+      <div class="feat-title">Bedtime Story</div>
+      <div class="feat-artist">Madonna</div>
+      <div class="feat-meta"><span class="feat-pill">1995</span></div>
+      <p class="feat-rev">La letra es de Björk, que no era muy fanática de Madonna y dudó antes de aceptar. Es una de sus canciones más experimentales.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Too Many Fish">
+    <div class="feat-info">
+      <div class="feat-title">Too Many Fish</div>
+      <div class="feat-artist">Frankie Knuckles &amp; Adeva</div>
+      <div class="feat-meta"><span class="feat-pill">1995</span></div>
+      <p class="feat-rev">Frankie Knuckles, al que llaman el padrino del house, con la voz de Adeva. Fue número uno en junio de 1995.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="The Bomb (These Sounds Fall Into My Mind)">
+    <div class="feat-info">
+      <div class="feat-title">The Bomb (These Sounds Fall Into My Mind)</div>
+      <div class="feat-artist">The Bucketheads</div>
+      <div class="feat-meta"><span class="feat-pill">1995</span></div>
+      <p class="feat-rev">Kenny «Dope» González la armó con «Street Player», de Chicago. Fue quinta en el Reino Unido, y Guy Ritchie codirigió el video.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "Melody Of Love (Wanna Be Loved)", "Donna Summer", 1995], [2, "Everybody Be Somebody", "Ruffneck & Yavahn", 1995], [3, "Bedtime Story", "Madonna", 1995], [4, "Too Many Fish", "Frankie Knuckles & Adeva", 1995], [5, "The Bomb (These Sounds Fall Into My Mind)", "The Bucketheads", 1995], [6, "I Am Ready", "Size 9", 1995], [7, "Scream", "Michael Jackson", 1995], [8, "Fantasy", "Mariah Carey", 1995], [9, "Open Your Heart", "M People", 1995], [10, "Move It To The Rhythm", "Technotronic", 1995]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Donna Summer", "Melody Of Love (Wanna Be Loved)"], ["fc-2", "Ruffneck & Yavahn", "Everybody Be Somebody"], ["fc-3", "Madonna", "Bedtime Story"], ["fc-4", "Frankie Knuckles & Adeva", "Too Many Fish"], ["fc-5", "The Bucketheads", "The Bomb (These Sounds Fall Into My Mind)"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

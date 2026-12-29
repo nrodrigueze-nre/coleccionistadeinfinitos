@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">A Lover&#x27;s Holiday — Change</span><span class="s3-c">1980</span></li><li><span class="s3-n">Right In the Socket — Shalamar</span><span class="s3-c">1980</span></li><li><span class="s3-n">Relight My Fire — Dan Hartman</span><span class="s3-c">1980</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Don&#x27;t Stop &#x27;til You Get Enough — Michael Jackson</span><span class="s3-c">5 listas</span></li><li><span class="s3-n">Funkytown — Lipps, Inc.</span><span class="s3-c">2 listas</span></li><li><span class="s3-n">Stomp — The Brothers Johnson</span><span class="s3-c">1 lista</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="A Lover&#x27;s Holiday">
+    <div class="feat-info">
+      <div class="feat-title">A Lover&#x27;s Holiday</div>
+      <div class="feat-artist">Change</div>
+      <div class="feat-meta"><span class="feat-pill">1980</span></div>
+      <p class="feat-rev">El primer sencillo de Change. Con otras dos canciones del mismo disco, en las que canta Luther Vandross, pasó nueve semanas en el número uno, récord de la lista.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Right In the Socket">
+    <div class="feat-info">
+      <div class="feat-title">Right In the Socket</div>
+      <div class="feat-artist">Shalamar</div>
+      <div class="feat-meta"><span class="feat-pill">1980</span></div>
+      <p class="feat-rev">Del disco «Big Fun», el mismo de «The Second Time Around», con la primera formación clásica de Shalamar: Howard Hewett, Jody Watley y Jeffrey Daniel.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Relight My Fire">
+    <div class="feat-info">
+      <div class="feat-title">Relight My Fire</div>
+      <div class="feat-artist">Dan Hartman</div>
+      <div class="feat-meta"><span class="feat-pill">1980</span></div>
+      <p class="feat-rev">Seis semanas en el número uno de las discotecas, con la voz de Loleatta Holloway en el estribillo. En 1993 Take That la llevó al número uno en el Reino Unido.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Funkytown">
+    <div class="feat-info">
+      <div class="feat-title">Funkytown</div>
+      <div class="feat-artist">Lipps, Inc.</div>
+      <div class="feat-meta"><span class="feat-pill">1980</span></div>
+      <p class="feat-rev">Steven Greenberg la escribió y la produjo en Minneapolis, y le salió un éxito mundial. Vendió más de ocho millones de copias.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Stomp">
+    <div class="feat-info">
+      <div class="feat-title">Stomp</div>
+      <div class="feat-artist">The Brothers Johnson</div>
+      <div class="feat-meta"><span class="feat-pill">1980</span></div>
+      <p class="feat-rev">Quincy Jones les puso de tarea a los hermanos Johnson escribir una canción que se llamara así. Louis Johnson dejó en ella uno de los solos de bajo más famosos del funk.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "A Lover's Holiday", "Change", 1980], [2, "Right In the Socket", "Shalamar", 1980], [3, "Relight My Fire", "Dan Hartman", 1980], [4, "Funkytown", "Lipps, Inc.", 1980], [5, "Stomp", "The Brothers Johnson", 1980], [6, "Get Up and Boogie", "Freddie James", 1980], [7, "Working My Way Back to You-Forgive Me, Girl", "The Spinners", 1980], [8, "Don't Stop 'til You Get Enough", "Michael Jackson", 1980], [9, "Don't Cry for Me Argentina", "Festival", 1980], [10, "Move On Up", "Destination", 1980]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Change", "A Lover's Holiday"], ["fc-2", "Shalamar", "Right In the Socket"], ["fc-3", "Dan Hartman", "Relight My Fire"], ["fc-4", "Lipps, Inc.", "Funkytown"], ["fc-5", "The Brothers Johnson", "Stomp"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";

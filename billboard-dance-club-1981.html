@@ -189,6 +189,65 @@ html,body{background:#fff!important;color:#0d1117!important}</style>
 </section>
 
 <!--STATS3--><section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid"><div class="stats3-col"><h4>Los 3 primeros de la lista</h4><ol><li><span class="s3-n">You&#x27;re Too Late — Fantasy</span><span class="s3-c">1981</span></li><li><span class="s3-n">Try It Out — Gino Soccio</span><span class="s3-c">1981</span></li><li><span class="s3-n">Paradise — Change</span><span class="s3-c">1981</span></li></ol></div><div class="stats3-col"><h4>Canciones con más menciones</h4><ol><li><span class="s3-n">Rapture — Blondie</span><span class="s3-c">4 listas</span></li><li><span class="s3-n">Give It to Me Baby — Rick James</span><span class="s3-c">2 listas</span></li></ol></div></div></section><!--/STATS3-->
+<section class="feat-section">
+  <div class="sec-label" style="margin-bottom:1rem">5 reseñas destacadas</div>
+
+  <div class="feat-item">
+    <div class="feat-pos">1</div>
+    <img class="feat-cover" id="fc-1" src="" alt="You&#x27;re Too Late">
+    <div class="feat-info">
+      <div class="feat-title">You&#x27;re Too Late</div>
+      <div class="feat-artist">Fantasy</div>
+      <div class="feat-meta"><span class="feat-pill">1981</span></div>
+      <p class="feat-rev">La escribió y la produjo Tony Valor para el grupo Fantasy. Llegó al número uno de las discotecas en 1981.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">2</div>
+    <img class="feat-cover" id="fc-2" src="" alt="Try It Out">
+    <div class="feat-info">
+      <div class="feat-title">Try It Out</div>
+      <div class="feat-artist">Gino Soccio</div>
+      <div class="feat-meta"><span class="feat-pill">1981</span></div>
+      <p class="feat-rev">El segundo gran número uno de Gino Soccio en las discotecas, dos años después de «Dancer», y también por seis semanas.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">3</div>
+    <img class="feat-cover" id="fc-3" src="" alt="Paradise">
+    <div class="feat-info">
+      <div class="feat-title">Paradise</div>
+      <div class="feat-artist">Change</div>
+      <div class="feat-meta"><span class="feat-pill">1981</span></div>
+      <p class="feat-rev">Cinco semanas en el número uno para Change, con James Robinson como nuevo cantante. Entró además a los diez primeros de R&amp;B.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">4</div>
+    <img class="feat-cover" id="fc-4" src="" alt="Can You Feel It">
+    <div class="feat-info">
+      <div class="feat-title">Can You Feel It</div>
+      <div class="feat-artist">The Jackson 5</div>
+      <div class="feat-meta"><span class="feat-pill">1981</span></div>
+      <p class="feat-rev">Michael y Jackie Jackson la escribieron para el disco «Triumph», de The Jacksons. En el Hot 100 no pasó del puesto 77, pero fue número uno en Bélgica y en Sudáfrica.</p>
+    </div>
+  </div>
+
+  <div class="feat-item">
+    <div class="feat-pos">5</div>
+    <img class="feat-cover" id="fc-5" src="" alt="Give It to Me Baby">
+    <div class="feat-info">
+      <div class="feat-title">Give It to Me Baby</div>
+      <div class="feat-artist">Rick James</div>
+      <div class="feat-meta"><span class="feat-pill">1981</span></div>
+      <p class="feat-rev">Rick James en el disco de «Super Freak». Pasó cinco semanas en el número uno de R&amp;B, con Melvin Franklin, de The Temptations, en los coros.</p>
+    </div>
+  </div>
+</section>
+
 <section class="track-section">
   <div class="sec-label" style="padding-top:1.5rem">Las 10 canciones</div>
   <div class="track-header">
@@ -221,7 +280,7 @@ function fetchTO(url, ms){
 
 var SONGS = [[1, "You're Too Late", "Fantasy", 1981], [2, "Try It Out", "Gino Soccio", 1981], [3, "Paradise", "Change", 1981], [4, "Can You Feel It", "The Jackson 5", 1981], [5, "Give It to Me Baby", "Rick James", 1981], [6, "You're My Magician", "Lime", 1981], [7, "Rapture", "Blondie", 1981], [8, "Breaking And Entering", "Dee Dee Sharp", 1981], [9, "Dancin' the Night Away", "Voggue", 1981], [10, "Searching To Find The One", "Unlimited Touch", 1981]];
 
-var FEAT = [];
+var FEAT = [["fc-1", "Fantasy", "You're Too Late"], ["fc-2", "Gino Soccio", "Try It Out"], ["fc-3", "Change", "Paradise"], ["fc-4", "The Jackson 5", "Can You Feel It"], ["fc-5", "Rick James", "Give It to Me Baby"]];
 
 var LIST_TYPE="canciones";
 var LFM_KEY  = "b25b959554ed76058ac220b7b2e0a026";
