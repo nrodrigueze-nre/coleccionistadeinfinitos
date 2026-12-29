@@ -37,7 +37,7 @@ def main():
         pages[name] = res
         target = album_lists if res[0] == 'albumes' else song_lists
         for artist, title, _y in res[1]:
-            target[(b.norm(b.primary_artist(artist)), b.norm(title))].add(name)
+            if not b.BILLBOARD_ANUAL.match(name): target[(b.norm(b.primary_artist(artist)), b.norm(title))].add(name)
     changed = 0
     for name, (typ, rows) in pages.items():
         isalb = typ == 'albumes'
@@ -52,7 +52,7 @@ def main():
             if year:
                 yrs[year] += 1; yr_rank.setdefault(year, i)
             ak = (k, b.norm(title)); n = len((album_lists if isalb else song_lists).get(ak, ()))
-            if n >= 2:
+            if n >= (1 if b.BILLBOARD_ANUAL.match(name) else 2):   # los conteos de Billboard no suman como lista
                 alb[title + ' — ' + pa] = n; alb_rank.setdefault(title + ' — ' + pa, i)
         n = len(rows)
         # Artistas: si ninguno se repite (o uno solo cubre casi toda la lista), se muestran los 3 primeros
@@ -71,7 +71,7 @@ def main():
         # Menciones en otras listas del sitio (álbumes en listas de álbumes, canciones en listas de canciones)
         alb_items = sorted(alb.items(), key=lambda x: (-x[1], alb_rank[x[0]]))[:3]
         if alb_items:
-            cols.append(col('Álbumes con más menciones' if isalb else 'Canciones con más menciones', alb_items, lambda c: '%d listas' % c))
+            cols.append(col('Álbumes con más menciones' if isalb else 'Canciones con más menciones', alb_items, lambda c: '%d lista%s' % (c, '' if c == 1 else 's')))
         if len(cols) == 1 and 'Los 3 primeros' in c1:
             block = START + '<section class="stats3"><div class="sec-label">Top 3 de la lista</div><div class="stats3-grid">' + c1 + '</div></section>' + END + '\n'
         else:

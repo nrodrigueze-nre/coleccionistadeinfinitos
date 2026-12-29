@@ -33,7 +33,7 @@ GROUPS = [('Superlistas',['super','albumes-globales','canciones-globales'],''),
  ('Música latina',['albumes-latinos','canciones-latinas'],''),
  ('Por época',['anuales','decadas','cronologia'],''),
  ('Por tema / género',['tematicas','generos'],'\n        <a href="music-quotes-page.html">Music Quotes <span class="si-count">nuevo</span></a>'),
- ('Colecciones',['colecciones'],'')]
+ ('Colecciones',['colecciones'],'\n        <a href="index.html#billboard">Billboard <span class="si-count">año por año</span></a>')]
 BLOCK = ('<div class="si-dropdown" id="siDropdown">\n    <div class="si-dropdown-in">\n' +
  '\n'.join('      <div class="si-catgroup"><b>%s</b>\n%s%s</div>' % (t, '\n'.join(a(k) for k in ks), extra) for t, ks, extra in GROUPS) +
  '\n    </div>\n  </div>')

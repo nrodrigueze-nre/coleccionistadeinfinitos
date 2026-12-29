@@ -14,6 +14,7 @@ TOP_N = 10
 SKIP_FILES = {'index.html', 'Index.html'}
 # páginas cuyo render no permite detectar la columna del artista (índice dentro de la fila)
 ARTIST_COL_OVERRIDE = {'rolling-stone-100-best-albums-2024.html': 2}
+BILLBOARD_ANUAL = re.compile(r'billboard-(top|dance-club)-\d{4}\.html$')   # sección Billboard: suma aquí, pero no es una lista del total
 NOT_ARTISTS = {'variousartists', 'varios', 'soundtrack', 'variosartistas', 'artistasvarios', 'originalcast', 'castrecording', 'originalsoundtrack'}
 
 def strip_accents(s):
@@ -88,7 +89,7 @@ DUOS = [('Zion & Lennox', r'Zion', r'Lennox'), ('Wisin & Yandel', r'Wisin', r'Ya
         ('Rodrigo y Gabriela', r'Rodrigo', r'Gabriela'), ('Iván y Lucía', r'Iv[aá]n', r'Luc[ií]a'), ('Sonia y Selena', r'Sonia', r'Selena'),
         ('Andy y Lucas', r'Andy', r'Lucas'), ('Cali & El Dandee', r'Cali', r'El Dandee'), ('Juan y Junior', r'Juan', r'Junior'),
         ('Tegan and Sara', r'Tegan', r'Sara'), ('Simon & Garfunkel', r'Simon', r'Garfunkel'), ('Hall & Oates', r'Hall', r'Oates'), ('Jowell & Randy', r'Jowell', r'Randy'), ('K-Ci & JoJo', r'K-Ci', r'JoJo'), ('Lisa Lisa & The Cult Jam', r'Lisa Lisa', r'(?:The\s+)?Cult Jam')]
-GROUPS = [('Love/Hate', r'Love\s*/\s*Hate'), ('Man/Woman/Chainsaw', r'Man\s*/\s*Woman\s*/\s*Chainsaw'), ('AC/DC', r'AC\s*/\s*DC'), ('Earth, Wind & Fire', r'Earth,?\s*Wind\s*(?:&|and)\s*Fire'),
+GROUPS = [('Hall & Oates', r'Daryl Hall\s*(?:&|and)\s*John Oates'), ('Love/Hate', r'Love\s*/\s*Hate'), ('Man/Woman/Chainsaw', r'Man\s*/\s*Woman\s*/\s*Chainsaw'), ('AC/DC', r'AC\s*/\s*DC'), ('Earth, Wind & Fire', r'Earth,?\s*Wind\s*(?:&|and)\s*Fire'),
           ('Crosby, Stills, Nash & Young', r'Crosby,?\s*Stills,?\s*Nash\s*(?:(?:&|and)\s*Young)?'), ('Emerson, Lake & Palmer', r'Emerson,?\s*Lake\s*(?:&|and)\s*Palmer'),
           ('Peter, Paul and Mary', r'Peter,?\s*Paul\s*(?:&|and)\s*Mary'), ('Blood, Sweat & Tears', r'Blood,?\s*Sweat\s*(?:&|and)\s*Tears')]
 DUO_RE = [(n, re.compile(r'(?<![\w])' + g + r'(?![\w])', re.I)) for n, g in GROUPS] + [(n, re.compile(r'(?<![\w])' + a + r'\s*(?:&|\by\b|\band\b)\s*' + b + r'(?![\w])', re.I)) for n, a, b in DUOS]
@@ -294,12 +295,15 @@ def main():
         disp[k] = sorted(c.items(), key=lambda x: (str(x[0]) == strip_accents(str(x[0])), -x[1], str(x[0])))[0][0]
     def rank(d):
         return sorted(d.items(), key=lambda x: (-len(x[1]), str(x[0])))[:TOP_N]
-    top_art = [{"name": disp[('a', k)], "sub": f"{len(v)} listas"} for k, v in rank(art)]
+    def cuenta(v):   # total, y cuántas son conteos anuales de Billboard
+        b = sum(1 for f in v if BILLBOARD_ANUAL.match(f))
+        return f"{len(v)} listas" + (f" ({b} de Billboard)" if b else "")
+    top_art = [{"name": disp[('a', k)], "sub": cuenta(v)} for k, v in rank(art)]
     def tracks(d):
         out = []
         for k, v in rank(d):
             title, artist = disp[('t', k)]
-            out.append({"name": title, "artist": artist, "sub": f"{artist} \u00b7 {len(v)} listas"})
+            out.append({"name": title, "artist": artist, "sub": f"{artist} \u00b7 {cuenta(v)}"})
         return out
     lines = {
         'topArtists': top_art,

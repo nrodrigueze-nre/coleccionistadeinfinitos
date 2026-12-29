@@ -21,8 +21,17 @@ def lists_meta():
         out.append([m.group(1), g('title'), g('source'), g('type'), g('count'), g('desc')])
     return out
 
+def billboard_meta():
+    out = []
+    for f in sorted(os.listdir(B.ROOT)):
+        if B.BILLBOARD_ANUAL.match(f):
+            h = open(os.path.join(B.ROOT, f), encoding='utf-8').read()
+            t = html.unescape(re.search(r'<title>(.*?)</title>', h).group(1))
+            out.append([f, t, 'Billboard', 'canciones', re.search(r'Top (\d+)', t).group(1), ''])
+    return out
+
 def main():
-    meta = lists_meta()
+    meta = lists_meta() + billboard_meta()   # los conteos de Billboard se buscan, pero no están en LISTS
     items = {}
     loaded = []
     for mt in meta:
