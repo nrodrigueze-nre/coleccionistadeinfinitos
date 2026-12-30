@@ -42,7 +42,6 @@ top-1986 6|Fue escrita pensando en Janet Jackson, que la dejó pasar.
 top-1987 7|Es una regrabación: la primera versión, de 1982, ni siquiera salió en Estados Unidos.
 top-1988 4|En 2007 volvió a la vida con el «Rickroll», la broma que manda a todo el mundo a su video.
 top-1989 4|El video lo dirigió David Fincher, años antes de «Seven».
-top-1990 1|Dos de ellas son hijas de Brian Wilson, de The Beach Boys.
 top-1990 3|Es de Prince. Cuando salió por primera vez, en 1985, pasó casi inadvertida.
 top-1991 3|El video se estrenó a la vez en 69 países, ante 500 millones de espectadores.
 top-1991 7|En el video aparece Keanu Reeves.
@@ -82,9 +81,8 @@ top-2026 6|Fue la primera canción de K-pop en ganar un Grammy, y también un Ó
 top-2026 9|La que no la dejó llegar al número uno fue otra canción de la misma Ella Langley.
 dance-1977 5|Es de un disco con una canción para cada estación del año.
 dance-1983 3|La disquera de sus autores la rechazó. Un DJ se la llevó a Madonna.
-dance-1983 4|Es un pianista de jazz con tocadiscos y scratch. Ganó cinco premios MTV.
+dance-1983 4|La hizo un pianista de jazz, con tocadiscos y scratch. El video ganó cinco premios MTV.
 dance-1991 2|La voz es de Martha Wash, sin crédito. En el video, una modelo movía los labios.
 dance-1995 5|Está armada sobre «Street Player», de Chicago. Guy Ritchie codirigió el video.
 dance-1998 2|Es la única canción de Stardust, el trío de Thomas Bangalter, de Daft Punk.
 dance-2002 3|Fue la última canción que sonó en Space, en Ibiza, antes de su cierre en 2016.
-dance-2008 2|Erin Hamilton es hija de la comediante Carol Burnett.
