@@ -91,3 +91,34 @@ rolling-stone-mtv-100-rock-argentino.html|Sólo le pido a Dios|León Gieco|Gieco
 netflix-rompan-todo-soundtrack.html|Gimme tha power|Molotov|Las tiendas no querían el disco, así que Molotov salió a venderlo a la calle.
 netflix-rompan-todo-soundtrack.html|Pachuco|Maldita Vecindad|Empieza con la voz del cómico Tin Tan cantando «Mujer maldita».
 netflix-rompan-todo-soundtrack.html|Adiós|Gustavo Cerati|Es la primera canción que Cerati escribió con su hijo Benito.
+rolling-stone-50-greatest-salsa-albums.html|Azúcar pa' ti|Eddie Palmieri|«Azúcar» duraba ocho minutos y medio cuando los sencillos no pasaban de tres.
+rolling-stone-50-greatest-salsa-albums.html|Comedia|Héctor Lavoe|Rubén Blades había escrito «El cantante» para él mismo; Willie Colón lo convenció de cederla.
+rolling-stone-50-greatest-salsa-albums.html|Celia & Johnny|Celia Cruz y Johnny Pacheco|«Quimbara» la escribió un puertorriqueño de 20 años, Junior Cepeda.
+rolling-stone-20-grandes-discos-salsa.html|Tapando el hueco|Grupo Niche|Se llama así porque casi todos los músicos se le habían ido a Jairo Varela.
+rolling-stone-20-grandes-discos-salsa.html|De ti depende|Héctor Lavoe|Rubén Blades canta en los coros.
+nelson-rodriguez-500-mejores-canciones-salsa.html|Che che colé|Willie Colón y Héctor Lavoe|El coro viene de una canción infantil de Ghana.
+nelson-rodriguez-500-mejores-canciones-salsa.html|Indestructible|Ray Barretto|En la portada del disco, Barretto se abre la camisa y debajo lleva el traje de Superman.
+nelson-rodriguez-500-mejores-canciones-salsa.html|Vámonos pa'l monte|Eddie Palmieri|El que toca el órgano es Charlie Palmieri, el hermano mayor de Eddie.
+rolling-stone-100-reggaeton-songs.html|Dile|Don Omar|Don Omar no la quería grabar: decía que le dañaba la imagen de delincuente.
+rolling-stone-100-reggaeton-songs.html|Safaera|Bad Bunny|Cambia de ritmo al menos ocho veces en menos de cinco minutos.
+rolling-stone-100-reggaeton-songs.html|Oye mi canto|N.O.R.E.|Se hizo para el Desfile Puertorriqueño de Nueva York.
+rolling-stone-100-reggaeton-songs.html|Mayor que yo|Luny Tunes y varios|Ivy Queen le contestó con otra canción: «Menor que yo».
+digitaldreamdoor-60-greatest-latin-urban-songs.html|Abarajame|Illya Kuryaki & The Valderramas|En la letra sale el Pibe Valderrama, el mismo que le da nombre al dúo.
+rolling-stone-esp-25-himnos-rock-mexicano.html|Chilanga banda|Café Tacvba|A su autor, Jaime López, le pidieron un diccionario para poder entender la letra.
+rolling-stone-20-grandes-discos-mexicanos-90s.html|Romance|Luis Miguel|Nació de un apuro: no había canciones nuevas listas y se vencía el plazo del disco.
+rolling-stone-20-grandes-discos-mexicanos-90s.html|¿Dónde jugarán los niños?|Maná|Es el único disco que Maná grabó como quinteto.
+rolling-stone-esp-50-mejores-discos-rock-espanol.html|Honestidad brutal|Andrés Calamaro|Calamaro tenía 37 años y le puso 37 canciones.
+rolling-stone-esp-50-mejores-discos-rock-espanol.html|Rock & Ríos|Miguel Ríos|Se grabó en la cancha de baloncesto del Real Madrid.
+rolling-stone-esp-200-mejores-canciones-pop-rock-espanol.html|Chica de ayer|Nacha Pop|Antonio Vega la escribió mientras prestaba el servicio militar en Valencia.
+rolling-stone-esp-200-mejores-canciones-pop-rock-espanol.html|Black Is Black|Los Bravos|El único de la banda que suena en la grabación es el cantante.
+rolling-stone-esp-200-mejores-canciones-pop-rock-espanol.html|La leyenda del tiempo|Camarón de la Isla|Hubo gitanos que fueron a la tienda a devolver el disco.
+rolling-stone-esp-200-mejores-canciones-pop-rock-espanol.html|Entre dos aguas|Paco de Lucía|Las dos aguas son el Mediterráneo y el Atlántico, que se juntan en Algeciras.
+rolling-stone-esp-200-mejores-canciones-pop-rock-espanol.html|Escuela de calor|Radio Futura|Años después apareció en el videojuego Guitar Hero.
+billboard-25-obras-maestras-rock-espanol-2020.html|Ni tú ni nadie|Alaska y Dinarama|Alguien del comité del Festival OTI la llamó «bazofia». Fue número uno en España.
+billboard-25-obras-maestras-rock-espanol-2020.html|Black Magic Woman|Santana|Es de Fleetwood Mac: Peter Green la escribió pensando en su novia.
+youtube-100-canciones-espanol-90s.html|La célula que explota|Caifanes|La llaman el primer «mariachi rock» por la trompeta del final.
+youtube-100-canciones-espanol-90s.html|Ciega, sordomuda|Shakira|La caída de Shakira en el video fue de verdad, y la dejaron.
+youtube-100-canciones-espanol-80s.html|Devuélveme a mi chica|Hombres G|Se llamaba «Sufre, mamón», pero la disquera le cambió el título.
+youtube-100-canciones-espanol-80s.html|Súbete a mi moto|Menudo|El título original era «Sube a mi motora». Para México hubo que cambiarlo.
+los-600-discos-latinoamerica.html|Construção|Chico Buarque|La letra de la canción está acomodada como ladrillos en la contraportada.
+los-600-discos-latinoamerica.html|Al final de este viaje|Silvio Rodríguez|Silvio lo grabó en Madrid, solo con su guitarra.
