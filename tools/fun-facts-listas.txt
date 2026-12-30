@@ -122,3 +122,40 @@ youtube-100-canciones-espanol-80s.html|Devuélveme a mi chica|Hombres G|Se llama
 youtube-100-canciones-espanol-80s.html|Súbete a mi moto|Menudo|El título original era «Sube a mi motora». Para México hubo que cambiarlo.
 los-600-discos-latinoamerica.html|Construção|Chico Buarque|La letra de la canción está acomodada como ladrillos en la contraportada.
 los-600-discos-latinoamerica.html|Al final de este viaje|Silvio Rodríguez|Silvio lo grabó en Madrid, solo con su guitarra.
+digitaldreamdoor-100-reggae-songs.html|No Woman, No Cry|Bob Marley|El título quiere decir «mujer, no llores» en el inglés de Jamaica.
+digitaldreamdoor-100-reggae-songs.html|Israelites|Desmond Dekker & the Aces|Nació de oír a una pareja pelear por plata en un parque.
+digitaldreamdoor-100-reggae-songs.html|Stir It Up|Bob Marley|El primero que la hizo famosa fuera de Jamaica fue Johnny Nash, no Marley.
+digitaldreamdoor-100-reggae-songs.html|54-46 That's My Number|Toots & the Maytals|Es el número que Toots Hibbert llevaba en la cárcel.
+digitaldreamdoor-100-reggae-songs.html|The Harder They Come|Jimmy Cliff|La frase del título se le ocurrió a Cliff en el rodaje, y la película cambió de nombre.
+digitaldreamdoor-100-rockabilly-songs.html|Blue Suede Shoes|Carl Perkins|Viene de un muchacho que cuidaba más sus zapatos que a la novia.
+digitaldreamdoor-100-rockabilly-songs.html|Matchbox|Carl Perkins|El pianista es Jerry Lee Lewis, antes de ser famoso.
+digitaldreamdoor-150-rock-anthems.html|Rock Around the Clock|Bill Haley & His Comets|Salió como lado B, y casi nadie le puso atención hasta que apareció en una película.
+digitaldreamdoor-150-rock-anthems.html|We Will Rock You|Queen|No hay batería: son ellos mismos pisando una tarima y aplaudiendo.
+digitaldreamdoor-150-rock-anthems.html|My Generation|The Who|La BBC no la quería poner para no ofender a los tartamudos.
+digitaldreamdoor-150-rock-anthems.html|Born to Be Wild|Steppenwolf|El «heavy metal» de la letra no es música: es una moto.
+digitaldreamdoor-150-rock-anthems.html|Give Peace a Chance|Plastic Ono Band|Se grabó en la habitación 1742 de un hotel de Montreal.
+digitaldreamdoor-1000-rock-songs.html|Johnny B. Goode|Chuck Berry|El «Goode» es por la calle donde nació Chuck Berry.
+digitaldreamdoor-1000-rock-songs.html|I Want to Hold Your Hand|The Beatles|Se adelantó en Estados Unidos porque una niña de 14 años la pidió en la radio.
+digitaldreamdoor-1000-rock-songs.html|Smells Like Teen Spirit|Nirvana|Cobain no sabía que Teen Spirit era una marca de desodorante.
+digitaldreamdoor-1000-rock-songs.html|The Message|Grandmaster Flash|Grandmaster Flash no participó en la grabación.
+digitaldreamdoor-100-songs-1970s.html|Hotel California|Eagles|Durante un tiempo se llamó «Reggae mexicano».
+digitaldreamdoor-100-songs-1970s.html|Superstition|Stevie Wonder|Nació de un ritmo de batería que estaba tocando el guitarrista Jeff Beck.
+digitaldreamdoor-100-songs-1970s.html|Layla|Derek and the Dominos|El nombre viene de un poema persa del siglo XII.
+digitaldreamdoor-100-songs-1970s.html|Born to Run|Bruce Springsteen|Springsteen tardó seis meses en grabar esta sola canción.
+digitaldreamdoor-100-songs-1970s.html|Imagine|John Lennon|En 2017 incluyeron a Yoko Ono como coautora.
+digitaldreamdoor-100-songs-1960s.html|Like a Rolling Stone|Bob Dylan|El manuscrito de la letra se vendió en dos millones de dólares en 2014.
+digitaldreamdoor-100-songs-1960s.html|My Girl|The Temptations|Smokey Robinson la escribió pensando en su esposa.
+vh1-100-greatest-hard-rock-songs.html|Walk This Way|Aerosmith|El título sale de un chiste de «El joven Frankenstein».
+vh1-100-greatest-hard-rock-songs.html|Ace of Spades|Motörhead|A Lemmy le gustaban más las tragamonedas que las cartas, pero no sonaban bien en la letra.
+vh1-100-greatest-hard-rock-songs.html|Paranoid|Black Sabbath|La hicieron en minutos, porque al disco le faltaban unos tres.
+guitar-world-50-greatest-riffs.html|Smoke on the Water|Deep Purple|Cuenta un incendio de verdad: el del casino donde la banda iba a grabar.
+guitar-world-50-greatest-riffs.html|Crazy Train|Ozzy Osbourne|Habla de la Guerra Fría, no de la locura de Ozzy.
+guitar-world-50-greatest-riffs.html|Whole Lotta Love|Led Zeppelin|A Jimmy Page se le ocurrió el riff en su casa flotante del Támesis.
+rolling-stone-100-best-guitar-solos.html|Eruption|Van Halen|Eddie Van Halen decía que tiene un error cerca del final.
+rolling-stone-100-best-guitar-solos.html|Comfortably Numb|Pink Floyd|Viene de una inyección que le pusieron a Roger Waters antes de un concierto.
+digitaldreamdoor-100-rock-vocal-performances.html|Life on Mars?|David Bowie|Es la respuesta en broma de Bowie a «My Way», con los mismos acordes al comienzo.
+digitaldreamdoor-100-rock-vocal-performances.html|Bohemian Rhapsody|Queen|Un locutor amigo de Freddie Mercury la puso catorce veces en un fin de semana.
+rolling-stone-50-greatest-prog-rock-albums.html|In the Court of the Crimson King|King Crimson|El que grita en la portada es el propio pintor, copiándose del espejo.
+rolling-stone-50-greatest-prog-rock-albums.html|Moving Pictures|Rush|El título es un chiste triple, y los tres sentidos salen en la portada.
+rolling-stone-50-greatest-prog-rock-albums.html|The Dark Side of the Moon|Pink Floyd|A Clare Torry le pagaron treinta libras por cantar «The Great Gig in the Sky».
+rolling-stone-50-greatest-prog-rock-albums.html|Close to the Edge|Yes|La canción del título se inspira en «Siddhartha», de Hermann Hesse.
